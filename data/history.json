@@ -1,167 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-28T04:25:41.943357",
+  "last_updated": "2026-11-29T03:26:45.581398",
   "sent_items": {
-    "8d6b6a0f50091c73": {
-      "date": "2026-10-29",
-      "title": "Why is this fingerprinting script creating bioweapons?",
-      "source": "hackernews"
-    },
-    "dff358d382967d76": {
-      "date": "2026-10-29",
-      "title": "Gemini 4 Carbon",
-      "source": "hackernews"
-    },
-    "5cd34593ee4697b1": {
-      "date": "2026-10-29",
-      "title": "The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand",
-      "source": "hackernews"
-    },
-    "9e705eaa01331e42": {
-      "date": "2026-10-29",
-      "title": "CNC Stone Carving",
-      "source": "hackernews"
-    },
-    "1c907ba4be911e5b": {
-      "date": "2026-10-29",
-      "title": "Formlabs Studio 1 $699 Resin Printer",
-      "source": "hackernews"
-    },
-    "2d5494d6cc3072a8": {
-      "date": "2026-10-29",
-      "title": "A Health Update",
-      "source": "hackernews"
-    },
-    "4bfc59df4e197fd1": {
-      "date": "2026-10-29",
-      "title": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
-      "source": "hackernews"
-    },
-    "012821cdaf2eaff1": {
-      "date": "2026-10-29",
-      "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
-      "source": "hackernews"
-    },
-    "4f1b34fd00adec42": {
-      "date": "2026-10-29",
-      "title": "MicroZig to Adopt Strict No LLM / No AI Policy",
-      "source": "hackernews"
-    },
-    "3a389809e57a68f3": {
-      "date": "2026-10-29",
-      "title": "The first wired XR glasses powered by Android XR",
-      "source": "hackernews"
-    },
-    "bb9b9d63f3ed40f4": {
-      "date": "2026-10-29",
-      "title": "throxy",
-      "source": "producthunt"
-    },
-    "2ba4cd6b615eb9d7": {
-      "date": "2026-10-29",
-      "title": "Genie 4",
-      "source": "producthunt"
-    },
-    "117e678c351228fa": {
-      "date": "2026-10-29",
-      "title": "AirPosture",
-      "source": "producthunt"
-    },
-    "5d6b87c8c71b0acd": {
-      "date": "2026-10-29",
-      "title": "OneDeploy",
-      "source": "producthunt"
-    },
-    "c8ce5c8c571b214e": {
-      "date": "2026-10-29",
-      "title": "WebAI by Opera",
-      "source": "producthunt"
-    },
-    "c33ed93883c70891": {
-      "date": "2026-10-29",
-      "title": "Hob",
-      "source": "producthunt"
-    },
-    "370eade1a390af5d": {
-      "date": "2026-10-29",
-      "title": "licenseal",
-      "source": "producthunt"
-    },
-    "263c0e8d215d4ff3": {
-      "date": "2026-10-29",
-      "title": "Dedica",
-      "source": "producthunt"
-    },
-    "bbfc2ca772d59109": {
-      "date": "2026-10-29",
-      "title": "macro-inc / macro",
-      "source": "github"
-    },
-    "2f6ba8b59b6b739c": {
-      "date": "2026-10-29",
-      "title": "expo / skills",
-      "source": "github"
-    },
-    "361d8d37c3971cf9": {
-      "date": "2026-10-29",
-      "title": "ruvnet / RuView",
-      "source": "github"
-    },
-    "b784babd8db9829f": {
-      "date": "2026-10-29",
-      "title": "xiaolai / the-craft-of-selfteaching",
-      "source": "github"
-    },
-    "1326005d83a0f35a": {
-      "date": "2026-10-29",
-      "title": "Lessons Learned: Wifi Server Disaster",
-      "source": "devto"
-    },
-    "cebb939e9b9b2f82": {
-      "date": "2026-10-29",
-      "title": "Four Ways a Test Can Lie to You",
-      "source": "devto"
-    },
-    "1e6a484c753bee60": {
-      "date": "2026-10-29",
-      "title": "MQTT Doesn't Have Message Queues. Inside the 2-Byte Protocol Powering Modern IoT.",
-      "source": "devto"
-    },
-    "1022e2f8e0efd12e": {
-      "date": "2026-10-29",
-      "title": "Accuracy vs Speed: Gemma 4 E2B Quantization Tradeoffs, BF16 to Q2_K",
-      "source": "devto"
-    },
-    "ea29ad709a9ba6a7": {
-      "date": "2026-10-29",
-      "title": "I Compared 6 TypeScript Validation Libraries. Here's What Surprised Me 🤔",
-      "source": "devto"
-    },
-    "4107a01fc126632d": {
-      "date": "2026-10-29",
-      "title": "Mercury 3: When AI Is Fast Enough to Stay in the Loop",
-      "source": "devto"
-    },
-    "ca520f8471ba609e": {
-      "date": "2026-10-29",
-      "title": "Not the End, but a Shift: How AI Is Pushing Computer Science Toward Deeper Engineering",
-      "source": "devto"
-    },
-    "719139474c651452": {
-      "date": "2026-10-29",
-      "title": "Your SaaS Has 10,000 Users. Who Removes Their Access When They Leave?",
-      "source": "devto"
-    },
-    "bf93140cdc762222": {
-      "date": "2026-10-29",
-      "title": "What I learned building wfreq",
-      "source": "devto"
-    },
-    "829d497017752215": {
-      "date": "2026-10-29",
-      "title": "Are You a Python Developer or a Python Expert? 7 Tests I Failed Building 3 Desktop Apps",
-      "source": "devto"
-    },
     "aa6b452fb675c833": {
       "date": "2026-10-30",
       "title": "We're releasing the weights of Mistral Large 4",
@@ -4875,6 +4715,146 @@
     "f44fded8b37c9417": {
       "date": "2026-11-28",
       "title": "How to Add Crash Reporting and Session Replay to a React Native App",
+      "source": "devto"
+    },
+    "e400b7891ea4e250": {
+      "date": "2026-11-29",
+      "title": "Audible removes download option for purchased audiobooks",
+      "source": "hackernews"
+    },
+    "d09e8118739d86e7": {
+      "date": "2026-11-29",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "source": "hackernews"
+    },
+    "df1f915d7a9a2a3e": {
+      "date": "2026-11-29",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "source": "hackernews"
+    },
+    "6cd974416386243a": {
+      "date": "2026-11-29",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "source": "hackernews"
+    },
+    "49dd66cd5806d279": {
+      "date": "2026-11-29",
+      "title": "PocketBase has moved off GitHub",
+      "source": "hackernews"
+    },
+    "e0924c9a2df9a8db": {
+      "date": "2026-11-29",
+      "title": "Computer Disease (2020)",
+      "source": "hackernews"
+    },
+    "046699d5377fbbf6": {
+      "date": "2026-11-29",
+      "title": "The importance of understanding what the fuck is going on",
+      "source": "hackernews"
+    },
+    "445f422a704d1b70": {
+      "date": "2026-11-29",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "source": "hackernews"
+    },
+    "501c7bebbb30cd33": {
+      "date": "2026-11-29",
+      "title": "Lua as a Query Language",
+      "source": "hackernews"
+    },
+    "323e299e2a1cd4ea": {
+      "date": "2026-11-29",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "source": "hackernews"
+    },
+    "0db09ae5a7583521": {
+      "date": "2026-11-29",
+      "title": "Tano",
+      "source": "producthunt"
+    },
+    "a546c7045918f540": {
+      "date": "2026-11-29",
+      "title": "gutcheck",
+      "source": "producthunt"
+    },
+    "72dd0b87de3a68b9": {
+      "date": "2026-11-29",
+      "title": "NOVA",
+      "source": "producthunt"
+    },
+    "e4f58565668ae07e": {
+      "date": "2026-11-29",
+      "title": "Cognition SWE-2.1",
+      "source": "producthunt"
+    },
+    "0d73e125c3ff587b": {
+      "date": "2026-11-29",
+      "title": "airoom",
+      "source": "producthunt"
+    },
+    "60fbb55db68f28d6": {
+      "date": "2026-11-29",
+      "title": "RankTheSearch",
+      "source": "producthunt"
+    },
+    "c6549331daeadb07": {
+      "date": "2026-11-29",
+      "title": "Superrelay",
+      "source": "producthunt"
+    },
+    "2e50c89f53ae4587": {
+      "date": "2026-11-29",
+      "title": "Bento",
+      "source": "producthunt"
+    },
+    "5ea7b3e32b53e5e1": {
+      "date": "2026-11-29",
+      "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
+      "source": "devto"
+    },
+    "b7666e52dcd190d9": {
+      "date": "2026-11-29",
+      "title": "What If Every AI Model Was a Pokémon? I Built It.",
+      "source": "devto"
+    },
+    "b1440c9303d6644a": {
+      "date": "2026-11-29",
+      "title": "30 minutes, they said 😅",
+      "source": "devto"
+    },
+    "04a41419efdfaaf7": {
+      "date": "2026-11-29",
+      "title": "One Developer, Five Roles",
+      "source": "devto"
+    },
+    "764111be6c7e4384": {
+      "date": "2026-11-29",
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "source": "devto"
+    },
+    "fdd9715d84543e9d": {
+      "date": "2026-11-29",
+      "title": "Per My Last Email.",
+      "source": "devto"
+    },
+    "a46879c1cac5e3c5": {
+      "date": "2026-11-29",
+      "title": "I put a ghost on Kiro's Approve button",
+      "source": "devto"
+    },
+    "642ecc3b531ae116": {
+      "date": "2026-11-29",
+      "title": "Can AI agents maintain our software architecture documentation?",
+      "source": "devto"
+    },
+    "50299f8299fceff8": {
+      "date": "2026-11-29",
+      "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
+      "source": "devto"
+    },
+    "d24cf7cdb90d4b1d": {
+      "date": "2026-11-29",
+      "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
       "source": "devto"
     }
   }
