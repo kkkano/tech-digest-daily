@@ -1,162 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T03:26:45.581398",
+  "last_updated": "2026-11-30T03:54:45.310405",
   "sent_items": {
-    "aa6b452fb675c833": {
-      "date": "2026-10-30",
-      "title": "We're releasing the weights of Mistral Large 4",
-      "source": "hackernews"
-    },
-    "dffa6111b0b1771a": {
-      "date": "2026-10-30",
-      "title": "Binance-hacker-1029 – $5.6B stolen from Binance",
-      "source": "hackernews"
-    },
-    "cc94df8ce96b8f40": {
-      "date": "2026-10-30",
-      "title": "H.264 Is Magic (2016)",
-      "source": "hackernews"
-    },
-    "2fcdf3e17e015973": {
-      "date": "2026-10-30",
-      "title": "We ran AI agent swarms in Minecraft and Mindustry",
-      "source": "hackernews"
-    },
-    "69b74bd69c4ba10d": {
-      "date": "2026-10-30",
-      "title": "A tiny world model running games on a Raspberry Pi Pico 2 W",
-      "source": "hackernews"
-    },
-    "fb2ad309a3ec13de": {
-      "date": "2026-10-30",
-      "title": "El Niño Is Flooding California's Coasts with the Highest Tides to Come",
-      "source": "hackernews"
-    },
-    "842750ece1d95797": {
-      "date": "2026-10-30",
-      "title": "A Pig, the State, and War: Porco Rosso (Kurenai No Buta) (2014)",
-      "source": "hackernews"
-    },
-    "8e156b8007898f73": {
-      "date": "2026-10-30",
-      "title": "The Great American Rascal: Tom Sawyer at 150",
-      "source": "hackernews"
-    },
-    "26076a4ad0ede6c1": {
-      "date": "2026-10-30",
-      "title": "Show HN: I Turned DOOM into a Transformer",
-      "source": "hackernews"
-    },
-    "bfa557db1a4d96c5": {
-      "date": "2026-10-30",
-      "title": "Iterating Backwards in C",
-      "source": "hackernews"
-    },
-    "cffb170fc942fc52": {
-      "date": "2026-10-30",
-      "title": "StoreLocale",
-      "source": "producthunt"
-    },
-    "ab1737972e052087": {
-      "date": "2026-10-30",
-      "title": "Empacer",
-      "source": "producthunt"
-    },
-    "8e2eb9abf945ce12": {
-      "date": "2026-10-30",
-      "title": "Floot in ChatGPT",
-      "source": "producthunt"
-    },
-    "813684b27bf29b0d": {
-      "date": "2026-10-30",
-      "title": "Voxel51 Multimodal",
-      "source": "producthunt"
-    },
-    "cea9f393ecf17a8e": {
-      "date": "2026-10-30",
-      "title": "Polylane for ChatGPT",
-      "source": "producthunt"
-    },
-    "49cc78a3ba8afbb8": {
-      "date": "2026-10-30",
-      "title": "Suno MCP",
-      "source": "producthunt"
-    },
-    "f74943086f734370": {
-      "date": "2026-10-30",
-      "title": "Intrascope 2.0",
-      "source": "producthunt"
-    },
-    "c48b1073e26931f7": {
-      "date": "2026-10-30",
-      "title": "Confetti",
-      "source": "producthunt"
-    },
-    "6c6686c0a35727e0": {
-      "date": "2026-10-30",
-      "title": "milind-soni / OpenMausBot",
-      "source": "github"
-    },
-    "16f7fc85f764ecd5": {
-      "date": "2026-10-30",
-      "title": "CopilotKit / OpenBot",
-      "source": "github"
-    },
-    "92509c4f30bfa957": {
-      "date": "2026-10-30",
-      "title": "Donchitos / Claude-Code-Game-Studios",
-      "source": "github"
-    },
-    "51e0af3f7b8a5d8e": {
-      "date": "2026-10-30",
-      "title": "No Human Will Ever Write Code Better Than LLMs? Better at What?",
-      "source": "devto"
-    },
-    "9bbb7ebbf5213d85": {
-      "date": "2026-10-30",
-      "title": "Yes, {} + [] = 0. No, JavaScript Isn’t Broken",
-      "source": "devto"
-    },
-    "6f9d4d2f08e78c81": {
-      "date": "2026-10-30",
-      "title": "I Almost Paid ₹1,499 for Prime Video I Never Use. An Open-Source AI Model Caught It.",
-      "source": "devto"
-    },
-    "e7cea8aa70c1ec26": {
-      "date": "2026-10-30",
-      "title": "Every App Eventually Becomes a Dashboard. Please Make It Stop.",
-      "source": "devto"
-    },
-    "dadd3c3edc521580": {
-      "date": "2026-10-30",
-      "title": "Ghost in the Shell: Can a Log File Hijack an AI?",
-      "source": "devto"
-    },
-    "242a4ef30c7ff690": {
-      "date": "2026-10-30",
-      "title": "AI Engineering Is Easy. Do We Really Have to Change How We Work?",
-      "source": "devto"
-    },
-    "ab3f416909f3ea51": {
-      "date": "2026-10-30",
-      "title": "💀I'm the last mail carrier in the land of the dead. An open-weight model writes all the mail.",
-      "source": "devto"
-    },
-    "9ad783105dd6337b": {
-      "date": "2026-10-30",
-      "title": "I spent a year on dev, and I'm not happy about it...",
-      "source": "devto"
-    },
-    "3137e9d51d0fb542": {
-      "date": "2026-10-30",
-      "title": "Is Tech Actually Welcoming to Beginners, or Do We Just Say It Is?",
-      "source": "devto"
-    },
-    "a467c96d886a4818": {
-      "date": "2026-10-30",
-      "title": "Exorcist: a ghost hunter for your package.json",
-      "source": "devto"
-    },
     "6890dfa24a77946f": {
       "date": "2026-10-31",
       "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
@@ -4855,6 +4700,146 @@
     "d24cf7cdb90d4b1d": {
       "date": "2026-11-29",
       "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
+      "source": "devto"
+    },
+    "726cb17a94282561": {
+      "date": "2026-11-30",
+      "title": "Banned from Google?",
+      "source": "hackernews"
+    },
+    "391a8805ce46d4e1": {
+      "date": "2026-11-30",
+      "title": "If you want failover to work well, use it often",
+      "source": "hackernews"
+    },
+    "46f4a8a1bb1e495e": {
+      "date": "2026-11-30",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "source": "hackernews"
+    },
+    "9a5961f7f12fd285": {
+      "date": "2026-11-30",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "source": "hackernews"
+    },
+    "39ddf24b717da94f": {
+      "date": "2026-11-30",
+      "title": "Claude and I found a dwarf planet candidate",
+      "source": "hackernews"
+    },
+    "04048d64bc691229": {
+      "date": "2026-11-30",
+      "title": "Post-Quantum Encryption Adoption",
+      "source": "hackernews"
+    },
+    "36ed469d2d4e8172": {
+      "date": "2026-11-30",
+      "title": "Self-hosted software development factory",
+      "source": "hackernews"
+    },
+    "56047620beb78009": {
+      "date": "2026-11-30",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "source": "hackernews"
+    },
+    "4110d6929546353f": {
+      "date": "2026-11-30",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "source": "hackernews"
+    },
+    "61294944bcec8a81": {
+      "date": "2026-11-30",
+      "title": "How to Brew Solar Powered Coffee",
+      "source": "hackernews"
+    },
+    "3ff845b8a0dd4517": {
+      "date": "2026-11-30",
+      "title": "Aide",
+      "source": "producthunt"
+    },
+    "103858afdf4e900e": {
+      "date": "2026-11-30",
+      "title": "DeskVac",
+      "source": "producthunt"
+    },
+    "adf13b6386f08ad0": {
+      "date": "2026-11-30",
+      "title": "T-Scriptor for iPhone & iPad",
+      "source": "producthunt"
+    },
+    "78ce8c3ef6e6767c": {
+      "date": "2026-11-30",
+      "title": "Pulldog",
+      "source": "producthunt"
+    },
+    "d4e408f348b92524": {
+      "date": "2026-11-30",
+      "title": "mellow",
+      "source": "producthunt"
+    },
+    "ee7ce57d4d479e12": {
+      "date": "2026-11-30",
+      "title": "Bobble.do",
+      "source": "producthunt"
+    },
+    "cd11586c43073d6d": {
+      "date": "2026-11-30",
+      "title": "Voice Cursor",
+      "source": "producthunt"
+    },
+    "82c4e51005f39c22": {
+      "date": "2026-11-30",
+      "title": "Rudimate",
+      "source": "producthunt"
+    },
+    "57e9f2243c27490f": {
+      "date": "2026-11-30",
+      "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
+      "source": "devto"
+    },
+    "3dc084713f9ccabf": {
+      "date": "2026-11-30",
+      "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "b4c10eee651dc093": {
+      "date": "2026-11-30",
+      "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly ",
+      "source": "devto"
+    },
+    "21cff4b3dc2fd2e6": {
+      "date": "2026-11-30",
+      "title": "No model grades the model. Then who grades the gate?",
+      "source": "devto"
+    },
+    "e02ac0a0191bf502": {
+      "date": "2026-11-30",
+      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+      "source": "devto"
+    },
+    "2e936e9b1f12221c": {
+      "date": "2026-11-30",
+      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+      "source": "devto"
+    },
+    "958c4c231e391193": {
+      "date": "2026-11-30",
+      "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
+      "source": "devto"
+    },
+    "8380a778f3d0a992": {
+      "date": "2026-11-30",
+      "title": "BeeLadybug: born from a daydream",
+      "source": "devto"
+    },
+    "5c822cadb22e885e": {
+      "date": "2026-11-30",
+      "title": "Node can finally mask WebSocket frames without a native addon",
+      "source": "devto"
+    },
+    "8dad5d466a070080": {
+      "date": "2026-11-30",
+      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
       "source": "devto"
     }
   }
