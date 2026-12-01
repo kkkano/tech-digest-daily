@@ -1,152 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-30T03:54:45.310405",
+  "last_updated": "2026-12-01T11:23:40.024669",
   "sent_items": {
-    "6890dfa24a77946f": {
-      "date": "2026-10-31",
-      "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
-      "source": "hackernews"
-    },
-    "cf1c8e54dd8758a3": {
-      "date": "2026-10-31",
-      "title": "Northflank Breached",
-      "source": "hackernews"
-    },
-    "3b58246047dd0bfe": {
-      "date": "2026-10-31",
-      "title": "The $6.3B Binance hack was pulled off in just 20 minutes",
-      "source": "hackernews"
-    },
-    "5ac2ceac13b03610": {
-      "date": "2026-10-31",
-      "title": "My favourite PowerMac is a Nintendo Wii",
-      "source": "hackernews"
-    },
-    "2affa81707c44d53": {
-      "date": "2026-10-31",
-      "title": "Show HN: A working Nintendo in ~1GB of Qwen weights",
-      "source": "hackernews"
-    },
-    "84f4ee9eb7758130": {
-      "date": "2026-10-31",
-      "title": "Breaking the open web won't stop the bad bots",
-      "source": "hackernews"
-    },
-    "73f21c7226074c60": {
-      "date": "2026-10-31",
-      "title": "Infinite Mac: BeOS",
-      "source": "hackernews"
-    },
-    "34cf149ae95b35e2": {
-      "date": "2026-10-31",
-      "title": "Cloudflare Turnstile solver library (no headless browser required)",
-      "source": "hackernews"
-    },
-    "4ea8f3d9fc31e66e": {
-      "date": "2026-10-31",
-      "title": "Jules Verne's Lost Novel",
-      "source": "hackernews"
-    },
-    "6cde81be67860e6c": {
-      "date": "2026-10-31",
-      "title": "Show HN: To Honor Sir Patrick Stewart, Enjoy the TNG Episode Guessing Game",
-      "source": "hackernews"
-    },
-    "3c4fcd1ad94df96a": {
-      "date": "2026-10-31",
-      "title": "StereoLift Live",
-      "source": "producthunt"
-    },
-    "c6612a74272128f8": {
-      "date": "2026-10-31",
-      "title": "Teable Mobile",
-      "source": "producthunt"
-    },
-    "453a9c15e205fcdb": {
-      "date": "2026-10-31",
-      "title": "iSurge",
-      "source": "producthunt"
-    },
-    "dbc4800c4f21d6e9": {
-      "date": "2026-10-31",
-      "title": "Kestrix",
-      "source": "producthunt"
-    },
-    "33d5d01b26164d9c": {
-      "date": "2026-10-31",
-      "title": "fastbrowse",
-      "source": "producthunt"
-    },
-    "f012958e1f7271d4": {
-      "date": "2026-10-31",
-      "title": "Knocket AI",
-      "source": "producthunt"
-    },
-    "9d1573f61ab4fb20": {
-      "date": "2026-10-31",
-      "title": "Nocto",
-      "source": "producthunt"
-    },
-    "13fda1acbbe014f2": {
-      "date": "2026-10-31",
-      "title": "What was your win this week?",
-      "source": "devto"
-    },
-    "7a60e4ac0074b6fd": {
-      "date": "2026-10-31",
-      "title": "We Need to Talk About How Gross Modern Web Design Has Become (And How We Built an AI to Catch It)",
-      "source": "devto"
-    },
-    "436c987784d5d19c": {
-      "date": "2026-10-31",
-      "title": "My open source project is brand new and already has contributors. Here's what I did.",
-      "source": "devto"
-    },
-    "7285642267168694": {
-      "date": "2026-10-31",
-      "title": "MoE Offloading Isn’t Always Faster: I Tested 5 Models on a 16GB GPU",
-      "source": "devto"
-    },
-    "f50ca301be549d0a": {
-      "date": "2026-10-31",
-      "title": "I Built 101 Indian Monuments in the Browser Using Only Code (No 3D Models)",
-      "source": "devto"
-    },
-    "2fc9b6812d4a6a62": {
-      "date": "2026-10-31",
-      "title": "Ofrenda: Yaadon ka Diya — Virtual Remembrance Altar with Open-Weight AI",
-      "source": "devto"
-    },
-    "10a18708688361a4": {
-      "date": "2026-10-31",
-      "title": "Marigold /router - A Private Ofrenda for the Memories We Refuse to Lose",
-      "source": "devto"
-    },
-    "5957dd5482066c15": {
-      "date": "2026-10-31",
-      "title": "Undead Agent - My AI Agent Dies, Comes Back, and Tells Me What It Saw(Gemma + Ollama + Temporal)",
-      "source": "devto"
-    },
-    "203fa5edcb724033": {
-      "date": "2026-10-31",
-      "title": "A trojanized Claude Code extension plants an SSH backdoor: the 7-point audit for your machine",
-      "source": "devto"
-    },
-    "4db7ad93eded5b6c": {
-      "date": "2026-10-31",
-      "title": "👻 Ghostlet: While you’re away, the ghosts will play.",
-      "source": "devto"
-    },
-    "ea97e2f9b3078078": {
-      "date": "2026-10-31",
-      "title": "anthropics / skills",
-      "source": "github"
-    },
-    "3e5bc6114122e8e4": {
-      "date": "2026-10-31",
-      "title": "lightpanda-io / browser",
-      "source": "github"
-    },
     "91a61e61f66b745d": {
       "date": "2026-11-01",
       "title": "HackerTube: YouTube built from videos recommended by HN",
@@ -4840,6 +4695,146 @@
     "8dad5d466a070080": {
       "date": "2026-11-30",
       "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
+      "source": "devto"
+    },
+    "ee05ccb0cb31f21b": {
+      "date": "2026-12-01",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "source": "hackernews"
+    },
+    "6fe4d8f1e646b281": {
+      "date": "2026-12-01",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "source": "hackernews"
+    },
+    "17ce43b229c11d7b": {
+      "date": "2026-12-01",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "source": "hackernews"
+    },
+    "b5e5f9cdf7d82eb3": {
+      "date": "2026-12-01",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "source": "hackernews"
+    },
+    "6eed03434833293f": {
+      "date": "2026-12-01",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "source": "hackernews"
+    },
+    "73b8a7ea39752560": {
+      "date": "2026-12-01",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "source": "hackernews"
+    },
+    "b11fcc8ece4abe51": {
+      "date": "2026-12-01",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "source": "hackernews"
+    },
+    "03621ebbecfa9427": {
+      "date": "2026-12-01",
+      "title": "Hetzner Inference API",
+      "source": "hackernews"
+    },
+    "811cbe0c8090ce16": {
+      "date": "2026-12-01",
+      "title": "Bob's Company",
+      "source": "hackernews"
+    },
+    "88bc23003150358f": {
+      "date": "2026-12-01",
+      "title": "Chez Scheme from a Clojurian Perspective",
+      "source": "hackernews"
+    },
+    "44135c8377905ae4": {
+      "date": "2026-12-01",
+      "title": "Tably",
+      "source": "producthunt"
+    },
+    "bc5d0c51d2553647": {
+      "date": "2026-12-01",
+      "title": "Wrap",
+      "source": "producthunt"
+    },
+    "9efd14f33f12f4f1": {
+      "date": "2026-12-01",
+      "title": "Hexby.ai",
+      "source": "producthunt"
+    },
+    "3553f9dee259880c": {
+      "date": "2026-12-01",
+      "title": "slsh.it",
+      "source": "producthunt"
+    },
+    "522280458de2e0cf": {
+      "date": "2026-12-01",
+      "title": "Browser Layer",
+      "source": "producthunt"
+    },
+    "2bd70440e7273ccf": {
+      "date": "2026-12-01",
+      "title": "Besydr",
+      "source": "producthunt"
+    },
+    "0eb1552d24e89866": {
+      "date": "2026-12-01",
+      "title": "Xiaomi-Lens-0",
+      "source": "producthunt"
+    },
+    "f47a7fd4ee7078d4": {
+      "date": "2026-12-01",
+      "title": "Aulopolis 2.0",
+      "source": "producthunt"
+    },
+    "1202ce4b94e00b94": {
+      "date": "2026-12-01",
+      "title": "🗓️ Monthly Dev Report: November 2026",
+      "source": "devto"
+    },
+    "5bda4906946258f0": {
+      "date": "2026-12-01",
+      "title": "The Third Cup: Still Unfinished Things",
+      "source": "devto"
+    },
+    "4099b7d7ceb1a826": {
+      "date": "2026-12-01",
+      "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
+      "source": "devto"
+    },
+    "bc98f0b9f5018f84": {
+      "date": "2026-12-01",
+      "title": "2026 Developer Advent Calendars.",
+      "source": "devto"
+    },
+    "f07b71b69b0ae92a": {
+      "date": "2026-12-01",
+      "title": "What to do when users create multiple accounts to abuse your AI",
+      "source": "devto"
+    },
+    "af5c16b957191a98": {
+      "date": "2026-12-01",
+      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
+      "source": "devto"
+    },
+    "993444833640d507": {
+      "date": "2026-12-01",
+      "title": "Should you split your agent's brain from its hands?",
+      "source": "devto"
+    },
+    "3d3a044859d719af": {
+      "date": "2026-12-01",
+      "title": "Dev Insights and Predictions and their Relevance",
+      "source": "devto"
+    },
+    "8d6dc08cb394bf45": {
+      "date": "2026-12-01",
+      "title": "What do you do when your side project stops being fun?",
+      "source": "devto"
+    },
+    "76af65dfce97543b": {
+      "date": "2026-12-01",
+      "title": "How a Language Made Me Cry Before I Even Started Learning It",
       "source": "devto"
     }
   }
