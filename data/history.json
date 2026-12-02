@@ -1,167 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-01T11:23:40.024669",
+  "last_updated": "2026-12-02T18:02:10.163775",
   "sent_items": {
-    "91a61e61f66b745d": {
-      "date": "2026-11-01",
-      "title": "HackerTube: YouTube built from videos recommended by HN",
-      "source": "hackernews"
-    },
-    "b3d72d5cb2227022": {
-      "date": "2026-11-01",
-      "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-      "source": "hackernews"
-    },
-    "ab59995cacbb125b": {
-      "date": "2026-11-01",
-      "title": "Molly (Signal fork) has not been updated since 3 months and is vulnerable",
-      "source": "hackernews"
-    },
-    "a0daf673dc00a16e": {
-      "date": "2026-11-01",
-      "title": "Jepsen: ParticleDB 1.1.4",
-      "source": "hackernews"
-    },
-    "5ee6c85034d7c99e": {
-      "date": "2026-11-01",
-      "title": "An Italian farmer found some unknown seeds in his attic and planted them",
-      "source": "hackernews"
-    },
-    "2cbb6a1e767a9766": {
-      "date": "2026-11-01",
-      "title": "It's the memory latency, stupid",
-      "source": "hackernews"
-    },
-    "ace8a6b3d58e6b5e": {
-      "date": "2026-11-01",
-      "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
-      "source": "hackernews"
-    },
-    "afc1ae3930775956": {
-      "date": "2026-11-01",
-      "title": "Altoids Project",
-      "source": "hackernews"
-    },
-    "1955b85dc12e5f12": {
-      "date": "2026-11-01",
-      "title": "First response from the Project Suncatcher prototype satellite",
-      "source": "hackernews"
-    },
-    "5a2a8f7bfacc0081": {
-      "date": "2026-11-01",
-      "title": "When electric cars were for women",
-      "source": "hackernews"
-    },
-    "867012374cd2fce6": {
-      "date": "2026-11-01",
-      "title": "Backenly",
-      "source": "producthunt"
-    },
-    "f67860b77320324d": {
-      "date": "2026-11-01",
-      "title": "AwaitIO",
-      "source": "producthunt"
-    },
-    "0afa8ca0049e7da2": {
-      "date": "2026-11-01",
-      "title": "AC Bridge",
-      "source": "producthunt"
-    },
-    "f3b3bea9a64f1143": {
-      "date": "2026-11-01",
-      "title": "Hemmed",
-      "source": "producthunt"
-    },
-    "f42bbb68f63b7916": {
-      "date": "2026-11-01",
-      "title": "Seqora",
-      "source": "producthunt"
-    },
-    "b73417c7bd176133": {
-      "date": "2026-11-01",
-      "title": "Godwit",
-      "source": "producthunt"
-    },
-    "8ef448bb0e68d2a1": {
-      "date": "2026-11-01",
-      "title": "Secret Key",
-      "source": "producthunt"
-    },
-    "08a5556c735dc0ad": {
-      "date": "2026-11-01",
-      "title": "Knucklebop",
-      "source": "producthunt"
-    },
-    "f84eeda43b45a888": {
-      "date": "2026-11-01",
-      "title": "Singularity News :: CCG",
-      "source": "devto"
-    },
-    "15335ba82abbb34e": {
-      "date": "2026-11-01",
-      "title": "A Two-Line Function Caught AI Collusion Better Than the AI Did",
-      "source": "devto"
-    },
-    "d62a128e6c0516ca": {
-      "date": "2026-11-01",
-      "title": "Every Codebase Has a '// DO NOT TOUCH' File. I Built an AI Necromancer to Summon the Ghost of the De",
-      "source": "devto"
-    },
-    "a016056d4cef1767": {
-      "date": "2026-11-01",
-      "title": "I Retested My MoE Offloading Benchmarks. Some of My Conclusions Changed.",
-      "source": "devto"
-    },
-    "0146e19309333f0f": {
-      "date": "2026-11-01",
-      "title": "Trick or Type Guard? Surviving `unknown` with is-kit 🎃",
-      "source": "devto"
-    },
-    "e2bb336db260d339": {
-      "date": "2026-11-01",
-      "title": "Same Evidence, Different Judgment? A Small Experiment on Implied Conclusions and Evidence Ordering",
-      "source": "devto"
-    },
-    "a00512190a16977d": {
-      "date": "2026-11-01",
-      "title": "I held a séance for 31 dead websites. The most honest ghost said \"that never made it into my HTML.\"",
-      "source": "devto"
-    },
-    "4735024eb46f129d": {
-      "date": "2026-11-01",
-      "title": "Desert Hours: Mapping When Transit Disappears With Amazon Location Service",
-      "source": "devto"
-    },
-    "4a7ccfc8a1c3e960": {
-      "date": "2026-11-01",
-      "title": "We took over ChatGPT accounts: the MathLive postMessage chain, and the 20-line audit for your own li",
-      "source": "devto"
-    },
-    "4583e78a9294295d": {
-      "date": "2026-11-01",
-      "title": "Debugging in the Agentic Era",
-      "source": "devto"
-    },
-    "05d76cea53edba09": {
-      "date": "2026-11-01",
-      "title": "Orkas-AI / Orkas",
-      "source": "github"
-    },
-    "c2f4cce08f408ce8": {
-      "date": "2026-11-01",
-      "title": "THU-MAIC / OpenMAIC",
-      "source": "github"
-    },
-    "7d8c130e960bb1d9": {
-      "date": "2026-11-01",
-      "title": "bregman-arie / devops-exercises",
-      "source": "github"
-    },
-    "b66db9609a1a862c": {
-      "date": "2026-11-01",
-      "title": "vorssaint / vorssaint-utils",
-      "source": "github"
-    },
     "c972d3856e306572": {
       "date": "2026-11-02",
       "title": "Usage for Claude + ChatGPT 4.0",
@@ -4835,6 +4675,141 @@
     "76af65dfce97543b": {
       "date": "2026-12-01",
       "title": "How a Language Made Me Cry Before I Even Started Learning It",
+      "source": "devto"
+    },
+    "8d05515c5ba37a78": {
+      "date": "2026-12-02",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "source": "hackernews"
+    },
+    "4120e03c855e0740": {
+      "date": "2026-12-02",
+      "title": "Advent of Code 2026",
+      "source": "hackernews"
+    },
+    "13a4faa3da60dda2": {
+      "date": "2026-12-02",
+      "title": "Don't Trust People Who Talk Like This",
+      "source": "hackernews"
+    },
+    "e682cf2128f55a64": {
+      "date": "2026-12-02",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "source": "hackernews"
+    },
+    "0846f8eeba458ffa": {
+      "date": "2026-12-02",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "source": "hackernews"
+    },
+    "a1b87781d5b1e213": {
+      "date": "2026-12-02",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "source": "hackernews"
+    },
+    "b010de42a8b32f8b": {
+      "date": "2026-12-02",
+      "title": "TinyGo 0.45.0",
+      "source": "hackernews"
+    },
+    "f4044281c5314844": {
+      "date": "2026-12-02",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "source": "hackernews"
+    },
+    "b9a13a76ff69b824": {
+      "date": "2026-12-02",
+      "title": "AI 'Prepping' for the Medium Term",
+      "source": "hackernews"
+    },
+    "45b1e1c66af37634": {
+      "date": "2026-12-02",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "source": "hackernews"
+    },
+    "99b378792a0803a8": {
+      "date": "2026-12-02",
+      "title": "GWork",
+      "source": "producthunt"
+    },
+    "078f4ff56810c365": {
+      "date": "2026-12-02",
+      "title": "Amazon Ergo",
+      "source": "producthunt"
+    },
+    "da1be9aaae5c8000": {
+      "date": "2026-12-02",
+      "title": "Wellows 2.0",
+      "source": "producthunt"
+    },
+    "a6146ee529b31588": {
+      "date": "2026-12-02",
+      "title": "Atelier by Drippy",
+      "source": "producthunt"
+    },
+    "48e3c04443079cf7": {
+      "date": "2026-12-02",
+      "title": "Snuggly",
+      "source": "producthunt"
+    },
+    "fa2eb64c9b55a8aa": {
+      "date": "2026-12-02",
+      "title": "Phanera",
+      "source": "producthunt"
+    },
+    "bf06fa063d15f38e": {
+      "date": "2026-12-02",
+      "title": "Atelier Social MCP",
+      "source": "producthunt"
+    },
+    "03024c5c1e5317fd": {
+      "date": "2026-12-02",
+      "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
+      "source": "devto"
+    },
+    "35a9191d7e794aa6": {
+      "date": "2026-12-02",
+      "title": "Approved, but Locked Outside My Own House 🐝🔑",
+      "source": "devto"
+    },
+    "56093bb956d2d057": {
+      "date": "2026-12-02",
+      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
+      "source": "devto"
+    },
+    "dd40838a95763f36": {
+      "date": "2026-12-02",
+      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
+      "source": "devto"
+    },
+    "f0a244bab546c946": {
+      "date": "2026-12-02",
+      "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught u",
+      "source": "devto"
+    },
+    "5fe0e541d33a749f": {
+      "date": "2026-12-02",
+      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+      "source": "devto"
+    },
+    "361514c2e1cc1e96": {
+      "date": "2026-12-02",
+      "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logi",
+      "source": "devto"
+    },
+    "80fcd4850c020920": {
+      "date": "2026-12-02",
+      "title": "How Does a Background Job Know the Database Is Busy?",
+      "source": "devto"
+    },
+    "35dd3cbdc290f833": {
+      "date": "2026-12-02",
+      "title": "🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖",
+      "source": "devto"
+    },
+    "64499d452785b97c": {
+      "date": "2026-12-02",
+      "title": "Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake",
       "source": "devto"
     }
   }
