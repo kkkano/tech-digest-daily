@@ -1,172 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-02T18:02:10.163775",
+  "last_updated": "2026-12-03T22:00:07.560331",
   "sent_items": {
-    "c972d3856e306572": {
-      "date": "2026-11-02",
-      "title": "Usage for Claude + ChatGPT 4.0",
-      "source": "producthunt"
-    },
-    "56229a58e0637e5f": {
-      "date": "2026-11-02",
-      "title": "ClawsGO Science",
-      "source": "producthunt"
-    },
-    "4f979719378d8d9b": {
-      "date": "2026-11-02",
-      "title": "Embage",
-      "source": "producthunt"
-    },
-    "4e10ed6347391af8": {
-      "date": "2026-11-02",
-      "title": "Riverside Agents",
-      "source": "producthunt"
-    },
-    "b3827bc9aa111b11": {
-      "date": "2026-11-02",
-      "title": "agentmash",
-      "source": "producthunt"
-    },
-    "5f379a6e282abab5": {
-      "date": "2026-11-02",
-      "title": "Fluent 2",
-      "source": "producthunt"
-    },
-    "afc19640c90a007f": {
-      "date": "2026-11-02",
-      "title": "Screen Studio 4.0",
-      "source": "producthunt"
-    },
-    "0922a6c73a549b68": {
-      "date": "2026-11-02",
-      "title": "Modelpeers",
-      "source": "producthunt"
-    },
-    "b149e19cb64e87a6": {
-      "date": "2026-11-02",
-      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-      "source": "hackernews"
-    },
-    "8066d6aa1d88a0ad": {
-      "date": "2026-11-02",
-      "title": "Mathematics has changed. Let's act like it",
-      "source": "hackernews"
-    },
-    "ab8e3a821dcd2803": {
-      "date": "2026-11-02",
-      "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
-      "source": "hackernews"
-    },
-    "92d13c022ad7bfac": {
-      "date": "2026-11-02",
-      "title": "Nibnib: Image compression with extreme decompression speed",
-      "source": "hackernews"
-    },
-    "fc52fde1dd538d69": {
-      "date": "2026-11-02",
-      "title": "Tips for more effective fuzz testing with AFL++",
-      "source": "hackernews"
-    },
-    "67e4d2704683af56": {
-      "date": "2026-11-02",
-      "title": "Postgres 19 is late, and it's AI's fault",
-      "source": "hackernews"
-    },
-    "e5bcba082d7275c3": {
-      "date": "2026-11-02",
-      "title": "New 3D thermal invisibility cloak makes objects disappear from infrared cameras",
-      "source": "hackernews"
-    },
-    "b2935324f75061b7": {
-      "date": "2026-11-02",
-      "title": "Keeping Up Appearances – The women taking over the funeral industry",
-      "source": "hackernews"
-    },
-    "9718aa1c8e1223bf": {
-      "date": "2026-11-02",
-      "title": "America on Data Centers: listen to 10,000+ city council comments",
-      "source": "hackernews"
-    },
-    "5339cd9c54d8088a": {
-      "date": "2026-11-02",
-      "title": "🐾 DEV Pet Corner #4: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "4bbb65f434da13b7": {
-      "date": "2026-11-02",
-      "title": "My Local AI Invented 162 Python Packages. I Reran Everything From Scratch, and 161 Came Back.",
-      "source": "devto"
-    },
-    "64fddebb69c3fb08": {
-      "date": "2026-11-02",
-      "title": "Gravespeaker: Giving the Person Behind the Headstone a Voice",
-      "source": "devto"
-    },
-    "3313423f1ce7b079": {
-      "date": "2026-11-02",
-      "title": "Here Lies My Toaster",
-      "source": "devto"
-    },
-    "94ced2ad7d03188f": {
-      "date": "2026-11-02",
-      "title": "From a Simple \"Mark as Seen\" to Feedgrab & Ghostify: Story of My Life!",
-      "source": "devto"
-    },
-    "73662a17bd0f54a5": {
-      "date": "2026-11-02",
-      "title": "Your AI Agent Trusts Everything It Reads — A Field Guide to Hijacking Claude, GPT, Gemini & Copilot",
-      "source": "devto"
-    },
-    "41043baf876e4c90": {
-      "date": "2026-11-02",
-      "title": "Not every ghost is here to scare you. Ward is the friendly one in your group chat",
-      "source": "devto"
-    },
-    "669775b4575f8ca6": {
-      "date": "2026-11-02",
-      "title": "SQLite 3.54 stops rewriting an expression index when the indexed value hasn't changed",
-      "source": "devto"
-    },
-    "dc10bed22d8ab32b": {
-      "date": "2026-11-02",
-      "title": "Séance: Summon the Ghost of a Dead GitHub Repo",
-      "source": "devto"
-    },
-    "c0a5263c5fe19cbe": {
-      "date": "2026-11-02",
-      "title": "Hidden Objects: an escape room where the narrator would rather you stayed",
-      "source": "devto"
-    },
-    "a55c819fccc2bf0d": {
-      "date": "2026-11-02",
-      "title": "public-apis / public-apis",
-      "source": "github"
-    },
-    "ed6cd510886ff02f": {
-      "date": "2026-11-02",
-      "title": "cjpais / Handy",
-      "source": "github"
-    },
-    "06db34233a176158": {
-      "date": "2026-11-02",
-      "title": "kornia / kornia",
-      "source": "github"
-    },
-    "af11c4a85f03c799": {
-      "date": "2026-11-02",
-      "title": "beenuar / AiSOC",
-      "source": "github"
-    },
-    "613a41025d1254b3": {
-      "date": "2026-11-02",
-      "title": "anomalyco / hex",
-      "source": "github"
-    },
-    "efa40a1e188a4896": {
-      "date": "2026-11-02",
-      "title": "patchy631 / ai-engineering-hub",
-      "source": "github"
-    },
     "bdf0bd709a7a2c18": {
       "date": "2026-11-03",
       "title": "Astra can read and write weights to improve Qwen",
@@ -4810,6 +4645,146 @@
     "64499d452785b97c": {
       "date": "2026-12-02",
       "title": "Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake",
+      "source": "devto"
+    },
+    "f6c7bedde0bc9734": {
+      "date": "2026-12-03",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "source": "hackernews"
+    },
+    "3e1eb8dadbc0896e": {
+      "date": "2026-12-03",
+      "title": "Prelude 9B open European model",
+      "source": "hackernews"
+    },
+    "415b2476ba5337f6": {
+      "date": "2026-12-03",
+      "title": "Rex is now available to everyone",
+      "source": "hackernews"
+    },
+    "a7921dfae08071eb": {
+      "date": "2026-12-03",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "source": "hackernews"
+    },
+    "f95c9e59313a0c0b": {
+      "date": "2026-12-03",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "source": "hackernews"
+    },
+    "92c3c483f8c6dfa3": {
+      "date": "2026-12-03",
+      "title": "Laravel for COBOL",
+      "source": "hackernews"
+    },
+    "d1640a6d7ddc29cd": {
+      "date": "2026-12-03",
+      "title": "NixOS 26.11",
+      "source": "hackernews"
+    },
+    "605d62e0e167dc8c": {
+      "date": "2026-12-03",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "source": "hackernews"
+    },
+    "f3e28ecb9ef58e20": {
+      "date": "2026-12-03",
+      "title": "Launching S3 Wormhole",
+      "source": "hackernews"
+    },
+    "555de6079aa2e15a": {
+      "date": "2026-12-03",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "source": "hackernews"
+    },
+    "9082d1de55009edb": {
+      "date": "2026-12-03",
+      "title": "VoxFusion Command Mode",
+      "source": "producthunt"
+    },
+    "9b9d18ca767e2daa": {
+      "date": "2026-12-03",
+      "title": "athletedata MCP",
+      "source": "producthunt"
+    },
+    "44014c01bb17f038": {
+      "date": "2026-12-03",
+      "title": "Backdrop",
+      "source": "producthunt"
+    },
+    "cc2b105c47fe6f6d": {
+      "date": "2026-12-03",
+      "title": "siliXon",
+      "source": "producthunt"
+    },
+    "755c82b026df7dd8": {
+      "date": "2026-12-03",
+      "title": "Waku Agent",
+      "source": "producthunt"
+    },
+    "a92c4a9d1cf55fe7": {
+      "date": "2026-12-03",
+      "title": "Capstacker",
+      "source": "producthunt"
+    },
+    "53856343af5e183c": {
+      "date": "2026-12-03",
+      "title": "Dark Studio",
+      "source": "producthunt"
+    },
+    "6b6d9ab7035866c7": {
+      "date": "2026-12-03",
+      "title": "Faraday for iPhone",
+      "source": "producthunt"
+    },
+    "98a768029e649892": {
+      "date": "2026-12-03",
+      "title": "The Third Cup: A Place to Land",
+      "source": "devto"
+    },
+    "0dd8f16bab27d788": {
+      "date": "2026-12-03",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "source": "devto"
+    },
+    "4655ada87dffd31d": {
+      "date": "2026-12-03",
+      "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
+      "source": "devto"
+    },
+    "861e1c4de9a3ee25": {
+      "date": "2026-12-03",
+      "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+      "source": "devto"
+    },
+    "272af45eac1ec870": {
+      "date": "2026-12-03",
+      "title": "🛠️🐈 Catbot's Job Hunting Tool",
+      "source": "devto"
+    },
+    "3a6870afa3a41aef": {
+      "date": "2026-12-03",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?",
+      "source": "devto"
+    },
+    "ddb4f6dc32313078": {
+      "date": "2026-12-03",
+      "title": "Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter",
+      "source": "devto"
+    },
+    "47e5de7f02ce8b1c": {
+      "date": "2026-12-03",
+      "title": "Open source, but you have to pay 😂",
+      "source": "devto"
+    },
+    "586386c31cae7614": {
+      "date": "2026-12-03",
+      "title": "Trading maintenance branches for build complexity",
+      "source": "devto"
+    },
+    "7c124399dfd98022": {
+      "date": "2026-12-03",
+      "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
       "source": "devto"
     }
   }
