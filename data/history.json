@@ -1,192 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T22:00:07.560331",
+  "last_updated": "2026-12-04T11:27:57.542276",
   "sent_items": {
-    "bdf0bd709a7a2c18": {
-      "date": "2026-11-03",
-      "title": "Astra can read and write weights to improve Qwen",
-      "source": "hackernews"
-    },
-    "f4425d0b7b417940": {
-      "date": "2026-11-03",
-      "title": "If you love a website, back it up",
-      "source": "hackernews"
-    },
-    "676c6f9502305105": {
-      "date": "2026-11-03",
-      "title": "US boy names that became girl names and vice versa",
-      "source": "hackernews"
-    },
-    "f2c704bb3f56f7a9": {
-      "date": "2026-11-03",
-      "title": "Show HN: Warsaw in voxels – An interactive 3D map of the city centre",
-      "source": "hackernews"
-    },
-    "8c23996cc7fd0dbe": {
-      "date": "2026-11-03",
-      "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-      "source": "hackernews"
-    },
-    "2e9e520178924e72": {
-      "date": "2026-11-03",
-      "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
-      "source": "hackernews"
-    },
-    "32aa225393363bd0": {
-      "date": "2026-11-03",
-      "title": "Show HN: Hacker Times, a New York Times-Inspired Version Hacker News",
-      "source": "hackernews"
-    },
-    "3c1e8db58a3eb1b9": {
-      "date": "2026-11-03",
-      "title": "DiscImageStudio: burn visible artwork onto CDs, DVDs and Blu-ray discs",
-      "source": "hackernews"
-    },
-    "dbf3d3e19589e387": {
-      "date": "2026-11-03",
-      "title": "Scaling Git at OpenAI",
-      "source": "hackernews"
-    },
-    "48e5f3dbc23c4c6e": {
-      "date": "2026-11-03",
-      "title": "Resisting Cognitive Surrender",
-      "source": "hackernews"
-    },
-    "7b0876bf928e96f6": {
-      "date": "2026-11-03",
-      "title": "Help",
-      "source": "producthunt"
-    },
-    "73a75023de245f18": {
-      "date": "2026-11-03",
-      "title": "Hyperresearch",
-      "source": "producthunt"
-    },
-    "8949acd40ede6643": {
-      "date": "2026-11-03",
-      "title": "diff-tour",
-      "source": "producthunt"
-    },
-    "a28138ed6566bdac": {
-      "date": "2026-11-03",
-      "title": "Xmind 2027",
-      "source": "producthunt"
-    },
-    "d5a703d2857020be": {
-      "date": "2026-11-03",
-      "title": "Agent Inbox",
-      "source": "producthunt"
-    },
-    "cca0519921fb2d13": {
-      "date": "2026-11-03",
-      "title": "Display 1.0",
-      "source": "producthunt"
-    },
-    "ecce19939883d176": {
-      "date": "2026-11-03",
-      "title": "Friday Work",
-      "source": "producthunt"
-    },
-    "5efa2e88c55fa604": {
-      "date": "2026-11-03",
-      "title": "Cedric AI for Meetings",
-      "source": "producthunt"
-    },
-    "ebad180f5aa6f0ea": {
-      "date": "2026-11-03",
-      "title": "This is my first HacktoberFest, and I don't know what to feel.",
-      "source": "devto"
-    },
-    "ef410c033264f1e6": {
-      "date": "2026-11-03",
-      "title": "Butter Scraped Over Too Much Bread",
-      "source": "devto"
-    },
-    "b2e00e37c1f8f242": {
-      "date": "2026-11-03",
-      "title": "gp-grid: A Free, Open-Source TypeScript Data Grid for React, Vue, and Angular (No Paywalled Features",
-      "source": "devto"
-    },
-    "c8fda89917fbce50": {
-      "date": "2026-11-03",
-      "title": "I shipped my biggest project ever and felt… nothing",
-      "source": "devto"
-    },
-    "d6a665da7a8dede6": {
-      "date": "2026-11-03",
-      "title": "Two Truths and a Lie: Developer Edition.",
-      "source": "devto"
-    },
-    "25567fed756385b4": {
-      "date": "2026-11-03",
-      "title": "I built a 3D game about my Nigerian childhood (and I'm not a game developer)",
-      "source": "devto"
-    },
-    "37f5853811a01582": {
-      "date": "2026-11-03",
-      "title": "Does AbortSignal Cancel a Node.js Database Query? 4 Drivers Tested",
-      "source": "devto"
-    },
-    "0e94fccdd27f00e2": {
-      "date": "2026-11-03",
-      "title": "I Built a Visual System Design Reference — Switch Any Architecture Between AWS, Azure, GCP & Open So",
-      "source": "devto"
-    },
-    "e6f3cd816f5deaca": {
-      "date": "2026-11-03",
-      "title": "Gemma 4 in Rust on TorchTPU: A Native TPU Rig With PyO3 and MCP",
-      "source": "devto"
-    },
-    "5bc257d3b0c37cd6": {
-      "date": "2026-11-03",
-      "title": "I Built LLM Explained: 43 Interactive Pages That Take You From Tokens to AI Agents",
-      "source": "devto"
-    },
-    "f3ff53581488ea83": {
-      "date": "2026-11-03",
-      "title": "vercel-labs / agent-desktop",
-      "source": "github"
-    },
-    "76a267c59bdc6676": {
-      "date": "2026-11-03",
-      "title": "D4Vinci / Scrapling",
-      "source": "github"
-    },
-    "3a0b0b37a392aba3": {
-      "date": "2026-11-03",
-      "title": "hyprwm / Hyprland",
-      "source": "github"
-    },
-    "586dee9a79c184f7": {
-      "date": "2026-11-03",
-      "title": "FlashML-org / FreeToken",
-      "source": "github"
-    },
-    "d8699931bd0d7791": {
-      "date": "2026-11-03",
-      "title": "JustVugg / colibri",
-      "source": "github"
-    },
-    "77049851f70b183b": {
-      "date": "2026-11-03",
-      "title": "max-sixty / worktrunk",
-      "source": "github"
-    },
-    "e596fc31d0dc4f76": {
-      "date": "2026-11-03",
-      "title": "paperclipai / paperclip",
-      "source": "github"
-    },
-    "971dc80d24870e3a": {
-      "date": "2026-11-03",
-      "title": "karpathy / nanochat",
-      "source": "github"
-    },
-    "d2f39386e20eb773": {
-      "date": "2026-11-03",
-      "title": "p-e-w / heretic",
-      "source": "github"
-    },
     "70ab689058cef839": {
       "date": "2026-11-04",
       "title": "Jailbreaking my car's navigation system just so I can change the time",
@@ -4786,6 +4601,121 @@
       "date": "2026-12-03",
       "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
       "source": "devto"
+    },
+    "9b38e0b544079318": {
+      "date": "2026-12-04",
+      "title": "I quit big tech to build with AI",
+      "source": "hackernews"
+    },
+    "f84043ad99d93b73": {
+      "date": "2026-12-04",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "source": "hackernews"
+    },
+    "cd7a4a309d0d7c6a": {
+      "date": "2026-12-04",
+      "title": "Intellectual Debt After Generative AI",
+      "source": "hackernews"
+    },
+    "ce6049b8d6a843ce": {
+      "date": "2026-12-04",
+      "title": "Future of Software Is Open Source",
+      "source": "hackernews"
+    },
+    "058feff56ee797f7": {
+      "date": "2026-12-04",
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "source": "hackernews"
+    },
+    "7f333cda4e9dc5a1": {
+      "date": "2026-12-04",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "source": "hackernews"
+    },
+    "1afe0f51096b4ae4": {
+      "date": "2026-12-04",
+      "title": "Avoiding embarrassment is getting expensive",
+      "source": "hackernews"
+    },
+    "7632482e2c0f240d": {
+      "date": "2026-12-04",
+      "title": "An OS with no threads: The Actor Model",
+      "source": "hackernews"
+    },
+    "4346973da02eb680": {
+      "date": "2026-12-04",
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "source": "devto"
+    },
+    "51f83e44856285f3": {
+      "date": "2026-12-04",
+      "title": "Catbot Skin Update and Performance Optimization 🪞",
+      "source": "devto"
+    },
+    "a91f90856e5c00d2": {
+      "date": "2026-12-04",
+      "title": "SQLite for JavaScript bundles, plus a distributed version on Lambda",
+      "source": "devto"
+    },
+    "8e4686d1a6b4f956": {
+      "date": "2026-12-04",
+      "title": "A Little Appreciation for the Brains Behind Brain Buffering 🧠",
+      "source": "devto"
+    },
+    "36d468563acf9266": {
+      "date": "2026-12-04",
+      "title": "What this week's quantum-safe SSH warning means for my own servers",
+      "source": "devto"
+    },
+    "c20df4b69be7be94": {
+      "date": "2026-12-04",
+      "title": "System Colors in CSS",
+      "source": "devto"
+    },
+    "46ef07f4d2931a2d": {
+      "date": "2026-12-04",
+      "title": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit",
+      "source": "devto"
+    },
+    "25b624adae5258da": {
+      "date": "2026-12-04",
+      "title": "The More I Learn About Programming, the Less I Feel I Know",
+      "source": "devto"
+    },
+    "7271bdc74d85231a": {
+      "date": "2026-12-04",
+      "title": "Dots for ChatGPT Plus",
+      "source": "producthunt"
+    },
+    "5d0132434e09424e": {
+      "date": "2026-12-04",
+      "title": "Deeta",
+      "source": "producthunt"
+    },
+    "7cc6b077d3a93ab9": {
+      "date": "2026-12-04",
+      "title": "Capies",
+      "source": "producthunt"
+    },
+    "fbd80249c8669b21": {
+      "date": "2026-12-04",
+      "title": "MAI Transcribe 2.5",
+      "source": "producthunt"
+    },
+    "faac5014439c8b14": {
+      "date": "2026-12-04",
+      "title": "AI Mobile Testing",
+      "source": "producthunt"
+    },
+    "8ff63f71701b2129": {
+      "date": "2026-12-04",
+      "title": "sploithound",
+      "source": "producthunt"
+    },
+    "837eddf5a9c8b6f3": {
+      "date": "2026-12-04",
+      "title": "MiniMax M4",
+      "source": "producthunt"
     }
   }
 }
