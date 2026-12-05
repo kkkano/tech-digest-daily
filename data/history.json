@@ -1,157 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T11:27:57.542276",
+  "last_updated": "2026-12-05T04:01:44.293195",
   "sent_items": {
-    "70ab689058cef839": {
-      "date": "2026-11-04",
-      "title": "Jailbreaking my car's navigation system just so I can change the time",
-      "source": "hackernews"
-    },
-    "ab1728508583fdde": {
-      "date": "2026-11-04",
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-      "source": "hackernews"
-    },
-    "bc764ed3b8fcd533": {
-      "date": "2026-11-04",
-      "title": "Stringman, an $800 open-source room scale gripper robot",
-      "source": "hackernews"
-    },
-    "a4df15e2609a100e": {
-      "date": "2026-11-04",
-      "title": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
-      "source": "hackernews"
-    },
-    "957f56d221d95890": {
-      "date": "2026-11-04",
-      "title": "Safari introduces Adaptive Dark Mode in 27.3",
-      "source": "hackernews"
-    },
-    "f6211dd695228fcc": {
-      "date": "2026-11-04",
-      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
-      "source": "hackernews"
-    },
-    "3bc1b0b8eaac3153": {
-      "date": "2026-11-04",
-      "title": "Show HN: HackerTV – HN's most-recommended Youtube videos as 24/7 TV channels",
-      "source": "hackernews"
-    },
-    "040045da2a7e4cc1": {
-      "date": "2026-11-04",
-      "title": "The Internals of PostgreSQL",
-      "source": "hackernews"
-    },
-    "e5ad0781641364e5": {
-      "date": "2026-11-04",
-      "title": "Japan's Jimi 'Mundane' Halloween Costumes of 2026",
-      "source": "hackernews"
-    },
-    "9ef8bca953631480": {
-      "date": "2026-11-04",
-      "title": "Microsoft fixes a Windows 11 annoyance as PC revenue declines",
-      "source": "hackernews"
-    },
-    "d157e17fc9e662de": {
-      "date": "2026-11-04",
-      "title": "Akema",
-      "source": "producthunt"
-    },
-    "388eee898204c124": {
-      "date": "2026-11-04",
-      "title": "Beamfy",
-      "source": "producthunt"
-    },
-    "77afef12a618e670": {
-      "date": "2026-11-04",
-      "title": "nana",
-      "source": "producthunt"
-    },
-    "ca67163e8ea57d5c": {
-      "date": "2026-11-04",
-      "title": "SUN Web & API",
-      "source": "producthunt"
-    },
-    "cfcc5fbebe1f0461": {
-      "date": "2026-11-04",
-      "title": "Scrawl",
-      "source": "producthunt"
-    },
-    "a66cd0dc5512bfe2": {
-      "date": "2026-11-04",
-      "title": "Wavefunction",
-      "source": "producthunt"
-    },
-    "6d45bb01491e8f02": {
-      "date": "2026-11-04",
-      "title": "One Roof",
-      "source": "producthunt"
-    },
-    "79aa0428cbe2b115": {
-      "date": "2026-11-04",
-      "title": "One Last Post, and a Proper Goodbye",
-      "source": "devto"
-    },
-    "5d70083443507b9c": {
-      "date": "2026-11-04",
-      "title": "That's a Wrap on Hacktoberfest 2026! 🎃👻",
-      "source": "devto"
-    },
-    "2e8f081678e0e7c5": {
-      "date": "2026-11-04",
-      "title": "I lost half a day to an n8n workflow that was \"working.\" It never ran.",
-      "source": "devto"
-    },
-    "802ffcb44ef54f8b": {
-      "date": "2026-11-04",
-      "title": "Let's see where you code!",
-      "source": "devto"
-    },
-    "6e15e90f248685fc": {
-      "date": "2026-11-04",
-      "title": "Rack Before You Remember",
-      "source": "devto"
-    },
-    "f03c0c79a4360115": {
-      "date": "2026-11-04",
-      "title": "Stop Generating Changelogs from Git Commits: How I Fixed the 'WHY' Problem in ChangelogBot",
-      "source": "devto"
-    },
-    "834073b9e69ce4d5": {
-      "date": "2026-11-04",
-      "title": "I Let AI Build a Feature Without Giving It the Full Context",
-      "source": "devto"
-    },
-    "610b57a4978086fd": {
-      "date": "2026-11-04",
-      "title": "Your Database Has Backups. Have You Ever Tried Restoring One?",
-      "source": "devto"
-    },
-    "b69151a6e6b427a0": {
-      "date": "2026-11-04",
-      "title": "FastAPI 0.162.0 fixes a required checkbox that was never actually required",
-      "source": "devto"
-    },
-    "57d919272972f08f": {
-      "date": "2026-11-04",
-      "title": "Writing code for a computer that is mostly asleep",
-      "source": "devto"
-    },
-    "76d7fff5eff11c64": {
-      "date": "2026-11-04",
-      "title": "spotify / portal-ai-plugins",
-      "source": "github"
-    },
-    "eeaf9b0a846d0e4c": {
-      "date": "2026-11-04",
-      "title": "floci-io / floci",
-      "source": "github"
-    },
-    "e693c29af62039d3": {
-      "date": "2026-11-04",
-      "title": "Usagi-org / ai-goofish-monitor",
-      "source": "github"
-    },
     "e0063faa53a43691": {
       "date": "2026-11-05",
       "title": "AI is forcing us to pay off 40 years of technical debt",
@@ -4716,6 +4566,156 @@
       "date": "2026-12-04",
       "title": "MiniMax M4",
       "source": "producthunt"
+    },
+    "7674482bbb29e3db": {
+      "date": "2026-12-05",
+      "title": "Stuck Hunt",
+      "source": "producthunt"
+    },
+    "4ff1a476041aa7c6": {
+      "date": "2026-12-05",
+      "title": "Netclicker",
+      "source": "producthunt"
+    },
+    "707028a6ea18cbf8": {
+      "date": "2026-12-05",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "source": "hackernews"
+    },
+    "d863de9fb3662071": {
+      "date": "2026-12-05",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "source": "hackernews"
+    },
+    "f45c7f959748a8a3": {
+      "date": "2026-12-05",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "source": "hackernews"
+    },
+    "b4b8031ba62b319d": {
+      "date": "2026-12-05",
+      "title": "Claude still falls for old jailbreak exploits",
+      "source": "hackernews"
+    },
+    "71f10941abb679df": {
+      "date": "2026-12-05",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "source": "hackernews"
+    },
+    "0b555ef6ffa4f30e": {
+      "date": "2026-12-05",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "source": "hackernews"
+    },
+    "13c4e0f33f85af61": {
+      "date": "2026-12-05",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "source": "hackernews"
+    },
+    "c91dc5f7daf988fa": {
+      "date": "2026-12-05",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "source": "hackernews"
+    },
+    "98e28417bbe9a949": {
+      "date": "2026-12-05",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "source": "hackernews"
+    },
+    "548ccd4810ac2613": {
+      "date": "2026-12-05",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "source": "hackernews"
+    },
+    "817701207d232d93": {
+      "date": "2026-12-05",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "source": "devto"
+    },
+    "41741b89a66a50e0": {
+      "date": "2026-12-05",
+      "title": "What was your win this week?",
+      "source": "devto"
+    },
+    "5f97f28c3efe6574": {
+      "date": "2026-12-05",
+      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+      "source": "devto"
+    },
+    "4ddb1589b42dd1a8": {
+      "date": "2026-12-05",
+      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Go",
+      "source": "devto"
+    },
+    "88b67ce46c31080f": {
+      "date": "2026-12-05",
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "source": "devto"
+    },
+    "f6b608b9f1ade3a7": {
+      "date": "2026-12-05",
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "source": "devto"
+    },
+    "538fb66373114add": {
+      "date": "2026-12-05",
+      "title": "☕ The Weekly Coffee #01 💟",
+      "source": "devto"
+    },
+    "afba4a0bc3e19ee9": {
+      "date": "2026-12-05",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "source": "devto"
+    },
+    "879d2c94d8dd7668": {
+      "date": "2026-12-05",
+      "title": "Day 99: One Link Short and a Header I Did Not Send",
+      "source": "devto"
+    },
+    "80b6ae0123215606": {
+      "date": "2026-12-05",
+      "title": "What Becoming a Developer Taught Me",
+      "source": "devto"
+    },
+    "f3122bddcd296e49": {
+      "date": "2026-12-05",
+      "title": "bitcoin / bitcoin",
+      "source": "github"
+    },
+    "b7b6ea2f1b3745d5": {
+      "date": "2026-12-05",
+      "title": "thesysdev / openui",
+      "source": "github"
+    },
+    "9bff854870966584": {
+      "date": "2026-12-05",
+      "title": "andrewyng / openworker",
+      "source": "github"
+    },
+    "f267aa447fb16778": {
+      "date": "2026-12-05",
+      "title": "Universidade-Livre / ciencia-da-computacao",
+      "source": "github"
+    },
+    "83b21638f7352bf9": {
+      "date": "2026-12-05",
+      "title": "ravindu644 / Droidspaces-OSS",
+      "source": "github"
+    },
+    "c1274a37282698c1": {
+      "date": "2026-12-05",
+      "title": "BitterSecurity / Decepticon",
+      "source": "github"
+    },
+    "e342feb7810dbf5d": {
+      "date": "2026-12-05",
+      "title": "Infisical / infisical",
+      "source": "github"
+    },
+    "afdace39e7492d8a": {
+      "date": "2026-12-05",
+      "title": "TauricResearch / TradingAgents",
+      "source": "github"
     }
   }
 }
