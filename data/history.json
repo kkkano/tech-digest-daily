@@ -1,177 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-06T03:41:30.133374",
+  "last_updated": "2026-12-07T04:00:43.042494",
   "sent_items": {
-    "de4a86af4af11b2c": {
-      "date": "2026-11-06",
-      "title": "sshole",
-      "source": "hackernews"
-    },
-    "a36b75d6368ee8f6": {
-      "date": "2026-11-06",
-      "title": "Alpine Linux Security Advisory: OpenSSH-server password authentication bypass",
-      "source": "hackernews"
-    },
-    "6efc00abc1aa13bf": {
-      "date": "2026-11-06",
-      "title": "Claude Code sends your email address to websites",
-      "source": "hackernews"
-    },
-    "cb94b5b998f7844a": {
-      "date": "2026-11-06",
-      "title": "Search for everyone",
-      "source": "hackernews"
-    },
-    "513ae11503c4d5a5": {
-      "date": "2026-11-06",
-      "title": "MS Paint Remote Code Execution Vulnerability",
-      "source": "hackernews"
-    },
-    "445d1f8a4a77e2d6": {
-      "date": "2026-11-06",
-      "title": "Window Sweaters",
-      "source": "hackernews"
-    },
-    "502687729cd2f976": {
-      "date": "2026-11-06",
-      "title": "The Hackintosh Reborn",
-      "source": "hackernews"
-    },
-    "277aff7b44d339c1": {
-      "date": "2026-11-06",
-      "title": "Tencent Launches Hy4, One of the Leading Open-Source AI Models",
-      "source": "hackernews"
-    },
-    "63d91c874eeca1b4": {
-      "date": "2026-11-06",
-      "title": "Inkling 2 Small",
-      "source": "hackernews"
-    },
-    "d7f94fb6efa34d65": {
-      "date": "2026-11-06",
-      "title": "Show HN: Firenook – Firebase emulators in Rust: 40× faster writes, 10× less RAM",
-      "source": "hackernews"
-    },
-    "94d12dc43f38ac46": {
-      "date": "2026-11-06",
-      "title": "Maritime",
-      "source": "producthunt"
-    },
-    "96d82d046ec6d7b0": {
-      "date": "2026-11-06",
-      "title": "Glasshand",
-      "source": "producthunt"
-    },
-    "25a5a665d7431513": {
-      "date": "2026-11-06",
-      "title": "Paws",
-      "source": "producthunt"
-    },
-    "6aaaef2ce5fc15d2": {
-      "date": "2026-11-06",
-      "title": "Stitch.ai",
-      "source": "producthunt"
-    },
-    "f55369884d619cbd": {
-      "date": "2026-11-06",
-      "title": "Tao Browser",
-      "source": "producthunt"
-    },
-    "0318700fc043f0b6": {
-      "date": "2026-11-06",
-      "title": "Pushary for Teams",
-      "source": "producthunt"
-    },
-    "1f0486c69f82e34f": {
-      "date": "2026-11-06",
-      "title": "Living Brain",
-      "source": "producthunt"
-    },
-    "835ef976e2f5ec56": {
-      "date": "2026-11-06",
-      "title": "AI Employees by Easy-Peasy.AI",
-      "source": "producthunt"
-    },
-    "3af311e17e3f8d55": {
-      "date": "2026-11-06",
-      "title": "Congrats to the Kaggle Benchmarking Challenge Winners!",
-      "source": "devto"
-    },
-    "c0b2b7f09f05b9e6": {
-      "date": "2026-11-06",
-      "title": "Don't Write Markdown Files for Your Coding Agent. Write Scripts.",
-      "source": "devto"
-    },
-    "6c96ce1049cb7936": {
-      "date": "2026-11-06",
-      "title": "Plan Stamping, for Software",
-      "source": "devto"
-    },
-    "4207e8422637ecc5": {
-      "date": "2026-11-06",
-      "title": "A Maintainer's Advice on Contributing to Open Source in 2026",
-      "source": "devto"
-    },
-    "4ca7892c81c62e8a": {
-      "date": "2026-11-06",
-      "title": "WebMCP Attack Lab: Can an E-Shop Hijack Your AI Agent?",
-      "source": "devto"
-    },
-    "875c681b38496fc1": {
-      "date": "2026-11-06",
-      "title": "Android 17 on a 4.9 Kernel: LineageOS 24.0 on the Pixel 3a",
-      "source": "devto"
-    },
-    "0301efb1b53fd32a": {
-      "date": "2026-11-06",
-      "title": "An AI Testing Presentation Became the Final Push for Organizational Change at My Company",
-      "source": "devto"
-    },
-    "cefaccb89ec69433": {
-      "date": "2026-11-06",
-      "title": "Trocar de provedor não deveria ser uma dor de cabeça",
-      "source": "devto"
-    },
-    "93e289fb642b855f": {
-      "date": "2026-11-06",
-      "title": "From Google Drive to Syncthing over Tailscale",
-      "source": "devto"
-    },
-    "6bbb3d4ece3d27d9": {
-      "date": "2026-11-06",
-      "title": "The Fibonacci Spiral Is Secretly a Straight Line",
-      "source": "devto"
-    },
-    "8ed11f9c07a08ee3": {
-      "date": "2026-11-06",
-      "title": "garrytan / gstack",
-      "source": "github"
-    },
-    "69c7eb76fe0b1fcc": {
-      "date": "2026-11-06",
-      "title": "google / skills",
-      "source": "github"
-    },
-    "c34811c59d2df7cc": {
-      "date": "2026-11-06",
-      "title": "vercel-labs / agent-browser",
-      "source": "github"
-    },
-    "1b3010101444e047": {
-      "date": "2026-11-06",
-      "title": "scenario-labs / skills",
-      "source": "github"
-    },
-    "30408734ead09cf2": {
-      "date": "2026-11-06",
-      "title": "ConardLi / garden-skills",
-      "source": "github"
-    },
-    "104b57e9a4316877": {
-      "date": "2026-11-06",
-      "title": "microsoft / VibeVoice",
-      "source": "github"
-    },
     "e896324e5e8b7801": {
       "date": "2026-11-07",
       "title": "Tesla to wind down Cybertruck production",
@@ -4715,6 +4545,156 @@
     "b134c9e9da86fcae": {
       "date": "2026-12-06",
       "title": "ArnasDon / wacrm",
+      "source": "github"
+    },
+    "2b2c8dfbc1baaf8c": {
+      "date": "2026-12-07",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "source": "hackernews"
+    },
+    "815858912d8e01d2": {
+      "date": "2026-12-07",
+      "title": "LLM UI smells and how to avoid them",
+      "source": "hackernews"
+    },
+    "fd9dc5cb4ea3e93d": {
+      "date": "2026-12-07",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "source": "hackernews"
+    },
+    "5d6fe895dca0ccff": {
+      "date": "2026-12-07",
+      "title": "I randomly started caring about coconut water",
+      "source": "hackernews"
+    },
+    "d7db7ebe836ea606": {
+      "date": "2026-12-07",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "source": "hackernews"
+    },
+    "1d407593154005fd": {
+      "date": "2026-12-07",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "source": "hackernews"
+    },
+    "22c404767f3aca5b": {
+      "date": "2026-12-07",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "source": "hackernews"
+    },
+    "946b9b40ca965761": {
+      "date": "2026-12-07",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "source": "hackernews"
+    },
+    "8861b5a361e5c03e": {
+      "date": "2026-12-07",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "source": "hackernews"
+    },
+    "6cfb74bc95cb415a": {
+      "date": "2026-12-07",
+      "title": "The Arraylist That Never Moves",
+      "source": "hackernews"
+    },
+    "1edbebb89b75745e": {
+      "date": "2026-12-07",
+      "title": "2026 Year in Code",
+      "source": "producthunt"
+    },
+    "95072406958e3b78": {
+      "date": "2026-12-07",
+      "title": "Taonest",
+      "source": "producthunt"
+    },
+    "5091f54ac5ff4f98": {
+      "date": "2026-12-07",
+      "title": "HideTheRest",
+      "source": "producthunt"
+    },
+    "3ef1be024386ea71": {
+      "date": "2026-12-07",
+      "title": "Qwen4-35B-A3B",
+      "source": "producthunt"
+    },
+    "a3da6af2e94487c3": {
+      "date": "2026-12-07",
+      "title": "Rex by Superlogical",
+      "source": "producthunt"
+    },
+    "17fb4e4f18c56b30": {
+      "date": "2026-12-07",
+      "title": "Spyfolio",
+      "source": "producthunt"
+    },
+    "568599e756a0190c": {
+      "date": "2026-12-07",
+      "title": "the kluc",
+      "source": "producthunt"
+    },
+    "53df03651f0d856c": {
+      "date": "2026-12-07",
+      "title": "PandaProbe",
+      "source": "producthunt"
+    },
+    "1d972656b48ac5d7": {
+      "date": "2026-12-07",
+      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+      "source": "devto"
+    },
+    "a9598d91c7c6259b": {
+      "date": "2026-12-07",
+      "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
+      "source": "devto"
+    },
+    "2db06969756e3813": {
+      "date": "2026-12-07",
+      "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "cb0f0fe697c33c68": {
+      "date": "2026-12-07",
+      "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
+      "source": "devto"
+    },
+    "526294e1ef37dcea": {
+      "date": "2026-12-07",
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "source": "devto"
+    },
+    "9d0e6004c12fb60a": {
+      "date": "2026-12-07",
+      "title": "I swapped nginx for Caddy and lost my access log without noticing",
+      "source": "devto"
+    },
+    "87aae6b906fb7196": {
+      "date": "2026-12-07",
+      "title": "browser() — A React API for Browser-Only UI 🎉",
+      "source": "devto"
+    },
+    "3fdbeedd30fbb6ef": {
+      "date": "2026-12-07",
+      "title": "From Slides to Websites: I Gave My Speaker Notes a Promotion",
+      "source": "devto"
+    },
+    "9227b90dc7f299e9": {
+      "date": "2026-12-07",
+      "title": "Hashing an open file in Rust without /dev/fd",
+      "source": "devto"
+    },
+    "5015eb6586cc0142": {
+      "date": "2026-12-07",
+      "title": "Steer Your Coding Agents, Don't Babysit Them",
+      "source": "devto"
+    },
+    "60ba9c3915b57cd2": {
+      "date": "2026-12-07",
+      "title": "jesdga95 / basalt",
+      "source": "github"
+    },
+    "bb8d66ca1238326e": {
+      "date": "2026-12-07",
+      "title": "RinDig / icm-architect",
       "source": "github"
     }
   }
