@@ -1,177 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T08:05:43.710736",
+  "last_updated": "2026-12-09T07:18:05.901256",
   "sent_items": {
-    "26c9e1023a7f6472": {
-      "date": "2026-11-08",
-      "title": "Need for Speed Underground 2 online in the browser",
-      "source": "hackernews"
-    },
-    "be4d91b5c9794e78": {
-      "date": "2026-11-08",
-      "title": "The end of Microsoft Research's AI Frontiers group",
-      "source": "hackernews"
-    },
-    "9409b8e123f399af": {
-      "date": "2026-11-08",
-      "title": "Apple’s grey list: Words and phrases your iPhone won’t help you spell",
-      "source": "hackernews"
-    },
-    "b0f675ddb9e395df": {
-      "date": "2026-11-08",
-      "title": "What I run on my $10 USD OpenStick homelab",
-      "source": "hackernews"
-    },
-    "1dd53774aab21584": {
-      "date": "2026-11-08",
-      "title": "MaxxBench – \"Nice DeepSWE score. But is it true?\"",
-      "source": "hackernews"
-    },
-    "f0271476e2c61e58": {
-      "date": "2026-11-08",
-      "title": "Show HN: Coldframe, a honeypot that poses as a supermarket fridge controller",
-      "source": "hackernews"
-    },
-    "58446340156dd2d4": {
-      "date": "2026-11-08",
-      "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-      "source": "hackernews"
-    },
-    "ba9e82b9d7e08d4e": {
-      "date": "2026-11-08",
-      "title": "Uranium cubes reveal why the German nuclear project failed",
-      "source": "hackernews"
-    },
-    "b9116326703f90a7": {
-      "date": "2026-11-08",
-      "title": "GitHub New pull request overview page in public preview",
-      "source": "hackernews"
-    },
-    "9e21cade4343fdd6": {
-      "date": "2026-11-08",
-      "title": "Making any integer with four 2s (2025)",
-      "source": "hackernews"
-    },
-    "f726f481e0111db6": {
-      "date": "2026-11-08",
-      "title": "kayet",
-      "source": "producthunt"
-    },
-    "c94f88ffc1ad9607": {
-      "date": "2026-11-08",
-      "title": "Exa Monitors v2",
-      "source": "producthunt"
-    },
-    "8b6e960091c3d1bd": {
-      "date": "2026-11-08",
-      "title": "Sequence Tool",
-      "source": "producthunt"
-    },
-    "958358551e19e6f7": {
-      "date": "2026-11-08",
-      "title": "Capnot",
-      "source": "producthunt"
-    },
-    "844f0f84299dedc8": {
-      "date": "2026-11-08",
-      "title": "Instagram Edits for Desktop",
-      "source": "producthunt"
-    },
-    "40c1bdd10d6c5ae4": {
-      "date": "2026-11-08",
-      "title": "Google Omni 1.2 Flash",
-      "source": "producthunt"
-    },
-    "304e5b7383883cd7": {
-      "date": "2026-11-08",
-      "title": "Building RailPulse AI: Deploying an Open-Source Railway Dispatch Agent with Gemma and Google Cloud R",
-      "source": "devto"
-    },
-    "2b5fb741e67c7675": {
-      "date": "2026-11-08",
-      "title": "Ubuntu Core Desktop Is Coming in 27.04 - And It Kills sudo apt (But Maybe That Is the Point?)",
-      "source": "devto"
-    },
-    "c3d11016e0b5c092": {
-      "date": "2026-11-08",
-      "title": "Windows won't let you own Win+Shift+S. So I hooked the keyboard in Python.",
-      "source": "devto"
-    },
-    "0a9036608ad9e09e": {
-      "date": "2026-11-08",
-      "title": "I Never Thought I'd Be a Programmer. Yet Here I Am.",
-      "source": "devto"
-    },
-    "223b296686375f00": {
-      "date": "2026-11-08",
-      "title": "You tried git-lrc. Meet LiveReview 👀",
-      "source": "devto"
-    },
-    "8220c834ce3d12ac": {
-      "date": "2026-11-08",
-      "title": "There's a Pattern Hidden in Qwen3.5-0.8B's Neurons That Training Can't Explain",
-      "source": "devto"
-    },
-    "59f2ef312dad671f": {
-      "date": "2026-11-08",
-      "title": "Stop Asking LLMs to Do Math: Client-Side Functions in Flutter GenUI with bloc_signals",
-      "source": "devto"
-    },
-    "e600190fbfe49525": {
-      "date": "2026-11-08",
-      "title": "Containerd 2.4's switch to klauspost's gzip decoder speeds up real image layers by 18%",
-      "source": "devto"
-    },
-    "7be4586092ca45d5": {
-      "date": "2026-11-08",
-      "title": "Exhale: A Breathing Guide That Reads Your Breath While Claude Code Works",
-      "source": "devto"
-    },
-    "36311c1c6e53e4a1": {
-      "date": "2026-11-08",
-      "title": "Your “Private” Search Engine Might Run on Bing. This One Builds Its Own Index",
-      "source": "devto"
-    },
-    "1ae169fb23a902a7": {
-      "date": "2026-11-08",
-      "title": "mattpocock / skills",
-      "source": "github"
-    },
-    "31817dfd77ef0b8a": {
-      "date": "2026-11-08",
-      "title": "meta / astryx",
-      "source": "github"
-    },
-    "be490188feb3a8f7": {
-      "date": "2026-11-08",
-      "title": "sherlock-project / sherlock",
-      "source": "github"
-    },
-    "ad2ba4fee94e3555": {
-      "date": "2026-11-08",
-      "title": "astral-sh / ruff",
-      "source": "github"
-    },
-    "3612263b02aa7e3a": {
-      "date": "2026-11-08",
-      "title": "tailwindlabs / tailwindcss",
-      "source": "github"
-    },
-    "5a6031603e23f51b": {
-      "date": "2026-11-08",
-      "title": "mbillow / localthings",
-      "source": "github"
-    },
-    "a38f6be756e7becb": {
-      "date": "2026-11-08",
-      "title": "ranxianglei / billion-context",
-      "source": "github"
-    },
-    "86d75ee29cf15e9f": {
-      "date": "2026-11-08",
-      "title": "dsx-ai-factory / nvke",
-      "source": "github"
-    },
     "a5f23dd24d671fe3": {
       "date": "2026-11-09",
       "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
@@ -4671,6 +4501,191 @@
       "date": "2026-12-08",
       "title": "tt-a1i / archify",
       "source": "github"
+    },
+    "ff3d671b2afcac86": {
+      "date": "2026-12-09",
+      "title": "Nano Banana 3",
+      "source": "hackernews"
+    },
+    "f724d9ea3451d203": {
+      "date": "2026-12-09",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "source": "hackernews"
+    },
+    "cd91faae6209e4a6": {
+      "date": "2026-12-09",
+      "title": "State of AI, 2026",
+      "source": "hackernews"
+    },
+    "87db295391f7fb68": {
+      "date": "2026-12-09",
+      "title": "Vega",
+      "source": "hackernews"
+    },
+    "c905ffd78c2b0a91": {
+      "date": "2026-12-09",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "source": "hackernews"
+    },
+    "b44c1a775965ef2f": {
+      "date": "2026-12-09",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "source": "hackernews"
+    },
+    "630f537b2be16459": {
+      "date": "2026-12-09",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "source": "hackernews"
+    },
+    "6dccd17f5f4815fa": {
+      "date": "2026-12-09",
+      "title": "Windows Subsystem for macOS",
+      "source": "hackernews"
+    },
+    "af46503cf803da9e": {
+      "date": "2026-12-09",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "source": "hackernews"
+    },
+    "56f90fb07a805841": {
+      "date": "2026-12-09",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "source": "hackernews"
+    },
+    "06b407e52492ae87": {
+      "date": "2026-12-09",
+      "title": "Buffy by Freebuff",
+      "source": "producthunt"
+    },
+    "3a6e562eddb341ae": {
+      "date": "2026-12-09",
+      "title": "Loopback Inbox",
+      "source": "producthunt"
+    },
+    "dab9faf17f7c4d40": {
+      "date": "2026-12-09",
+      "title": "Shotik",
+      "source": "producthunt"
+    },
+    "f8c52421c5b8a322": {
+      "date": "2026-12-09",
+      "title": "Reflex Workflows",
+      "source": "producthunt"
+    },
+    "2a773beca9125738": {
+      "date": "2026-12-09",
+      "title": "Weave Code Max",
+      "source": "producthunt"
+    },
+    "c3e37d9dc3e4bb3e": {
+      "date": "2026-12-09",
+      "title": "Evals by Agnost AI",
+      "source": "producthunt"
+    },
+    "227847a5ef93db30": {
+      "date": "2026-12-09",
+      "title": "Mo for Pull Requests",
+      "source": "producthunt"
+    },
+    "4acbb5106d127b61": {
+      "date": "2026-12-09",
+      "title": "ProhostAI",
+      "source": "producthunt"
+    },
+    "690133b234f5d628": {
+      "date": "2026-12-09",
+      "title": "helm / helm",
+      "source": "github"
+    },
+    "9a16f8b0667e86a0": {
+      "date": "2026-12-09",
+      "title": "ruvnet / ruflo",
+      "source": "github"
+    },
+    "8c8e366b29222f7a": {
+      "date": "2026-12-09",
+      "title": "prettier / prettier",
+      "source": "github"
+    },
+    "6d4e9fa2d9f5a1a8": {
+      "date": "2026-12-09",
+      "title": "fluxcd / flux2",
+      "source": "github"
+    },
+    "4d8e922de101f720": {
+      "date": "2026-12-09",
+      "title": "rohitg00 / ai-engineering-from-scratch",
+      "source": "github"
+    },
+    "8042bfc68ffa4e4a": {
+      "date": "2026-12-09",
+      "title": "elastic / elasticsearch",
+      "source": "github"
+    },
+    "a2c9c4617f9b3de5": {
+      "date": "2026-12-09",
+      "title": "nodejs / node",
+      "source": "github"
+    },
+    "4904be9e5493ce72": {
+      "date": "2026-12-09",
+      "title": "rancher / rancher",
+      "source": "github"
+    },
+    "2844fb5f4495aa40": {
+      "date": "2026-12-09",
+      "title": "goharbor / harbor",
+      "source": "github"
+    },
+    "c0f555a632c9f274": {
+      "date": "2026-12-09",
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "source": "devto"
+    },
+    "08231e65081f002d": {
+      "date": "2026-12-09",
+      "title": "The Third Cup: Our Stories, So Far",
+      "source": "devto"
+    },
+    "80d0acbb383b0af8": {
+      "date": "2026-12-09",
+      "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
+      "source": "devto"
+    },
+    "005d189a5e2799d1": {
+      "date": "2026-12-09",
+      "title": "What a DigitalOcean Droplet's shutdown action actually does",
+      "source": "devto"
+    },
+    "0e2074f5e199e1df": {
+      "date": "2026-12-09",
+      "title": "Why Your Date Formatter Will Silently Print 2026 in January 2027",
+      "source": "devto"
+    },
+    "b7e287702c2fd8e7": {
+      "date": "2026-12-09",
+      "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PA",
+      "source": "devto"
+    },
+    "3d191e63e371a9a1": {
+      "date": "2026-12-09",
+      "title": "BeeEngine & BeeLadybug now speak English, got a new look, and are looking for contributors 🐝🐞",
+      "source": "devto"
+    },
+    "acd7c9fb0cdd5f0a": {
+      "date": "2026-12-09",
+      "title": "Revisiting MicroPython: A Temperature Probe, a Clock, and What a Reading Means",
+      "source": "devto"
+    },
+    "4078595a1dc80e9a": {
+      "date": "2026-12-09",
+      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+      "source": "devto"
+    },
+    "5a30bad0b37c2c16": {
+      "date": "2026-12-09",
+      "title": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕",
+      "source": "devto"
     }
   }
 }
