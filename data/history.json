@@ -1,157 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T07:18:05.901256",
+  "last_updated": "2026-12-10T10:59:03.811523",
   "sent_items": {
-    "a5f23dd24d671fe3": {
-      "date": "2026-11-09",
-      "title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
-      "source": "hackernews"
-    },
-    "685e075f61d87ba6": {
-      "date": "2026-11-09",
-      "title": "Declarative Dragging",
-      "source": "hackernews"
-    },
-    "5f7f7d5b4dd0c406": {
-      "date": "2026-11-09",
-      "title": "Outlook.com Is Quietly Rejecting Email from Domains Without DMARC",
-      "source": "hackernews"
-    },
-    "acf17ff459493ae7": {
-      "date": "2026-11-09",
-      "title": "KetchUp – Open-source SketchUp alternative built with Rust and WebGPU",
-      "source": "hackernews"
-    },
-    "a550c998d7507431": {
-      "date": "2026-11-09",
-      "title": "Dux: Free, open-source Wayland desktop shell with file manager and theming",
-      "source": "hackernews"
-    },
-    "f8e7521f9ff0d429": {
-      "date": "2026-11-09",
-      "title": "Chimera Vocal Synth",
-      "source": "hackernews"
-    },
-    "2725c84973fe20d6": {
-      "date": "2026-11-09",
-      "title": "The Web Is More Than Enough, by Paul Ford",
-      "source": "hackernews"
-    },
-    "963accd6dd998d8b": {
-      "date": "2026-11-09",
-      "title": "Herb Sutter: When a language's creator and its owners strongly disagree [pdf]",
-      "source": "hackernews"
-    },
-    "1472017d26fb9efa": {
-      "date": "2026-11-09",
-      "title": "Unlocking any car from X brand in most of the world",
-      "source": "hackernews"
-    },
-    "5ecdcbb45c2205c3": {
-      "date": "2026-11-09",
-      "title": "Air holes turn silicon wafers into flat UV focusing mirrors for compact optics",
-      "source": "hackernews"
-    },
-    "b94ceb6bc3333533": {
-      "date": "2026-11-09",
-      "title": "NotchIsland",
-      "source": "producthunt"
-    },
-    "b3eb8aa33167cef7": {
-      "date": "2026-11-09",
-      "title": "Sage2 by Levanto Labs",
-      "source": "producthunt"
-    },
-    "02213e80548b5253": {
-      "date": "2026-11-09",
-      "title": "Deduplication",
-      "source": "producthunt"
-    },
-    "4d38d614739886c4": {
-      "date": "2026-11-09",
-      "title": "Keypause",
-      "source": "producthunt"
-    },
-    "b8ecec6568829ffe": {
-      "date": "2026-11-09",
-      "title": "Textly",
-      "source": "producthunt"
-    },
-    "1f5d5db013e707db": {
-      "date": "2026-11-09",
-      "title": "Zigzag Browser",
-      "source": "producthunt"
-    },
-    "295519286459c624": {
-      "date": "2026-11-09",
-      "title": "Inkling 2 Small",
-      "source": "producthunt"
-    },
-    "ab33b3ca0150128b": {
-      "date": "2026-11-09",
-      "title": "Agent Clan",
-      "source": "producthunt"
-    },
-    "13df77a00c234c33": {
-      "date": "2026-11-09",
-      "title": "anthropics / claude-quickstarts",
-      "source": "github"
-    },
-    "685c56ef2ba74370": {
-      "date": "2026-11-09",
-      "title": "google-deepmind / mujoco",
-      "source": "github"
-    },
-    "bbcb19269f944482": {
-      "date": "2026-11-09",
-      "title": "Necoz Has a New Home on DEV! 🐈🎉",
-      "source": "devto"
-    },
-    "f8e337bcddf75d9c": {
-      "date": "2026-11-09",
-      "title": "A Builder in CDMX: Flu Edition",
-      "source": "devto"
-    },
-    "ec2c5ab0e1e44b7f": {
-      "date": "2026-11-09",
-      "title": "🐾 DEV Pet Corner #5: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "0087a93d9f73b19d": {
-      "date": "2026-11-09",
-      "title": "Engine Off: My 2026 Hackathon Run Is Over",
-      "source": "devto"
-    },
-    "e3c66afe2dbf9f04": {
-      "date": "2026-11-09",
-      "title": "Mobile Data on Android 17 and a 4.9 Kernel: Google Fi on the Pixel 3a",
-      "source": "devto"
-    },
-    "12b592fa90d43ae4": {
-      "date": "2026-11-09",
-      "title": "Don't Write More Prompts. Install These 10 Trending 'Skills' Instead",
-      "source": "devto"
-    },
-    "3e9ce8b86dc76a76": {
-      "date": "2026-11-09",
-      "title": "Six Serving Engines, One 8 GB GPU: Gemma 4 E2B on an RTX 3050",
-      "source": "devto"
-    },
-    "c3a599cdceec4dd7": {
-      "date": "2026-11-09",
-      "title": "How much does it cost to run a text game with LLMs",
-      "source": "devto"
-    },
-    "ff32b7e989fd02bd": {
-      "date": "2026-11-09",
-      "title": "Measuring Gemma & On-Device Latency on 16GB Apple Silicon for Agent Workflows",
-      "source": "devto"
-    },
-    "8f86ebc149b36761": {
-      "date": "2026-11-09",
-      "title": "I'd stopped reviewing the basics, so I built a small site to practice them",
-      "source": "devto"
-    },
     "d514201ec401ad6c": {
       "date": "2026-11-10",
       "title": "Jotform App for Shopify",
@@ -4686,6 +4536,191 @@
       "date": "2026-12-09",
       "title": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕",
       "source": "devto"
+    },
+    "877bc2460f534597": {
+      "date": "2026-12-10",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "source": "hackernews"
+    },
+    "a9a47f7e29904256": {
+      "date": "2026-12-10",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "source": "hackernews"
+    },
+    "be1cc6c7cd90ec95": {
+      "date": "2026-12-10",
+      "title": "Run iOS 27 as an App on Android",
+      "source": "hackernews"
+    },
+    "3e8e64fb9c83cc30": {
+      "date": "2026-12-10",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "source": "hackernews"
+    },
+    "f205846916c3d6ee": {
+      "date": "2026-12-10",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "source": "hackernews"
+    },
+    "76c9cc7021161820": {
+      "date": "2026-12-10",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "source": "hackernews"
+    },
+    "9a21e48d9c1b5113": {
+      "date": "2026-12-10",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "source": "hackernews"
+    },
+    "4ab63e6713612941": {
+      "date": "2026-12-10",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "source": "hackernews"
+    },
+    "b2c3b3adc2a4e27b": {
+      "date": "2026-12-10",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "source": "hackernews"
+    },
+    "1b3e3e7669e45f81": {
+      "date": "2026-12-10",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "source": "hackernews"
+    },
+    "6f9e2bb1b0cccf79": {
+      "date": "2026-12-10",
+      "title": "Ink",
+      "source": "producthunt"
+    },
+    "289db71b81b6ff0b": {
+      "date": "2026-12-10",
+      "title": "Crew Chief",
+      "source": "producthunt"
+    },
+    "4eda3e6aab13735a": {
+      "date": "2026-12-10",
+      "title": "baton",
+      "source": "producthunt"
+    },
+    "8a1ba1b63805e986": {
+      "date": "2026-12-10",
+      "title": "Sky by SKYLARK",
+      "source": "producthunt"
+    },
+    "66e652f6c9a14dc9": {
+      "date": "2026-12-10",
+      "title": "Encore",
+      "source": "producthunt"
+    },
+    "decc58b6e4c6cec2": {
+      "date": "2026-12-10",
+      "title": "Laminary",
+      "source": "producthunt"
+    },
+    "186ed2c55764d36f": {
+      "date": "2026-12-10",
+      "title": "Programmable Tooltip for Mac",
+      "source": "producthunt"
+    },
+    "b0773aad0657379d": {
+      "date": "2026-12-10",
+      "title": "Global Weather Data",
+      "source": "producthunt"
+    },
+    "4eb23728dcc386db": {
+      "date": "2026-12-10",
+      "title": "Every Experiment Led Me Here",
+      "source": "devto"
+    },
+    "736a9ae5052f04eb": {
+      "date": "2026-12-10",
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "source": "devto"
+    },
+    "ef55489bc70d30e5": {
+      "date": "2026-12-10",
+      "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+      "source": "devto"
+    },
+    "6cacc51a7b175baf": {
+      "date": "2026-12-10",
+      "title": "I'm officially a WordPress Plugin Developer 🎉🐞",
+      "source": "devto"
+    },
+    "afd31df4ccd8ac3f": {
+      "date": "2026-12-10",
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+      "source": "devto"
+    },
+    "d1590b847f2e7552": {
+      "date": "2026-12-10",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "source": "devto"
+    },
+    "94609c70ab9a465f": {
+      "date": "2026-12-10",
+      "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+      "source": "devto"
+    },
+    "574a591a0790b6c8": {
+      "date": "2026-12-10",
+      "title": "BYOB (Bring Your Own Bot) - Join Thread Rippers on Discord!",
+      "source": "devto"
+    },
+    "de028ec5aab3458b": {
+      "date": "2026-12-10",
+      "title": "Coinbase's candle said the high was $47,624.91. Someone had just paid $47,630.33.",
+      "source": "devto"
+    },
+    "d92b783d5b46b98d": {
+      "date": "2026-12-10",
+      "title": "What's one thing you're figuring out this week? #02",
+      "source": "devto"
+    },
+    "3b662f9e64a3e51b": {
+      "date": "2026-12-10",
+      "title": "langbot-app / LangBot",
+      "source": "github"
+    },
+    "1bcf0237559db521": {
+      "date": "2026-12-10",
+      "title": "mksglu / context-mode",
+      "source": "github"
+    },
+    "a12a554de577051f": {
+      "date": "2026-12-10",
+      "title": "forcedotcom / sf-skills",
+      "source": "github"
+    },
+    "978e35c607178533": {
+      "date": "2026-12-10",
+      "title": "NousResearch / hermes-agent",
+      "source": "github"
+    },
+    "dbc76199fd746053": {
+      "date": "2026-12-10",
+      "title": "hindsightai / hindsight",
+      "source": "github"
+    },
+    "253be66364f5fa27": {
+      "date": "2026-12-10",
+      "title": "XiaomingX / ai-money-maker-handbook",
+      "source": "github"
+    },
+    "56d33226bf40d769": {
+      "date": "2026-12-10",
+      "title": "koala73 / worldmonitor",
+      "source": "github"
+    },
+    "2e57f17a56cc726d": {
+      "date": "2026-12-10",
+      "title": "MiniMax-AI / minimax-code",
+      "source": "github"
+    },
+    "7d21b207d7617196": {
+      "date": "2026-12-10",
+      "title": "PurpleDoubleD / locally-uncensored",
+      "source": "github"
     }
   }
 }
