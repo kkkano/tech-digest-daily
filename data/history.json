@@ -1,162 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T10:59:03.811523",
+  "last_updated": "2026-12-11T11:59:57.660465",
   "sent_items": {
-    "d514201ec401ad6c": {
-      "date": "2026-11-10",
-      "title": "Jotform App for Shopify",
-      "source": "producthunt"
-    },
-    "ec350567b57f4e0c": {
-      "date": "2026-11-10",
-      "title": "Sign Language by Panda Video",
-      "source": "producthunt"
-    },
-    "63129673577111ee": {
-      "date": "2026-11-10",
-      "title": "Egoist AI Passport",
-      "source": "producthunt"
-    },
-    "f088a30cb6b3275d": {
-      "date": "2026-11-10",
-      "title": "Flic Cue",
-      "source": "producthunt"
-    },
-    "2d8ba6c5594fbe49": {
-      "date": "2026-11-10",
-      "title": "Arcjet AI security models",
-      "source": "producthunt"
-    },
-    "35fdf0a9dd25bd8d": {
-      "date": "2026-11-10",
-      "title": "ClipsPal",
-      "source": "producthunt"
-    },
-    "baf6de3155263256": {
-      "date": "2026-11-10",
-      "title": "GitHub New PR Overview",
-      "source": "producthunt"
-    },
-    "3ecd540c44030c88": {
-      "date": "2026-11-10",
-      "title": "MCP1",
-      "source": "producthunt"
-    },
-    "8818073d2b806733": {
-      "date": "2026-11-10",
-      "title": "Foldable Flight: The Best Paper Airplanes",
-      "source": "hackernews"
-    },
-    "3040e6c0ed9af7e4": {
-      "date": "2026-11-10",
-      "title": "USPS now offers official ZIP Code boundary polygons",
-      "source": "hackernews"
-    },
-    "e6ad94a93b262442": {
-      "date": "2026-11-10",
-      "title": "Payments Canada announces launch of Canada's Real-Time Rail (RTR) payment system",
-      "source": "hackernews"
-    },
-    "ce24cc417b07d39b": {
-      "date": "2026-11-10",
-      "title": "E-means: Outperforming k-means in one-tenth the epochs",
-      "source": "hackernews"
-    },
-    "456a529aa2a3e101": {
-      "date": "2026-11-10",
-      "title": "Claude Fable 5.2 and Mythos 5.2",
-      "source": "hackernews"
-    },
-    "234ebbd79d93bfc7": {
-      "date": "2026-11-10",
-      "title": "Semi-transparent, colored cadmium telluride photovoltaic panels in agrivoltaics",
-      "source": "hackernews"
-    },
-    "2d397ec3dd1a55a7": {
-      "date": "2026-11-10",
-      "title": "Exact – a new cross platform UI framework",
-      "source": "hackernews"
-    },
-    "fde676034889d36b": {
-      "date": "2026-11-10",
-      "title": "Horible public key tricks",
-      "source": "hackernews"
-    },
-    "35e753e57ab25524": {
-      "date": "2026-11-10",
-      "title": "Locating the source of a mysterious beep",
-      "source": "hackernews"
-    },
-    "de46e9f381927a29": {
-      "date": "2026-11-10",
-      "title": "CoreWeave bond yield tops 16% as AI credit stress rises",
-      "source": "hackernews"
-    },
-    "f5fea519b5d486e3": {
-      "date": "2026-11-10",
-      "title": "Our Looping Factory Cut DEV Page Load Time by 75% and Counting",
-      "source": "devto"
-    },
-    "427412c591ac4f07": {
-      "date": "2026-11-10",
-      "title": "How do you truly stand out in Tech?",
-      "source": "devto"
-    },
-    "4f9359f89bbfcd13": {
-      "date": "2026-11-10",
-      "title": "The C Trilogy: How Dennis Ritchie, Bjarne Stroustrup, and Anders Hejlsberg Built the Modern World 🏛️",
-      "source": "devto"
-    },
-    "9566c94108d476b2": {
-      "date": "2026-11-10",
-      "title": "How did you end up in tech, and are you staying?",
-      "source": "devto"
-    },
-    "16a41da5ff30f2d5": {
-      "date": "2026-11-10",
-      "title": "PHP Dies After Every Request. How the Zend Engine Actually Runs Your Code.",
-      "source": "devto"
-    },
-    "e0a37874961711e0": {
-      "date": "2026-11-10",
-      "title": "A Day In The Life of A Random Coder: A Save Button And a Forward Slash Almost Ruined It",
-      "source": "devto"
-    },
-    "b62e8b2456ccbaca": {
-      "date": "2026-11-10",
-      "title": "Take Claude Code Above Average: Let Antigravity Review It",
-      "source": "devto"
-    },
-    "4cd3cf858094eecb": {
-      "date": "2026-11-10",
-      "title": "Day 82: A Password Removed and a Copy That Stayed Put",
-      "source": "devto"
-    },
-    "d8e1cf07554d5a22": {
-      "date": "2026-11-10",
-      "title": "I Gave My Startup 6 AI Employees. They Talked More Than They Worked.",
-      "source": "devto"
-    },
-    "74026f0f8d224027": {
-      "date": "2026-11-10",
-      "title": "We Built Opsville, a Free Pixel-Art Town Where You Fix DevOps Incidents",
-      "source": "devto"
-    },
-    "701a11531ae62e40": {
-      "date": "2026-11-10",
-      "title": "garrytan / gbrain",
-      "source": "github"
-    },
-    "4ec6d5af71eebc5a": {
-      "date": "2026-11-10",
-      "title": "ZhuLinsen / daily_stock_analysis",
-      "source": "github"
-    },
-    "8af7f6287fd66388": {
-      "date": "2026-11-10",
-      "title": "homeassistant-ai / ha-mcp",
-      "source": "github"
-    },
     "02c06849379ad938": {
       "date": "2026-11-11",
       "title": "Smart home devices should work without the internet",
@@ -4721,6 +4566,181 @@
       "date": "2026-12-10",
       "title": "PurpleDoubleD / locally-uncensored",
       "source": "github"
+    },
+    "c26e0d8a459e65f0": {
+      "date": "2026-12-11",
+      "title": "Evangelion UI",
+      "source": "hackernews"
+    },
+    "d17e251bf56ef6a8": {
+      "date": "2026-12-11",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "source": "hackernews"
+    },
+    "707857194a6dc6df": {
+      "date": "2026-12-11",
+      "title": "Is your son an open source AI hacker?",
+      "source": "hackernews"
+    },
+    "897985c63a669580": {
+      "date": "2026-12-11",
+      "title": "Bring back netbooks please",
+      "source": "hackernews"
+    },
+    "8daceb6ee909ebb3": {
+      "date": "2026-12-11",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "source": "hackernews"
+    },
+    "1769dd39003706fc": {
+      "date": "2026-12-11",
+      "title": "Pretraining data can play a large role in misalignment",
+      "source": "hackernews"
+    },
+    "3b86fa0c9aa25ab0": {
+      "date": "2026-12-11",
+      "title": "How to Make Real Pixel Art Games with AI",
+      "source": "hackernews"
+    },
+    "b02bf4244ee5f450": {
+      "date": "2026-12-11",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "source": "hackernews"
+    },
+    "0b9b58edbc0d03e4": {
+      "date": "2026-12-11",
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "source": "hackernews"
+    },
+    "b3996e9d59f45090": {
+      "date": "2026-12-11",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "source": "hackernews"
+    },
+    "eb79a52689168472": {
+      "date": "2026-12-11",
+      "title": "Lumo Code",
+      "source": "producthunt"
+    },
+    "f4c7b7f87adc26d3": {
+      "date": "2026-12-11",
+      "title": "frugl",
+      "source": "producthunt"
+    },
+    "3ade6f0fe812399f": {
+      "date": "2026-12-11",
+      "title": "Pane",
+      "source": "producthunt"
+    },
+    "a6dccd32871dd540": {
+      "date": "2026-12-11",
+      "title": "Claude Duet",
+      "source": "producthunt"
+    },
+    "432c145e4a85ba91": {
+      "date": "2026-12-11",
+      "title": "Brandfetch for ChatGPT",
+      "source": "producthunt"
+    },
+    "c94f88ffc1ad9607": {
+      "date": "2026-12-11",
+      "title": "Exa 3.1",
+      "source": "producthunt"
+    },
+    "434ef1c8cd1209ce": {
+      "date": "2026-12-11",
+      "title": "Clarify Signals",
+      "source": "producthunt"
+    },
+    "f7fa7594304a1318": {
+      "date": "2026-12-11",
+      "title": "Behavly",
+      "source": "producthunt"
+    },
+    "1a92f63bf14a6dae": {
+      "date": "2026-12-11",
+      "title": "cloudflare / security-audit-skill",
+      "source": "github"
+    },
+    "b64d7857a339f5a6": {
+      "date": "2026-12-11",
+      "title": "KKKKhazix / khazix-skills",
+      "source": "github"
+    },
+    "6af72d02d1f18cce": {
+      "date": "2026-12-11",
+      "title": "MervinPraison / PraisonAI",
+      "source": "github"
+    },
+    "2526d3aeeaafdd09": {
+      "date": "2026-12-11",
+      "title": "DietrichGebert / ponytail",
+      "source": "github"
+    },
+    "5e65b2558606680b": {
+      "date": "2026-12-11",
+      "title": "weave-os / router",
+      "source": "github"
+    },
+    "0a58c33db67626da": {
+      "date": "2026-12-11",
+      "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+      "source": "github"
+    },
+    "07395ccee5b58710": {
+      "date": "2026-12-11",
+      "title": "xtool-org / xtool",
+      "source": "github"
+    },
+    "1cddd86603fdfb97": {
+      "date": "2026-12-11",
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "source": "devto"
+    },
+    "0b1e28652a8a6e07": {
+      "date": "2026-12-11",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "source": "devto"
+    },
+    "fa632e91fa8b605c": {
+      "date": "2026-12-11",
+      "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+      "source": "devto"
+    },
+    "dff8e6b1806010a1": {
+      "date": "2026-12-11",
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "source": "devto"
+    },
+    "84d600f7637d7887": {
+      "date": "2026-12-11",
+      "title": "Which Three Cypress Tests Would You Keep for Checkout?",
+      "source": "devto"
+    },
+    "b94fe89a55b84dc5": {
+      "date": "2026-12-11",
+      "title": "Conway's Law",
+      "source": "devto"
+    },
+    "389f2e9851afd64f": {
+      "date": "2026-12-11",
+      "title": "MCP Won! Now What? Designing MCP Servers in 2026 (Part 2)",
+      "source": "devto"
+    },
+    "58a9ffeb560ef39f": {
+      "date": "2026-12-11",
+      "title": "Audi Alteram Partem: What Readers Asked Cernis to Do Next",
+      "source": "devto"
+    },
+    "3edea89152f609fe": {
+      "date": "2026-12-11",
+      "title": "The Table Found 1 Bad Row. The Graph Found 4.",
+      "source": "devto"
+    },
+    "54d2331b071e0f62": {
+      "date": "2026-12-11",
+      "title": "AI Remembered the Requirements. I Remembered the Reason Behind Them.",
+      "source": "devto"
     }
   }
 }
