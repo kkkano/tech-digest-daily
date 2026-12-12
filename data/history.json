@@ -1,162 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-11T11:59:57.660465",
+  "last_updated": "2026-12-12T12:11:49.720419",
   "sent_items": {
-    "02c06849379ad938": {
-      "date": "2026-11-11",
-      "title": "Smart home devices should work without the internet",
-      "source": "hackernews"
-    },
-    "edc7b2c806a1214b": {
-      "date": "2026-11-11",
-      "title": ".name Grandfathered",
-      "source": "hackernews"
-    },
-    "dd875e3abb805b46": {
-      "date": "2026-11-11",
-      "title": "AlphaProof Code",
-      "source": "hackernews"
-    },
-    "78206a9a7a64268f": {
-      "date": "2026-11-11",
-      "title": "Scion is back and is going to sell a kei truck in America",
-      "source": "hackernews"
-    },
-    "b632914608ed5e92": {
-      "date": "2026-11-11",
-      "title": "Val Town is winding down",
-      "source": "hackernews"
-    },
-    "d22fb940c34b1bcc": {
-      "date": "2026-11-11",
-      "title": "Synaptics patent claims stop work on DisplayLink drivers",
-      "source": "hackernews"
-    },
-    "5332af4a4cfe811e": {
-      "date": "2026-11-11",
-      "title": "After 7 months, Glasswing overwelms maintainers with underwhelming findings",
-      "source": "hackernews"
-    },
-    "7df201cb77a1f9a9": {
-      "date": "2026-11-11",
-      "title": "Starlink Mini 2",
-      "source": "hackernews"
-    },
-    "8975816963d86db8": {
-      "date": "2026-11-11",
-      "title": "Six Math Essentials by Terence Tao",
-      "source": "hackernews"
-    },
-    "251317833f39a2e2": {
-      "date": "2026-11-11",
-      "title": "Hacking the meta ray-ban smartglasses",
-      "source": "hackernews"
-    },
-    "e650a6f50f6aa8a4": {
-      "date": "2026-11-11",
-      "title": "Opal Reader",
-      "source": "producthunt"
-    },
-    "4b1881608dab193a": {
-      "date": "2026-11-11",
-      "title": "TK by Medium",
-      "source": "producthunt"
-    },
-    "db0e76466dc21fce": {
-      "date": "2026-11-11",
-      "title": "MuJoCo 4",
-      "source": "producthunt"
-    },
-    "9e1bffd8d1f80a7b": {
-      "date": "2026-11-11",
-      "title": "OpenVibe",
-      "source": "producthunt"
-    },
-    "a73f8d45977aeb76": {
-      "date": "2026-11-11",
-      "title": "Inspo by Context.dev",
-      "source": "producthunt"
-    },
-    "f4a6d80d0e0b25d6": {
-      "date": "2026-11-11",
-      "title": "Nadhif",
-      "source": "producthunt"
-    },
-    "22237f7ba1b669c4": {
-      "date": "2026-11-11",
-      "title": "Clive",
-      "source": "producthunt"
-    },
-    "d70401a7d1b543ee": {
-      "date": "2026-11-11",
-      "title": "Kata Send",
-      "source": "producthunt"
-    },
-    "0d1bd25a3199bf22": {
-      "date": "2026-11-11",
-      "title": "addyosmani / agent-skills",
-      "source": "github"
-    },
-    "8ca276b505c32f2e": {
-      "date": "2026-11-11",
-      "title": "we-promise / sure",
-      "source": "github"
-    },
-    "76bd5c2a949748d0": {
-      "date": "2026-11-11",
-      "title": "tokio-rs / topcoat",
-      "source": "github"
-    },
-    "bb6c023edaa5ff10": {
-      "date": "2026-11-11",
-      "title": "Detecting Flaky Tests and Finding Their Root Causes with Strands Agents and Gemini",
-      "source": "devto"
-    },
-    "96d13651f0bb9161": {
-      "date": "2026-11-11",
-      "title": "Stop Trusting npm Scans: Run Untrusted Packages in an Isolated AWS Sandbox",
-      "source": "devto"
-    },
-    "93e07a617c4e2a9d": {
-      "date": "2026-11-11",
-      "title": "Google AI Classroom Part 4: Defeating Proxy Attendance & Lab Keyloggers with WebAuthn Passkeys, Rota",
-      "source": "devto"
-    },
-    "cefb5c8630c4bea8": {
-      "date": "2026-11-11",
-      "title": "From Attention to 3-Bit Caches: How LLMs Learned to Remember Less (MHA, GQA, MLA, MoE, Quantisation ",
-      "source": "devto"
-    },
-    "60af5f9dcc22f680": {
-      "date": "2026-11-11",
-      "title": "Does Human Involvement Actually Make Agent Code Worse?",
-      "source": "devto"
-    },
-    "58398610e4df31b1": {
-      "date": "2026-11-11",
-      "title": "Blazor Native: HTML and CSS Without a Browser",
-      "source": "devto"
-    },
-    "36d452c40d386547": {
-      "date": "2026-11-11",
-      "title": "Dev Log # 28 A Quiet Week on the OSS Front",
-      "source": "devto"
-    },
-    "277b349ca5f48c79": {
-      "date": "2026-11-11",
-      "title": "I built a macOS app that makes your screen feel like paper!",
-      "source": "devto"
-    },
-    "31fb634e80bac100": {
-      "date": "2026-11-11",
-      "title": "Behind the scenes, two months later: How we ship Google Agent Skills like products",
-      "source": "devto"
-    },
-    "ae61fda675d866c1": {
-      "date": "2026-11-11",
-      "title": "I Used gp-grid to Build a React Food Festival App with Advanced Data Grid Features",
-      "source": "devto"
-    },
     "d2326d2e7198d941": {
       "date": "2026-11-12",
       "title": "Tim Peters has died",
@@ -4741,6 +4586,161 @@
       "date": "2026-12-11",
       "title": "AI Remembered the Requirements. I Remembered the Reason Behind Them.",
       "source": "devto"
+    },
+    "fd7434ecb008aa73": {
+      "date": "2026-12-12",
+      "title": "GPT-6.3 Astra",
+      "source": "hackernews"
+    },
+    "74e28b346d30369f": {
+      "date": "2026-12-12",
+      "title": "Portable Markdown – A PDF Alternative",
+      "source": "hackernews"
+    },
+    "73988a4cfa064e79": {
+      "date": "2026-12-12",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "source": "hackernews"
+    },
+    "9c7a5a0cabf276aa": {
+      "date": "2026-12-12",
+      "title": "Cosmopolitan v5.0",
+      "source": "hackernews"
+    },
+    "ed25701b4ffe6597": {
+      "date": "2026-12-12",
+      "title": "How Diplomats See the World",
+      "source": "hackernews"
+    },
+    "ffe9587fa52c8f9c": {
+      "date": "2026-12-12",
+      "title": "Show HN: I built a retro game console for my kids",
+      "source": "hackernews"
+    },
+    "319ed7a1d3938541": {
+      "date": "2026-12-12",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "source": "hackernews"
+    },
+    "794e3fbbd177a35f": {
+      "date": "2026-12-12",
+      "title": "Notes on the TRACE Act",
+      "source": "hackernews"
+    },
+    "f4929f38bc720d84": {
+      "date": "2026-12-12",
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "source": "hackernews"
+    },
+    "b53747e8c119e2af": {
+      "date": "2026-12-12",
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "source": "hackernews"
+    },
+    "c9f485dc9a9ec622": {
+      "date": "2026-12-12",
+      "title": "SoloRiff",
+      "source": "producthunt"
+    },
+    "8ee88e6fdbf98331": {
+      "date": "2026-12-12",
+      "title": "PdfMaker",
+      "source": "producthunt"
+    },
+    "282477bd969d3f51": {
+      "date": "2026-12-12",
+      "title": "Echoes",
+      "source": "producthunt"
+    },
+    "4726b664491c67d6": {
+      "date": "2026-12-12",
+      "title": "Zetdva",
+      "source": "producthunt"
+    },
+    "1d7e5b0e878c733a": {
+      "date": "2026-12-12",
+      "title": "Floodlight",
+      "source": "producthunt"
+    },
+    "8d8d4da324846a8b": {
+      "date": "2026-12-12",
+      "title": "Hipshot",
+      "source": "producthunt"
+    },
+    "9fd26a8c7e41bd3c": {
+      "date": "2026-12-12",
+      "title": "horin",
+      "source": "producthunt"
+    },
+    "aa4cf0bf954344a2": {
+      "date": "2026-12-12",
+      "title": "Roma",
+      "source": "producthunt"
+    },
+    "4a41399c2a2ee1de": {
+      "date": "2026-12-12",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+      "source": "devto"
+    },
+    "a4456143404d6b9b": {
+      "date": "2026-12-12",
+      "title": "Littlewick: the pixel town that lives behind my windows",
+      "source": "devto"
+    },
+    "7a8edd2cd898ee0c": {
+      "date": "2026-12-12",
+      "title": "100% Green Tests, 0% Ready for Real Code",
+      "source": "devto"
+    },
+    "b28cf41bfb998d73": {
+      "date": "2026-12-12",
+      "title": "The Café's Happy Hour Happened Twice. Then It Didn't Happen at All",
+      "source": "devto"
+    },
+    "bcceb1d40fe9f392": {
+      "date": "2026-12-12",
+      "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
+      "source": "devto"
+    },
+    "d8d573bbff9301b9": {
+      "date": "2026-12-12",
+      "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
+      "source": "devto"
+    },
+    "bf9782387d760e98": {
+      "date": "2026-12-12",
+      "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics",
+      "source": "devto"
+    },
+    "a0358ea602db739d": {
+      "date": "2026-12-12",
+      "title": "When Life Happens and the Creativity Stops",
+      "source": "devto"
+    },
+    "ea85922567dbbc93": {
+      "date": "2026-12-12",
+      "title": "Tracing a Four-Agent ADK Course Creator Across Cloud Run With Sentry",
+      "source": "devto"
+    },
+    "969e12625860c690": {
+      "date": "2026-12-12",
+      "title": "Your Athena Bill Is a File Layout Problem",
+      "source": "devto"
+    },
+    "b38a1040027fa6af": {
+      "date": "2026-12-12",
+      "title": "BaaRai / ARTEX",
+      "source": "github"
+    },
+    "16f7fc85f764ecd5": {
+      "date": "2026-12-12",
+      "title": "CopilotKit / OpenBot",
+      "source": "github"
+    },
+    "7c37d77bb09096aa": {
+      "date": "2026-12-12",
+      "title": "twobirdsfly / Hentai-Park",
+      "source": "github"
     }
   }
 }
