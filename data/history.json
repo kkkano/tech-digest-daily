@@ -1,157 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-12T12:11:49.720419",
+  "last_updated": "2026-12-13T09:59:46.147751",
   "sent_items": {
-    "d2326d2e7198d941": {
-      "date": "2026-11-12",
-      "title": "Tim Peters has died",
-      "source": "hackernews"
-    },
-    "73a4a1dba762aa0d": {
-      "date": "2026-11-12",
-      "title": "AWS emulator",
-      "source": "hackernews"
-    },
-    "8f3a64125abad0ac": {
-      "date": "2026-11-12",
-      "title": "Nvidia is preparing to oust Jensen Huang",
-      "source": "hackernews"
-    },
-    "8eb77d04e7d3c0b9": {
-      "date": "2026-11-12",
-      "title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
-      "source": "hackernews"
-    },
-    "026c2471f320e298": {
-      "date": "2026-11-12",
-      "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-      "source": "hackernews"
-    },
-    "3586fd5cc361f204": {
-      "date": "2026-11-12",
-      "title": "Gemini Decisions API",
-      "source": "hackernews"
-    },
-    "adca83eb64ecdccd": {
-      "date": "2026-11-12",
-      "title": "93% of paint splatters are valid Perl programs (2019)",
-      "source": "hackernews"
-    },
-    "01e7ae3781a6b77a": {
-      "date": "2026-11-12",
-      "title": "Lock Your GitHub Actions",
-      "source": "hackernews"
-    },
-    "ffd320c81ef72ada": {
-      "date": "2026-11-12",
-      "title": "Critical RCE Vulnerability in Apache HTTP Server",
-      "source": "hackernews"
-    },
-    "4851bac55798b6fc": {
-      "date": "2026-11-12",
-      "title": "Did Life Begin in an RNA World?",
-      "source": "hackernews"
-    },
-    "4f859d952168b72e": {
-      "date": "2026-11-12",
-      "title": "Kippy AI",
-      "source": "producthunt"
-    },
-    "1792d327dc2a6472": {
-      "date": "2026-11-12",
-      "title": "Scribe v3 by ElevenLabs",
-      "source": "producthunt"
-    },
-    "41eb2f6fda1d49b1": {
-      "date": "2026-11-12",
-      "title": "StableBar",
-      "source": "producthunt"
-    },
-    "cacad0167667ff3e": {
-      "date": "2026-11-12",
-      "title": "Nod by n8n",
-      "source": "producthunt"
-    },
-    "6114dd28a1649d06": {
-      "date": "2026-11-12",
-      "title": "Mister Blocks",
-      "source": "producthunt"
-    },
-    "1d2b6a02bef7d9ed": {
-      "date": "2026-11-12",
-      "title": "nizima ACTION!!",
-      "source": "producthunt"
-    },
-    "6985e00d3276b360": {
-      "date": "2026-11-12",
-      "title": "GoogleChrome / modern-web-guidance-src",
-      "source": "github"
-    },
-    "dd14c325a18e7150": {
-      "date": "2026-11-12",
-      "title": "shadcn / improve",
-      "source": "github"
-    },
-    "2a9bb2bf7afb0f86": {
-      "date": "2026-11-12",
-      "title": "openai / codex-security",
-      "source": "github"
-    },
-    "3b3554ed972a0563": {
-      "date": "2026-11-12",
-      "title": "TheAlgorithms / Java",
-      "source": "github"
-    },
-    "86ef9e374174dbee": {
-      "date": "2026-11-12",
-      "title": "We Keep Hearing About AI Productivity. The QA Group Chat Told a Different Story.",
-      "source": "devto"
-    },
-    "b62fb656243cef1c": {
-      "date": "2026-11-12",
-      "title": "One Year on DEV.to, 109 Articles Later",
-      "source": "devto"
-    },
-    "83c272dace29d6ee": {
-      "date": "2026-11-12",
-      "title": "Meet type-tune! 🦀 Give Your TypeScript Types a Better Home! 😸",
-      "source": "devto"
-    },
-    "351bb6b4d59f07c2": {
-      "date": "2026-11-12",
-      "title": "AI can write code, but the magic of a first project is unmatched! 🗽",
-      "source": "devto"
-    },
-    "c383ac5a53dd4642": {
-      "date": "2026-11-12",
-      "title": "Google AI Classroom Part 9: Gamified \"Bingo\" Active Presence Verification & Zero-Trust Proctored Exa",
-      "source": "devto"
-    },
-    "226ce815165874e7": {
-      "date": "2026-11-12",
-      "title": "Part 5: The Control That Protected an Empty Bucket",
-      "source": "devto"
-    },
-    "c84043592d731176": {
-      "date": "2026-11-12",
-      "title": "Your Agent Needs a Schema, Not a Better Prompt",
-      "source": "devto"
-    },
-    "4257fabca14cc8de": {
-      "date": "2026-11-12",
-      "title": "8 a.m. Thoughts: Word Press, Security, and Legacy 💭🤔",
-      "source": "devto"
-    },
-    "76512829fb7b0008": {
-      "date": "2026-11-12",
-      "title": "AI Code Is Unmaintainable? So Is Ours.",
-      "source": "devto"
-    },
-    "d16fde6b277b46ea": {
-      "date": "2026-11-12",
-      "title": "AI Agent Sessions Are a Data Store Nobody Designed",
-      "source": "devto"
-    },
     "935fdc5cbcc4fa6d": {
       "date": "2026-11-13",
       "title": "Jensen Huang resigns",
@@ -4741,6 +4591,146 @@
       "date": "2026-12-12",
       "title": "twobirdsfly / Hentai-Park",
       "source": "github"
+    },
+    "f84f69731a6822b9": {
+      "date": "2026-12-13",
+      "title": "The abc conjecture [pdf]",
+      "source": "hackernews"
+    },
+    "691df3b58d1aeda1": {
+      "date": "2026-12-13",
+      "title": "I found re-used images in Alzheimer's papers",
+      "source": "hackernews"
+    },
+    "e46678a6be8cf691": {
+      "date": "2026-12-13",
+      "title": "The extended Riemann hypothesis",
+      "source": "hackernews"
+    },
+    "eb7975bf8e1644ee": {
+      "date": "2026-12-13",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "source": "hackernews"
+    },
+    "5d7b77cd062a5ad6": {
+      "date": "2026-12-13",
+      "title": "Cat Petting Simulator",
+      "source": "hackernews"
+    },
+    "096d11cae6650974": {
+      "date": "2026-12-13",
+      "title": "Installing PWA just became way easier",
+      "source": "hackernews"
+    },
+    "b6623ba3b19b5f60": {
+      "date": "2026-12-13",
+      "title": "Memory safe C and C++, checked at compile time",
+      "source": "hackernews"
+    },
+    "113f1256c1ae80ab": {
+      "date": "2026-12-13",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "source": "hackernews"
+    },
+    "20538e125a1af3e4": {
+      "date": "2026-12-13",
+      "title": "Oxford Handbooks",
+      "source": "hackernews"
+    },
+    "73de8f7232ff09e4": {
+      "date": "2026-12-13",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "source": "hackernews"
+    },
+    "e034e41db697de80": {
+      "date": "2026-12-13",
+      "title": "LittlePost",
+      "source": "producthunt"
+    },
+    "ca6635034844cf14": {
+      "date": "2026-12-13",
+      "title": "LockView",
+      "source": "producthunt"
+    },
+    "e470a75734b9907f": {
+      "date": "2026-12-13",
+      "title": "Gemini Transcribe 1 & Live 1",
+      "source": "producthunt"
+    },
+    "6eded43cea007634": {
+      "date": "2026-12-13",
+      "title": "WorkTada",
+      "source": "producthunt"
+    },
+    "2824e93ef30f6952": {
+      "date": "2026-12-13",
+      "title": "BrewPing",
+      "source": "producthunt"
+    },
+    "e46bcbca41a14a07": {
+      "date": "2026-12-13",
+      "title": "Matter Mail",
+      "source": "producthunt"
+    },
+    "27b291ffc74be689": {
+      "date": "2026-12-13",
+      "title": "LocalBrief",
+      "source": "producthunt"
+    },
+    "e4595af2a3a773a1": {
+      "date": "2026-12-13",
+      "title": "Free AI Mastering",
+      "source": "producthunt"
+    },
+    "6c9387a6bbfa82d1": {
+      "date": "2026-12-13",
+      "title": "My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?",
+      "source": "devto"
+    },
+    "1affd1e076ea94ca": {
+      "date": "2026-12-13",
+      "title": "The Keynote Had Me at Hello",
+      "source": "devto"
+    },
+    "77601269429d3c09": {
+      "date": "2026-12-13",
+      "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
+      "source": "devto"
+    },
+    "25db8d07df244e0e": {
+      "date": "2026-12-13",
+      "title": "I made Claude play chess against Claude and one of them trapped its own king",
+      "source": "devto"
+    },
+    "ce25935a0ba9d9f5": {
+      "date": "2026-12-13",
+      "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
+      "source": "devto"
+    },
+    "6cc6b08d5ed4e4ec": {
+      "date": "2026-12-13",
+      "title": "Are We There Yet? A Pizza Tracker for My Builds.",
+      "source": "devto"
+    },
+    "d6d3d247e6ca922d": {
+      "date": "2026-12-13",
+      "title": "I built a tool that reads Arabic freelance contracts, and the hard part was not the model",
+      "source": "devto"
+    },
+    "1152298d200b22e5": {
+      "date": "2026-12-13",
+      "title": "Python without the GIL on a 10-core laptop",
+      "source": "devto"
+    },
+    "34c47f803c80624f": {
+      "date": "2026-12-13",
+      "title": "Temporal Nexus: Durable Calls Across Namespaces Without a Shared Database",
+      "source": "devto"
+    },
+    "1a2c6b32a8f45861": {
+      "date": "2026-12-13",
+      "title": "ASNIPP v2 Development Update #1: The Snipping Tool Alternative With a Memory 🧠📸",
+      "source": "devto"
     }
   }
 }
