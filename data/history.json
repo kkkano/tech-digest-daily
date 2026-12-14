@@ -1,167 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-13T09:59:46.147751",
+  "last_updated": "2026-12-14T10:24:41.353451",
   "sent_items": {
-    "935fdc5cbcc4fa6d": {
-      "date": "2026-11-13",
-      "title": "Jensen Huang resigns",
-      "source": "hackernews"
-    },
-    "e7252408c0eec17b": {
-      "date": "2026-11-13",
-      "title": "Service degradation on Microsoft 365",
-      "source": "hackernews"
-    },
-    "9cf8bbc5fcb0bceb": {
-      "date": "2026-11-13",
-      "title": "Rust 1.100",
-      "source": "hackernews"
-    },
-    "52716148917ed7a1": {
-      "date": "2026-11-13",
-      "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
-      "source": "hackernews"
-    },
-    "250664fb650f3738": {
-      "date": "2026-11-13",
-      "title": "Gemini 4 Hydrogen and Orchestrator",
-      "source": "hackernews"
-    },
-    "e4f4d929d413bc3d": {
-      "date": "2026-11-13",
-      "title": "Dwarf planet candidate appears which takes roughly 280 years to orbit our sun",
-      "source": "hackernews"
-    },
-    "bacd584038ac0dc2": {
-      "date": "2026-11-13",
-      "title": "Turning a 22-year-old Postgres type-confusion primitive into RCE",
-      "source": "hackernews"
-    },
-    "76021858357497fb": {
-      "date": "2026-11-13",
-      "title": "Foundation Models framework",
-      "source": "hackernews"
-    },
-    "1e7a3aca4115992a": {
-      "date": "2026-11-13",
-      "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
-      "source": "hackernews"
-    },
-    "7ae47ed9b89e4794": {
-      "date": "2026-11-13",
-      "title": "Africa's solar revolution is vast and speedy",
-      "source": "hackernews"
-    },
-    "642bcfe448989dfc": {
-      "date": "2026-11-13",
-      "title": "Hoy for Mac",
-      "source": "producthunt"
-    },
-    "f2423242f80a9480": {
-      "date": "2026-11-13",
-      "title": "Spacefast by Automattic",
-      "source": "producthunt"
-    },
-    "6a6924303f83d375": {
-      "date": "2026-11-13",
-      "title": "YouArt Desktop App",
-      "source": "producthunt"
-    },
-    "328395811f9c6b3c": {
-      "date": "2026-11-13",
-      "title": "Yogurt",
-      "source": "producthunt"
-    },
-    "2f8bc01d76209a20": {
-      "date": "2026-11-13",
-      "title": "three.dev",
-      "source": "producthunt"
-    },
-    "caba14862fd51703": {
-      "date": "2026-11-13",
-      "title": "Infinite Drive",
-      "source": "producthunt"
-    },
-    "c13138237e311466": {
-      "date": "2026-11-13",
-      "title": "Marqly 7.0",
-      "source": "producthunt"
-    },
-    "eca0f10005136bd5": {
-      "date": "2026-11-13",
-      "title": "Crossfade",
-      "source": "producthunt"
-    },
-    "1851ef2912e3f420": {
-      "date": "2026-11-13",
-      "title": "Long Live Rails",
-      "source": "devto"
-    },
-    "559ebf7cb15f1438": {
-      "date": "2026-11-13",
-      "title": "MCP Is Dead Simple. And That's Exactly the Problem",
-      "source": "devto"
-    },
-    "ea62311c2d509cb3": {
-      "date": "2026-11-13",
-      "title": "A 10 years old developer who has become a DEV.to Trusted Member! 😱",
-      "source": "devto"
-    },
-    "725943933fd29c9a": {
-      "date": "2026-11-13",
-      "title": "Ultimate AI Roast! 😂😹",
-      "source": "devto"
-    },
-    "c5cf108497f2f203": {
-      "date": "2026-11-13",
-      "title": "Your MCP Servers Are Silently Draining Your Context Window: The Hidden Cost of Tool-Heavy AI Agents",
-      "source": "devto"
-    },
-    "f23c8167666bd70d": {
-      "date": "2026-11-13",
-      "title": "AI is getting better. Here is my plan to stay ahead.",
-      "source": "devto"
-    },
-    "c1908c364f1dfd96": {
-      "date": "2026-11-13",
-      "title": "ClickHouse 26.10's string filter during scan cuts a selective LIKE query's memory 25-fold",
-      "source": "devto"
-    },
-    "eec55bb855f8a4b7": {
-      "date": "2026-11-13",
-      "title": "What Changes With the A2UI 1.0 Release",
-      "source": "devto"
-    },
-    "91c5d67439ce2d83": {
-      "date": "2026-11-13",
-      "title": "Monuments of India, Part 2: Domes, Arches, Realistic Stone and Finer Details in three.js",
-      "source": "devto"
-    },
-    "0bd017e1298640c6": {
-      "date": "2026-11-13",
-      "title": "Enterprise SSO for B2B SaaS: How to Prepare Before Your First Big Customer Asks",
-      "source": "devto"
-    },
-    "292c08b62b8b2aac": {
-      "date": "2026-11-13",
-      "title": "pookjw / HermesEnabler",
-      "source": "github"
-    },
-    "5a31de5224f44403": {
-      "date": "2026-11-13",
-      "title": "QwenLM / qwen-code",
-      "source": "github"
-    },
-    "1974e4a3544a332f": {
-      "date": "2026-11-13",
-      "title": "ashhart / TensorFold",
-      "source": "github"
-    },
-    "087dae28b6e341d1": {
-      "date": "2026-11-13",
-      "title": "ggml-org / llama.cpp",
-      "source": "github"
-    },
     "b53a788fcad67ff3": {
       "date": "2026-11-14",
       "title": "Burnstate",
@@ -4731,6 +4571,171 @@
       "date": "2026-12-13",
       "title": "ASNIPP v2 Development Update #1: The Snipping Tool Alternative With a Memory 🧠📸",
       "source": "devto"
+    },
+    "da0aa0793751dba8": {
+      "date": "2026-12-14",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "hackernews"
+    },
+    "63016651a512302f": {
+      "date": "2026-12-14",
+      "title": "First steps on a new server",
+      "source": "hackernews"
+    },
+    "90916a9dba5a19eb": {
+      "date": "2026-12-14",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "source": "hackernews"
+    },
+    "4876bf189d872cd3": {
+      "date": "2026-12-14",
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "source": "hackernews"
+    },
+    "7ecf0c08584a321e": {
+      "date": "2026-12-14",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "source": "hackernews"
+    },
+    "cf5479863301ff67": {
+      "date": "2026-12-14",
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "source": "hackernews"
+    },
+    "9e8bc5ee85e8410a": {
+      "date": "2026-12-14",
+      "title": "Slatedb, Etcd in Rust",
+      "source": "hackernews"
+    },
+    "9bbc1ad5fe74014b": {
+      "date": "2026-12-14",
+      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+      "source": "hackernews"
+    },
+    "fa84756dfe318307": {
+      "date": "2026-12-14",
+      "title": "An Update from Woolworths Group",
+      "source": "hackernews"
+    },
+    "b0c4dc2135b22e79": {
+      "date": "2026-12-14",
+      "title": "Loading the Dice in SQLite",
+      "source": "hackernews"
+    },
+    "ee791f14e13bf33c": {
+      "date": "2026-12-14",
+      "title": "Ralio",
+      "source": "producthunt"
+    },
+    "91df5629cea119e2": {
+      "date": "2026-12-14",
+      "title": "CodeRabbit v2 Review Harness",
+      "source": "producthunt"
+    },
+    "8fdc86223e21b2e5": {
+      "date": "2026-12-14",
+      "title": "Filament",
+      "source": "producthunt"
+    },
+    "c89c0228ed659b74": {
+      "date": "2026-12-14",
+      "title": "Oey! by VoiceTaking",
+      "source": "producthunt"
+    },
+    "be8c33366151962d": {
+      "date": "2026-12-14",
+      "title": "Searchlight",
+      "source": "producthunt"
+    },
+    "c8db85639b9e3857": {
+      "date": "2026-12-14",
+      "title": "Google Antigravity v2.39.0",
+      "source": "producthunt"
+    },
+    "f8aa279164f4e9e3": {
+      "date": "2026-12-14",
+      "title": "Doc2Doodle",
+      "source": "producthunt"
+    },
+    "ed635505bdaf62b4": {
+      "date": "2026-12-14",
+      "title": "Voyager",
+      "source": "producthunt"
+    },
+    "94994dbbb3110575": {
+      "date": "2026-12-14",
+      "title": "OSS Potluck Party Winner Is... 🏆🐈",
+      "source": "devto"
+    },
+    "19980aba66dae646": {
+      "date": "2026-12-14",
+      "title": "🐾 DEV Pet Corner #10: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "c4ad781fe071ba8c": {
+      "date": "2026-12-14",
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "source": "devto"
+    },
+    "8dab9b85217f12c2": {
+      "date": "2026-12-14",
+      "title": "One Angular Click, Two AI Requests? Count the Subscribers",
+      "source": "devto"
+    },
+    "c7ebbb52260fd9d6": {
+      "date": "2026-12-14",
+      "title": "Keeping health check noise out of a Caddy access log",
+      "source": "devto"
+    },
+    "9e1841cce0c10565": {
+      "date": "2026-12-14",
+      "title": "Securing a TypeScript MCP Server with Keycloak and OAuth 2.0",
+      "source": "devto"
+    },
+    "93ba4381d9eab23a": {
+      "date": "2026-12-14",
+      "title": "Bridging IPFS and Solana with x402 and USDC payments",
+      "source": "devto"
+    },
+    "5ee02a5a6b25eab6": {
+      "date": "2026-12-14",
+      "title": "Tell Me How Old You Are, Without Telling Me Your Age! 🧐",
+      "source": "devto"
+    },
+    "9887114fafa27365": {
+      "date": "2026-12-14",
+      "title": "Gemini 4 Live Models and ADK Agents: What Changed?",
+      "source": "devto"
+    },
+    "f177f981fc85e1ca": {
+      "date": "2026-12-14",
+      "title": "I asked my AI agent for headings. It replied \"Thank you for sharing.\"",
+      "source": "devto"
+    },
+    "8578f89662f6e7d9": {
+      "date": "2026-12-14",
+      "title": "KeygraphHQ / shannon",
+      "source": "github"
+    },
+    "018703fab583e3d5": {
+      "date": "2026-12-14",
+      "title": "AlexsJones / llmfit",
+      "source": "github"
+    },
+    "c175a33fc9954c9b": {
+      "date": "2026-12-14",
+      "title": "shiyu-coder / Kronos",
+      "source": "github"
+    },
+    "4206d18c1bdb87db": {
+      "date": "2026-12-14",
+      "title": "antoniaci / blackbird",
+      "source": "github"
+    },
+    "d69e6ff1a4eed129": {
+      "date": "2026-12-14",
+      "title": "abhinavxd / libredesk",
+      "source": "github"
     }
   }
 }
