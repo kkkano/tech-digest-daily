@@ -1,162 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T10:11:45.710949",
+  "last_updated": "2026-12-17T02:59:28.054177",
   "sent_items": {
-    "9cf5892b358d2fe3": {
-      "date": "2026-11-16",
-      "title": "Pixel Office",
-      "source": "producthunt"
-    },
-    "d80acc9cff4a0a21": {
-      "date": "2026-11-16",
-      "title": "Frevana Multiplayer",
-      "source": "producthunt"
-    },
-    "0f1fa4ccd8fb853c": {
-      "date": "2026-11-16",
-      "title": "Rakazo",
-      "source": "producthunt"
-    },
-    "d5529e00b9c73e9d": {
-      "date": "2026-11-16",
-      "title": "Talyn",
-      "source": "producthunt"
-    },
-    "b8e20632178c64c9": {
-      "date": "2026-11-16",
-      "title": "Privacyboard",
-      "source": "producthunt"
-    },
-    "543852d1bdb65275": {
-      "date": "2026-11-16",
-      "title": "Emayler",
-      "source": "producthunt"
-    },
-    "bb3f1ac410a20450": {
-      "date": "2026-11-16",
-      "title": "HuntMonitor",
-      "source": "producthunt"
-    },
-    "7ead853d39e0cb8d": {
-      "date": "2026-11-16",
-      "title": "The MacBook Pro's OLED PWM problem",
-      "source": "hackernews"
-    },
-    "e1a7492298b8988a": {
-      "date": "2026-11-16",
-      "title": "A short explainer on how El Niño works [video]",
-      "source": "hackernews"
-    },
-    "a33482db3f253ac2": {
-      "date": "2026-11-16",
-      "title": "Old Bitly links are being hijacked",
-      "source": "hackernews"
-    },
-    "58a867f57f03ee00": {
-      "date": "2026-11-16",
-      "title": "Protomaps: Self-hosting map tiles has gotten cheap and easy",
-      "source": "hackernews"
-    },
-    "2f381630686734f8": {
-      "date": "2026-11-16",
-      "title": "Handwriting, as a Font",
-      "source": "hackernews"
-    },
-    "4df7d9f64469cbe2": {
-      "date": "2026-11-16",
-      "title": "WebGL Flight Simulator with seed generated terrain",
-      "source": "hackernews"
-    },
-    "3023924dc6a90cc8": {
-      "date": "2026-11-16",
-      "title": "Preserving 30 years of Salon journalism",
-      "source": "hackernews"
-    },
-    "87f7053ab1c57d56": {
-      "date": "2026-11-16",
-      "title": "Mini.nvim Is Now on Tangled",
-      "source": "hackernews"
-    },
-    "1c5753a50253a37d": {
-      "date": "2026-11-16",
-      "title": "Coles hit by a cybersecurity incident",
-      "source": "hackernews"
-    },
-    "f33fd9c9238bbcf7": {
-      "date": "2026-11-16",
-      "title": "Tor Project Issues Rapid-Response DoS-Defense Fix Amid Sustained DDoS Attack",
-      "source": "hackernews"
-    },
-    "f73b7c861bcc0e09": {
-      "date": "2026-11-16",
-      "title": "google-labs-code / stitch-skills",
-      "source": "github"
-    },
-    "4c6e2b5d342dc532": {
-      "date": "2026-11-16",
-      "title": "ggml-org / ggml",
-      "source": "github"
-    },
-    "5e38703f2df37de8": {
-      "date": "2026-11-16",
-      "title": "elementalsouls / Claude-BugHunter",
-      "source": "github"
-    },
-    "882ce923c486c28e": {
-      "date": "2026-11-16",
-      "title": "NVIDIA / SkillEvaluator",
-      "source": "github"
-    },
-    "1690037ba33916ef": {
-      "date": "2026-11-16",
-      "title": "Ghost Rovers: I Called 12 Machines NASA Left Behind. One Picked Up.",
-      "source": "devto"
-    },
-    "0406119503da67b0": {
-      "date": "2026-11-16",
-      "title": "Cat Mutilation Successful!! 🛸 Welcome New Members!! 🐈🎉",
-      "source": "devto"
-    },
-    "cdd60111564623b6": {
-      "date": "2026-11-16",
-      "title": "🐱 The Great Cat Party on necoz Planet! 🚀Python variable",
-      "source": "devto"
-    },
-    "1a8c49466513963c": {
-      "date": "2026-11-16",
-      "title": "🐾 DEV Pet Corner #6: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "b705701ffd72c62c": {
-      "date": "2026-11-16",
-      "title": "Day 83: Two Files and Four Parts",
-      "source": "devto"
-    },
-    "1890280e956b09d0": {
-      "date": "2026-11-16",
-      "title": ".NET 11 Unpacked: Why I'm Recommending STS This Time",
-      "source": "devto"
-    },
-    "18288a221f730c35": {
-      "date": "2026-11-16",
-      "title": "Jira said Done. It wasn't, and the bug showed up later. So I made Jira check first.",
-      "source": "devto"
-    },
-    "59d87a376b7eeb09": {
-      "date": "2026-11-16",
-      "title": "Zombie Sweep: A Daily Serverless Hunt for Unused AWS Resources",
-      "source": "devto"
-    },
-    "3e7adbcf1ede6c4e": {
-      "date": "2026-11-16",
-      "title": "SHENRON's durability numbers didn't survive review. Here's what did.",
-      "source": "devto"
-    },
-    "1f2772da9efee4dd": {
-      "date": "2026-11-16",
-      "title": "How I Built an 8-Skill Research Engineering Plugin, Studio MCP Server & Vector Comic Studio for Goog",
-      "source": "devto"
-    },
     "2de8db6929761565": {
       "date": "2026-11-17",
       "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
@@ -4681,6 +4526,136 @@
       "date": "2026-12-16",
       "title": "🎄 Merry Christmas in Advance – Pure CSS Art ✨",
       "source": "devto"
+    },
+    "d62ece714daa5d11": {
+      "date": "2026-12-17",
+      "title": "The end of Anna's Archive",
+      "source": "hackernews"
+    },
+    "e63dee1aba8203da": {
+      "date": "2026-12-17",
+      "title": "Own Your Phone",
+      "source": "hackernews"
+    },
+    "2df2948aa289e7d8": {
+      "date": "2026-12-17",
+      "title": "AI undermines decades of research on effective problem solving",
+      "source": "hackernews"
+    },
+    "9e87a4bddf158730": {
+      "date": "2026-12-17",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "source": "hackernews"
+    },
+    "ef5451aa1ec4dfd9": {
+      "date": "2026-12-17",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "source": "hackernews"
+    },
+    "9067184443066606": {
+      "date": "2026-12-17",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "hackernews"
+    },
+    "9167d291ce785554": {
+      "date": "2026-12-17",
+      "title": "Upcoming Critical PHP Security Release",
+      "source": "hackernews"
+    },
+    "dd5774e867c9e015": {
+      "date": "2026-12-17",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "source": "hackernews"
+    },
+    "df70da0708d9b9cb": {
+      "date": "2026-12-17",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "source": "hackernews"
+    },
+    "245d48cc5a439f54": {
+      "date": "2026-12-17",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "source": "hackernews"
+    },
+    "721722c2a8daa3f8": {
+      "date": "2026-12-17",
+      "title": "Opendive",
+      "source": "producthunt"
+    },
+    "8c97f6767a743eb2": {
+      "date": "2026-12-17",
+      "title": "viewtower.ai",
+      "source": "producthunt"
+    },
+    "777abd8f327c967e": {
+      "date": "2026-12-17",
+      "title": "What Happens When 1,000 People Show Up?",
+      "source": "devto"
+    },
+    "dcecee5c9cbcd122": {
+      "date": "2026-12-17",
+      "title": "I Hit 10,000 Followers and 50,000 Reads! 🎉",
+      "source": "devto"
+    },
+    "6c603fd966a813a3": {
+      "date": "2026-12-17",
+      "title": "is-kit Joins Standard Schema!!! 🎉🐈🚪",
+      "source": "devto"
+    },
+    "36837344fe23de50": {
+      "date": "2026-12-17",
+      "title": "I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled ",
+      "source": "devto"
+    },
+    "b01888f47712969e": {
+      "date": "2026-12-17",
+      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+      "source": "devto"
+    },
+    "10350ea8840573d3": {
+      "date": "2026-12-17",
+      "title": "What did you delete that made your project better?",
+      "source": "devto"
+    },
+    "81de5ffc0aa139c6": {
+      "date": "2026-12-17",
+      "title": "Awesome Discoveries #1: TryHackMe & Hacksplaining",
+      "source": "devto"
+    },
+    "c95d776c9e8507fa": {
+      "date": "2026-12-17",
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+      "source": "devto"
+    },
+    "26ea52d56cf57a70": {
+      "date": "2026-12-17",
+      "title": "shanraisshan / claude-code-best-practice",
+      "source": "github"
+    },
+    "08c5eba970f6e7be": {
+      "date": "2026-12-17",
+      "title": "Zaneris / passenger",
+      "source": "github"
+    },
+    "e7969addf9dd898b": {
+      "date": "2026-12-17",
+      "title": "jamwithai / production-agentic-rag-course",
+      "source": "github"
+    },
+    "b71d2e6df84c308b": {
+      "date": "2026-12-17",
+      "title": "vllm-project / vllm-ascend",
+      "source": "github"
+    },
+    "7fdb3d2f4950e680": {
+      "date": "2026-12-17",
+      "title": "aquasecurity / trivy",
+      "source": "github"
+    },
+    "2a60b9190e74d296": {
+      "date": "2026-12-17",
+      "title": "gofiber / fiber",
+      "source": "github"
     }
   }
 }
