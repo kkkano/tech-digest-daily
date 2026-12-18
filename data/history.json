@@ -1,177 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T02:59:28.054177",
+  "last_updated": "2026-12-18T01:57:12.401136",
   "sent_items": {
-    "2de8db6929761565": {
-      "date": "2026-11-17",
-      "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
-      "source": "hackernews"
-    },
-    "70584b675a4e9930": {
-      "date": "2026-11-17",
-      "title": "BugMeNot has closed",
-      "source": "hackernews"
-    },
-    "afa4638690c8842e": {
-      "date": "2026-11-17",
-      "title": "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use",
-      "source": "hackernews"
-    },
-    "58dec51a0fe37d9e": {
-      "date": "2026-11-17",
-      "title": "Frame – 31.5\" color ePaper display",
-      "source": "hackernews"
-    },
-    "50390f4cd796c196": {
-      "date": "2026-11-17",
-      "title": "Optimizely compromised, served malware on Zoom, GitLab",
-      "source": "hackernews"
-    },
-    "a1a30f2ebcb48aae": {
-      "date": "2026-11-17",
-      "title": "OpenCode Browse",
-      "source": "hackernews"
-    },
-    "8cfcd078d1aaa63e": {
-      "date": "2026-11-17",
-      "title": "Chemistry is Actually Geometry",
-      "source": "hackernews"
-    },
-    "89684a7ca708b6bc": {
-      "date": "2026-11-17",
-      "title": "Running coding agents without handing them my credentials",
-      "source": "hackernews"
-    },
-    "757898b2b12cb488": {
-      "date": "2026-11-17",
-      "title": "If an App Asks for Full Disk Access or System and App Protection Override",
-      "source": "hackernews"
-    },
-    "5c382cbcc1cad635": {
-      "date": "2026-11-17",
-      "title": "Mem Is Shutting Down",
-      "source": "hackernews"
-    },
-    "1ce59db1b9253d6d": {
-      "date": "2026-11-17",
-      "title": "Pharen Hub",
-      "source": "producthunt"
-    },
-    "bc0a04f99d674ba3": {
-      "date": "2026-11-17",
-      "title": "Blomma for Organizations",
-      "source": "producthunt"
-    },
-    "1fbada9b87eaa0d8": {
-      "date": "2026-11-17",
-      "title": "Laurence",
-      "source": "producthunt"
-    },
-    "eb5bd0e0159a1fb2": {
-      "date": "2026-11-17",
-      "title": "Glifa",
-      "source": "producthunt"
-    },
-    "9ad79645834f0e74": {
-      "date": "2026-11-17",
-      "title": "Intelligent Eyewear",
-      "source": "producthunt"
-    },
-    "1d40c9f18b9cf26e": {
-      "date": "2026-11-17",
-      "title": "Degla AI",
-      "source": "producthunt"
-    },
-    "b8fc5d798f09d897": {
-      "date": "2026-11-17",
-      "title": "Kafkador",
-      "source": "producthunt"
-    },
-    "f610b0f98f04dfa7": {
-      "date": "2026-11-17",
-      "title": "Pine Drama Studio",
-      "source": "producthunt"
-    },
-    "f638a484930de068": {
-      "date": "2026-11-17",
-      "title": "What does DEV stand for?",
-      "source": "devto"
-    },
-    "4861450825f4da70": {
-      "date": "2026-11-17",
-      "title": "10 Things Every Coder Has Blamed at Least Once (at Least I Have)",
-      "source": "devto"
-    },
-    "3e3f85e51915a06d": {
-      "date": "2026-11-17",
-      "title": "Your 100% Lighthouse A11y Score Is a Lie: The Visual Architecture Guide to the Browser Accessibility",
-      "source": "devto"
-    },
-    "92c69359b962a220": {
-      "date": "2026-11-17",
-      "title": "High or Low Thinking? Gemini 4 and Gemma 4 on Hard Math, Cost First",
-      "source": "devto"
-    },
-    "eba624d12839392c": {
-      "date": "2026-11-17",
-      "title": "What are your goals for the week? #205",
-      "source": "devto"
-    },
-    "8f902d8aca285735": {
-      "date": "2026-11-17",
-      "title": "PitchPulse — Rehearsing Recovery for High-Pressure Speaking (Powered by Presage SmartSpectra)",
-      "source": "devto"
-    },
-    "506ab20e280d2f9d": {
-      "date": "2026-11-17",
-      "title": "PostgreSQL 19's pg_plan_advice turned a 28ms query into 264ms under load",
-      "source": "devto"
-    },
-    "320fa03c0838a335": {
-      "date": "2026-11-17",
-      "title": "Introducing Sawala Mono: An Ergonomic Coding Font Built for Code Reviews and Terminal Workflows",
-      "source": "devto"
-    },
-    "720bf83d462b840e": {
-      "date": "2026-11-17",
-      "title": "An MCP Tool Call Can Resolve and Still Fail",
-      "source": "devto"
-    },
-    "bc22ad0ba64b77dc": {
-      "date": "2026-11-17",
-      "title": "The Agentic Loop Explained: Step Through the Plan, Build, Judge and Repeat Loop Behind AI Coding Age",
-      "source": "devto"
-    },
-    "8cf8cdd6642699ab": {
-      "date": "2026-11-17",
-      "title": "getarcaneapp / arcane",
-      "source": "github"
-    },
-    "8b235f88e20fd260": {
-      "date": "2026-11-17",
-      "title": "DeanChensj / jiangshan-map",
-      "source": "github"
-    },
-    "cb3eddfe11b539d1": {
-      "date": "2026-11-17",
-      "title": "mvanhorn / last30days-skill",
-      "source": "github"
-    },
-    "486c77414293b921": {
-      "date": "2026-11-17",
-      "title": "google-research / paper-orchestra",
-      "source": "github"
-    },
-    "f43dc28dacfdd0a3": {
-      "date": "2026-11-17",
-      "title": "sveltejs / svelte",
-      "source": "github"
-    },
-    "a4f2eba28135a7fc": {
-      "date": "2026-11-17",
-      "title": "kajisho5 / ffmpeg-skill",
-      "source": "github"
-    },
     "729ce0c9645be4b3": {
       "date": "2026-11-18",
       "title": "BASE Studio",
@@ -4655,6 +4485,146 @@
     "2a60b9190e74d296": {
       "date": "2026-12-17",
       "title": "gofiber / fiber",
+      "source": "github"
+    },
+    "e6106cbccdc2e739": {
+      "date": "2026-12-18",
+      "title": "Internet Friends",
+      "source": "hackernews"
+    },
+    "b36d952bf6a4b134": {
+      "date": "2026-12-18",
+      "title": "Bill C-22's passage is a generational mistake",
+      "source": "hackernews"
+    },
+    "042321c8f6949bc5": {
+      "date": "2026-12-18",
+      "title": "Mistral 5 Nano and Flash",
+      "source": "hackernews"
+    },
+    "afe5173785e963b8": {
+      "date": "2026-12-18",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "source": "hackernews"
+    },
+    "2a5f7e9909c80c5f": {
+      "date": "2026-12-18",
+      "title": "Claude Conjectures",
+      "source": "hackernews"
+    },
+    "5070aa3e3b2c5632": {
+      "date": "2026-12-18",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "source": "hackernews"
+    },
+    "e6d3cc5cef89cca4": {
+      "date": "2026-12-18",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "source": "hackernews"
+    },
+    "fa37c7bfddd243dd": {
+      "date": "2026-12-18",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "source": "hackernews"
+    },
+    "395c6cefe820cc24": {
+      "date": "2026-12-18",
+      "title": "Mathocalypse Tracker",
+      "source": "hackernews"
+    },
+    "13391963736691bd": {
+      "date": "2026-12-18",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "source": "hackernews"
+    },
+    "ac4727a57b069632": {
+      "date": "2026-12-18",
+      "title": "Clueso AI",
+      "source": "producthunt"
+    },
+    "866ba9006de23c05": {
+      "date": "2026-12-18",
+      "title": "Google Maps Driving Simulator",
+      "source": "producthunt"
+    },
+    "812679acfee23b2c": {
+      "date": "2026-12-18",
+      "title": "Caramel-2",
+      "source": "producthunt"
+    },
+    "a73f8d45977aeb76": {
+      "date": "2026-12-18",
+      "title": "Search Everything by Context.dev",
+      "source": "producthunt"
+    },
+    "932211200d6eec68": {
+      "date": "2026-12-18",
+      "title": "Infino for OpenSearch",
+      "source": "producthunt"
+    },
+    "e923d67c3c8678a4": {
+      "date": "2026-12-18",
+      "title": "Ateve",
+      "source": "producthunt"
+    },
+    "34060fea2c8b503b": {
+      "date": "2026-12-18",
+      "title": "The Third Cup: Less Is More",
+      "source": "devto"
+    },
+    "20f4ae9fadefe5a8": {
+      "date": "2026-12-18",
+      "title": "Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story",
+      "source": "devto"
+    },
+    "85a49b33ba00da6e": {
+      "date": "2026-12-18",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "source": "devto"
+    },
+    "d79bc7703e053e6e": {
+      "date": "2026-12-18",
+      "title": "Sky Wishes 2027",
+      "source": "devto"
+    },
+    "a9e9f6c193297312": {
+      "date": "2026-12-18",
+      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "source": "devto"
+    },
+    "24c9aa5f5a0bfd3f": {
+      "date": "2026-12-18",
+      "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+      "source": "devto"
+    },
+    "73d9e4aebe5c5f50": {
+      "date": "2026-12-18",
+      "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry ",
+      "source": "devto"
+    },
+    "39e44326c60df7cb": {
+      "date": "2026-12-18",
+      "title": "Your Type Is Not Your Contract",
+      "source": "devto"
+    },
+    "de64d925169465e7": {
+      "date": "2026-12-18",
+      "title": "My AI-guardrails for JVM projects",
+      "source": "devto"
+    },
+    "63f80c9c18f38646": {
+      "date": "2026-12-18",
+      "title": "The Startup Café Weekly ☕ Edition 1, pull up a chair",
+      "source": "devto"
+    },
+    "bccd4b4a288c4802": {
+      "date": "2026-12-18",
+      "title": "google-gemini / gemini-skills",
+      "source": "github"
+    },
+    "09f8f47833523a25": {
+      "date": "2026-12-18",
+      "title": "commaai / openpilot",
       "source": "github"
     }
   }
