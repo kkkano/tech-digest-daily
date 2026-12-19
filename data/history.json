@@ -1,167 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T01:57:12.401136",
+  "last_updated": "2026-12-19T01:51:45.026052",
   "sent_items": {
-    "729ce0c9645be4b3": {
-      "date": "2026-11-18",
-      "title": "BASE Studio",
-      "source": "producthunt"
-    },
-    "4c8c88e1e285dc25": {
-      "date": "2026-11-18",
-      "title": "RankSpot",
-      "source": "producthunt"
-    },
-    "fbdc8389b6aa3fe5": {
-      "date": "2026-11-18",
-      "title": "superlog",
-      "source": "producthunt"
-    },
-    "ce744b8d9996fea5": {
-      "date": "2026-11-18",
-      "title": "Retriever",
-      "source": "producthunt"
-    },
-    "1b3bff35fb1158b4": {
-      "date": "2026-11-18",
-      "title": "WispOS",
-      "source": "producthunt"
-    },
-    "b9edda0a8b45a430": {
-      "date": "2026-11-18",
-      "title": "GatherHQ Agent Research",
-      "source": "producthunt"
-    },
-    "f36d7311459983d1": {
-      "date": "2026-11-18",
-      "title": "Ballet",
-      "source": "producthunt"
-    },
-    "5e7003c5e5848be6": {
-      "date": "2026-11-18",
-      "title": "Liquid d1.2",
-      "source": "producthunt"
-    },
-    "be7d752441c92b3f": {
-      "date": "2026-11-18",
-      "title": "GPT‑6.2 Astra and Sol",
-      "source": "hackernews"
-    },
-    "aa01c0990a6af558": {
-      "date": "2026-11-18",
-      "title": "Java4Shell: RCE in OpenJDK when processing Base64",
-      "source": "hackernews"
-    },
-    "93caa7bed2ca9afc": {
-      "date": "2026-11-18",
-      "title": "Highly classified US national security communications network goes down",
-      "source": "hackernews"
-    },
-    "e92349862a31b50e": {
-      "date": "2026-11-18",
-      "title": "Quad9's withdrawal from France: A canary in the coal mine",
-      "source": "hackernews"
-    },
-    "c8f9cd8e0d1b9ed0": {
-      "date": "2026-11-18",
-      "title": "MAI Code 2 and Code 2 Flash",
-      "source": "hackernews"
-    },
-    "a13d8edb602c7abd": {
-      "date": "2026-11-18",
-      "title": "jQuery 4.1.0",
-      "source": "hackernews"
-    },
-    "1a716f9fd71e6901": {
-      "date": "2026-11-18",
-      "title": "ID.me terms required for IRS sign-in",
-      "source": "hackernews"
-    },
-    "90f64c9a0e96180e": {
-      "date": "2026-11-18",
-      "title": "Microsoft's ONNX Runtime has disappeared from GitHub",
-      "source": "hackernews"
-    },
-    "a2fa147ff3730e58": {
-      "date": "2026-11-18",
-      "title": "Google's AI answers reducing search traffic by 40%",
-      "source": "hackernews"
-    },
-    "c1df371f068dd846": {
-      "date": "2026-11-18",
-      "title": "Archive Team is archiving the Apple Support Community (closes November 20, 2026)",
-      "source": "hackernews"
-    },
-    "b07a413132798f4c": {
-      "date": "2026-11-18",
-      "title": "DEVengers Weekly #1: The MCP Reality Check, Career Moats, and 25 Weeks on the Radar 🚀",
-      "source": "devto"
-    },
-    "fe567f53f66f6f16": {
-      "date": "2026-11-18",
-      "title": "Could I Still Do This From Scratch?",
-      "source": "devto"
-    },
-    "987817ca490bd8da": {
-      "date": "2026-11-18",
-      "title": "Five Palaces, One Model: Testing Google’s Gemini 4 Hydrogen in AI Studio",
-      "source": "devto"
-    },
-    "a0c06193d4771884": {
-      "date": "2026-11-18",
-      "title": "AI agents open 17 million pull requests a month. I built a gate that rejects the ones that lie.",
-      "source": "devto"
-    },
-    "5c3421bad95b445b": {
-      "date": "2026-11-18",
-      "title": "The Arrogance of Having Outgrown Arrogance",
-      "source": "devto"
-    },
-    "cccafde4808c7a07": {
-      "date": "2026-11-18",
-      "title": "Day 85: A Task That Always Changes and Two Halves",
-      "source": "devto"
-    },
-    "259da6f1acd8464c": {
-      "date": "2026-11-18",
-      "title": "Thinking On or Off? Gemma 4 E2B on an 8 GB RTX 3050",
-      "source": "devto"
-    },
-    "56accd4deaa9a6cd": {
-      "date": "2026-11-18",
-      "title": "The Hidden Cost of PostgreSQL JSONB Columns Under High Write Load",
-      "source": "devto"
-    },
-    "7f4ad1c42ef7f215": {
-      "date": "2026-11-18",
-      "title": "A reader found a hole in our AI inbox. Postgres closes it now",
-      "source": "devto"
-    },
-    "91f5656b2814c10d": {
-      "date": "2026-11-18",
-      "title": "Beyond the Words: Exploring the Experience of Stuttering with AI and SmartSpectra",
-      "source": "devto"
-    },
-    "21302fb12d0b2e2d": {
-      "date": "2026-11-18",
-      "title": "cursor / plugins",
-      "source": "github"
-    },
-    "c3257d531a3c4d89": {
-      "date": "2026-11-18",
-      "title": "obra / superpowers",
-      "source": "github"
-    },
-    "a90d342e2181a927": {
-      "date": "2026-11-18",
-      "title": "affaan-m / ECC",
-      "source": "github"
-    },
-    "73c10ecbf681fc5a": {
-      "date": "2026-11-18",
-      "title": "jingyaogong / minimind",
-      "source": "github"
-    },
     "4d78af90339242a1": {
       "date": "2026-11-19",
       "title": "Unauthenticated remote code execution in Nginx",
@@ -4625,6 +4465,171 @@
     "09f8f47833523a25": {
       "date": "2026-12-18",
       "title": "commaai / openpilot",
+      "source": "github"
+    },
+    "d178e66e975a4f85": {
+      "date": "2026-12-19",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "source": "hackernews"
+    },
+    "f5063f003c6432f8": {
+      "date": "2026-12-19",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "source": "hackernews"
+    },
+    "2a6f02f7aea19708": {
+      "date": "2026-12-19",
+      "title": "Muse Glimmer 1.5",
+      "source": "hackernews"
+    },
+    "3687b2cfb10051a0": {
+      "date": "2026-12-19",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "source": "hackernews"
+    },
+    "96e52740c4eada10": {
+      "date": "2026-12-19",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "source": "hackernews"
+    },
+    "a71ae02fc1f80db4": {
+      "date": "2026-12-19",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "source": "hackernews"
+    },
+    "91a8e75a98223d8b": {
+      "date": "2026-12-19",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "source": "hackernews"
+    },
+    "68df6201f695c885": {
+      "date": "2026-12-19",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "source": "hackernews"
+    },
+    "989fd2f549278c33": {
+      "date": "2026-12-19",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "source": "hackernews"
+    },
+    "de0b9fb3ec9399de": {
+      "date": "2026-12-19",
+      "title": "Bongo Cat",
+      "source": "hackernews"
+    },
+    "566d3c9bf2c72ec4": {
+      "date": "2026-12-19",
+      "title": "Snap by Brila",
+      "source": "producthunt"
+    },
+    "474933e6d41e3c59": {
+      "date": "2026-12-19",
+      "title": "Gesit",
+      "source": "producthunt"
+    },
+    "18f7084847899c18": {
+      "date": "2026-12-19",
+      "title": "KADS",
+      "source": "producthunt"
+    },
+    "4eabcc88450112da": {
+      "date": "2026-12-19",
+      "title": "Bombastra",
+      "source": "producthunt"
+    },
+    "371851d70d2870c9": {
+      "date": "2026-12-19",
+      "title": "Murshid Browser",
+      "source": "producthunt"
+    },
+    "6c8628b3cddd59f9": {
+      "date": "2026-12-19",
+      "title": "Habit Spatial",
+      "source": "producthunt"
+    },
+    "1c04096b25b96015": {
+      "date": "2026-12-19",
+      "title": "OpenQodex",
+      "source": "producthunt"
+    },
+    "75575ad8dd542ac1": {
+      "date": "2026-12-19",
+      "title": "TinySearch",
+      "source": "producthunt"
+    },
+    "e27d3b5e26bb9ba4": {
+      "date": "2026-12-19",
+      "title": "What was your win this week?!",
+      "source": "devto"
+    },
+    "b928ecb505cabd1e": {
+      "date": "2026-12-19",
+      "title": "A Year in a Galaxy Far, Far Away...",
+      "source": "devto"
+    },
+    "ed0d2931708cd3a6": {
+      "date": "2026-12-19",
+      "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Pr",
+      "source": "devto"
+    },
+    "ae2edd65e07f7936": {
+      "date": "2026-12-19",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "source": "devto"
+    },
+    "4e570234547f2ba8": {
+      "date": "2026-12-19",
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "source": "devto"
+    },
+    "6e8b0488a34f7dad": {
+      "date": "2026-12-19",
+      "title": "Code Review in the Age of Coding Agents: Reviewing Code Without Looking at a Single Line of Code",
+      "source": "devto"
+    },
+    "8496d842b29bce14": {
+      "date": "2026-12-19",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "source": "devto"
+    },
+    "707f723afe606ef6": {
+      "date": "2026-12-19",
+      "title": "Open Source: The Fourteen Lines That Changed My Career",
+      "source": "devto"
+    },
+    "0fb2dd07cbf2f54c": {
+      "date": "2026-12-19",
+      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message d",
+      "source": "devto"
+    },
+    "f7d87a19ff106261": {
+      "date": "2026-12-19",
+      "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
+      "source": "devto"
+    },
+    "b396c7653e12e225": {
+      "date": "2026-12-19",
+      "title": "Leonxlnx / cinetic",
+      "source": "github"
+    },
+    "7166b39e50075007": {
+      "date": "2026-12-19",
+      "title": "php / php-src",
+      "source": "github"
+    },
+    "e62dc3fcff83f340": {
+      "date": "2026-12-19",
+      "title": "unitycatalog / unitycatalog",
+      "source": "github"
+    },
+    "c7ac67186a6fb4f7": {
+      "date": "2026-12-19",
+      "title": "fastrepl / anarlog",
+      "source": "github"
+    },
+    "58b170177d996a1c": {
+      "date": "2026-12-19",
+      "title": "NVIDIA / physicsnemo",
       "source": "github"
     }
   }
