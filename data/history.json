@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-20T01:38:20.648821",
+  "last_updated": "2026-12-20T23:39:10.856304+08:00",
   "sent_items": {
     "374b50168ff5f402": {
       "date": "2026-11-20",
@@ -4646,6 +4646,192 @@
       "date": "2026-12-20",
       "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
       "source": "devto"
+    },
+    "ab81fc82ed81b802": {
+      "date": "2026-12-20",
+      "title": "OpenAI 称内部模型破解 BSD 猜想，证明已上 GitHub 待同行评审",
+      "source": "Hacker News"
+    },
+    "5bb6c74c8e6494a7": {
+      "date": "2026-12-20",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "source": "hackernews"
+    },
+    "ac344087c8a081ef": {
+      "date": "2026-12-20",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "source": "hackernews"
+    },
+    "3f1b6b6554b5e5a4": {
+      "date": "2026-12-20",
+      "title": "OpenAI 称内部模型破解 BSD 猜想，证明已上 GitHub 待同行评审",
+      "source": "The Decoder"
+    },
+    "0f47449839badb0c": {
+      "date": "2026-12-20",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "source": "hackernews"
+    },
+    "c71876af6df935a3": {
+      "date": "2026-12-20",
+      "title": "Google Research 开源 Harness²，递归优化智能体框架",
+      "source": "GitHub Trending"
+    },
+    "dc6cbbda1a8ce8ca": {
+      "date": "2026-12-20",
+      "title": "google-research / harness2",
+      "source": "github"
+    },
+    "7d0e9c89c3e6f05b": {
+      "date": "2026-12-20",
+      "title": "google-research / harness2",
+      "source": "github"
+    },
+    "4bcd6d2547297070": {
+      "date": "2026-12-20",
+      "title": "开发者推出 MITNC-1.0 许可证，以 MIT 条款排除 Anthropic",
+      "source": "Hacker News"
+    },
+    "e82cc0479fdccdf6": {
+      "date": "2026-12-20",
+      "title": "开发者推出 MITNC-1.0 许可证，以 MIT 条款排除 Anthropic",
+      "source": "Hacker News"
+    },
+    "e639f4ce20087567": {
+      "date": "2026-12-20",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "source": "hackernews"
+    },
+    "794242cc6c58e7f4": {
+      "date": "2026-12-20",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "source": "hackernews"
+    },
+    "80194499de0f1dfe": {
+      "date": "2026-12-20",
+      "title": "用户称 Opus 5.5 拒答生物相关代码，HN 讨论质疑护栏边界",
+      "source": "Hacker News"
+    },
+    "5ae4ccceafccd75d": {
+      "date": "2026-12-20",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "hackernews"
+    },
+    "01a9c7b60e301406": {
+      "date": "2026-12-20",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "hackernews"
+    },
+    "f7b0ff0fdbb0196b": {
+      "date": "2026-12-20",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "hackernews"
+    },
+    "d446b264ec7adb70": {
+      "date": "2026-12-20",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "hackernews"
+    },
+    "4301ba36f8a8f2c0": {
+      "date": "2026-12-20",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "hackernews"
+    },
+    "80b55bc7f09f5c92": {
+      "date": "2026-12-20",
+      "title": "用户称 Opus 5.5 拒答生物相关代码，HN 讨论质疑护栏边界",
+      "source": "TechCrunch"
+    },
+    "7bed5a05b4410f75": {
+      "date": "2026-12-20",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "source": "hackernews"
+    },
+    "088ddbb73954ce13": {
+      "date": "2026-12-20",
+      "title": "剑桥与谷歌云研究：优化后的单智能体可媲美多智能体团队",
+      "source": "The Decoder"
+    },
+    "5eb3e761a6d36215": {
+      "date": "2026-12-20",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "source": "rss"
+    },
+    "b3d3aa5470b1272d": {
+      "date": "2026-12-20",
+      "title": "OpenAI 模型 28 小时为 Etched 芯片写出推理代码，单操作达性能上限 97%",
+      "source": "The Decoder"
+    },
+    "7383a4616b4a56e5": {
+      "date": "2026-12-20",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "source": "rss"
+    },
+    "4eaf62d270dd304e": {
+      "date": "2026-12-20",
+      "title": "OpenAI 模型 28 小时为 Etched 芯片写出推理代码，单操作达性能上限 97%",
+      "source": "arXiv"
+    },
+    "35a7f6294620849e": {
+      "date": "2026-12-20",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "source": "rss"
+    },
+    "9660013ea25c5cd2": {
+      "date": "2026-12-20",
+      "title": "VoiceStudio 开源：本地运行 ElevenLabs 替代方案，支持 646 种语言",
+      "source": "GitHub Trending"
     }
-  }
+  },
+  "sent_events": [
+    {
+      "date": "2026-12-20",
+      "title": "OpenAI 称内部模型破解 BSD 猜想，证明已上 GitHub 待同行评审",
+      "topic": "论文研究",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "OpenAI 称其内部 AI 模型给出椭圆曲线 BSD 猜想的弱形式证明，即千禧年奖所覆盖版本，并在 GitHub 发布 Lean 形式化与自然语言两版。该猜想悬置超 60 年，证明尚未经同行评审，Clay 数学研究所此前强调形式验证不等于人类理解。"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Google Research 开源 Harness²，递归优化智能体框架",
+      "topic": "开源项目",
+      "url": "https://github.com/google-research/harness2",
+      "summary": "Google Research 发布 Harness²，不改模型权重、递归优化智能体框架，单步在 WorkBuddy-Bench 提升最多 11.5 分、JobBench 提升 4.5 分、LAB 部分通过率提升 11.8 个百分点。"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "开发者推出 MITNC-1.0 许可证，以 MIT 条款排除 Anthropic",
+      "topic": "社区热议",
+      "url": "https://github.com/the-shop/mitnc",
+      "summary": "项目 the-shop/mitnc 发布 MITNC-1.0：以 MIT 条款授权所有人复制、修改、分发与售卖，但排除 Anthropic 及其关联方、爬虫与训练评测流程。项目称系回应 Anthropic 12 月 18 日限制公开用户做 LLM 预训练。"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "用户称 Opus 5.5 拒答生物相关代码，HN 讨论质疑护栏边界",
+      "topic": "行业动态",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "有科研用户在 Hacker News 反映，Opus 5.5 近期以安全护栏为由拒绝处理其「机器学习用于生物学」代码及通用生物信息学工具申请，而其分析对象仅为健康供体稳态数据。讨论涉及限制是否延伸至本地推理与小型模型训练。"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "剑桥与谷歌云研究：优化后的单智能体可媲美多智能体团队",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "summary": "剑桥大学与 Google Cloud AI Research 测试显示，在 Claude Sonnet 5 与 Gemini 3.8 Flash 上，经过优化的单智能体达到或超过所有被测多智能体团队。其成本通常更低，最低约为团队方案的三分之一，运行速度最高快三倍。研究者建议开发者先充分挖掘单智能体的能力上限。"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "OpenAI 模型 28 小时为 Etched 芯片写出推理代码，单操作达性能上限 97%",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "summary": "OpenAI 的模型在 28 小时内为架构未出现在训练数据中的 Etched 芯片编写推理代码，单个操作达到预估性能上限的 97%。搭配 Deepseek-V3.1 时，输出生成速度提升最高 116%。该结果被视为 Anthropic 所警示的 AI 自我优化反馈循环的实证。"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "VoiceStudio 开源：本地运行 ElevenLabs 替代方案，支持 646 种语言",
+      "topic": "开源项目",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "summary": "debpalash/VoiceStudio 在 GitHub 开源，提供完全本地运行的 ElevenLabs 替代方案，涵盖声音克隆、声音设计、视频配音、听写、转写与有声书制作，支持 646 种语言。项目当前获 130953 星，单日新增 656 星。"
+    }
+  ]
 }
