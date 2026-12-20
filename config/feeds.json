@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "feeds": [
+    {
+      "id": "openai_blog",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "type": "rss",
+      "category": "official",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "anthropic_news",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "type": "anthropic_html",
+      "category": "official",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "anthropic_engineering",
+      "name": "Anthropic Engineering",
+      "url": "https://www.anthropic.com/engineering",
+      "type": "anthropic_html",
+      "category": "engineering",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "deepmind_blog",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "type": "rss",
+      "category": "official",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "google_ai_blog",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "type": "rss",
+      "category": "official",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "huggingface_blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "type": "rss",
+      "category": "engineering",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "github_blog",
+      "name": "GitHub Blog",
+      "url": "https://github.blog/feed/",
+      "type": "rss",
+      "category": "engineering",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "simon_willison",
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "type": "rss",
+      "category": "engineering",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "latent_space",
+      "name": "Latent Space",
+      "url": "https://www.latent.space/feed",
+      "type": "rss",
+      "category": "engineering",
+      "enabled": true,
+      "max_items": 4
+    },
+    {
+      "id": "the_decoder",
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/feed/",
+      "type": "rss",
+      "category": "media",
+      "enabled": true,
+      "max_items": 6
+    },
+    {
+      "id": "techcrunch_ai",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "type": "rss",
+      "category": "media",
+      "enabled": true,
+      "max_items": 5
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位 QbitAI",
+      "url": "https://www.qbitai.com/feed",
+      "type": "rss",
+      "category": "media",
+      "enabled": true,
+      "max_items": 6
+    }
+  ]
+}
