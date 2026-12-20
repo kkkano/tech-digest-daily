@@ -30,10 +30,7 @@
 <p align="center">
   <img src="ReadmeImages/preview-desktop.png" alt="桌面端头版与今日看点预览" width="760">
 </p>
-<p align="center">
-  <img src="ReadmeImages/preview-mobile-top.png" alt="手机端报头与头条预览" width="260">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="ReadmeImages/preview-mobile-footer.png" alt="手机端快讯与来源状态胶囊预览" width="260">
-</p>
+
 
 ---
 
