@@ -14,9 +14,15 @@ env/
 *.swp
 *.swo
 
-# Test files
+# Local preview & temporary outputs
+output/
+.tmp/
 test_email.html
 preview.html
+
+# Local secrets (never commit)
+.env
+.env.*
 
 # OS
 .DS_Store

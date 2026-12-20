@@ -1,15 +1,15 @@
 name: Tech Digest Daily
 
 on:
-  # 每天 UTC 22:37 运行 = 北京时间 6:37（避开整点减少延迟）
+  # 每天 UTC 22:37 运行 = 北京时间 06:37（避开整点减少延迟）
   schedule:
     - cron: '37 22 * * *'
 
-  # 手动触发（用于测试）
+  # 手动触发（支持 dry_run 仅生成预览 HTML 不发件、不写历史）
   workflow_dispatch:
     inputs:
       enable_ai:
-        description: '启用 AI 总结'
+        description: '启用六阶段 AI 深度编辑与事实核验'
         required: false
         default: 'true'
         type: choice
@@ -24,16 +24,21 @@ on:
         options:
           - 'true'
           - 'false'
+      dry_run:
+        description: '仅生成预览 HTML Artifact，不发送邮件且不更新 history.json'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
 
-# 并发控制：防止 GitHub Actions 调度器异常导致的重复运行
-# 问题背景：GitHub Actions 的 cron 调度器存在已知的可靠性问题，
-# 在高负载时期可能会多次触发同一个 scheduled workflow，导致重复发送邮件
-# 解决方案：使用 concurrency 确保同一时间只有一个 workflow 在运行
+# 并发控制：防止 GitHub Actions 调度器异常导致重复发送邮件
 concurrency:
   group: daily-digest-workflow
-  cancel-in-progress: false  # 不取消正在运行的任务，只阻止新的重复任务排队
+  cancel-in-progress: false
 
-# 需要写入权限来提交历史记录
+# 仅在正式投递成功时提交 data/history.json
 permissions:
   contents: write
 
@@ -42,74 +47,108 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: 📥 检出代码
+      - name: 检出代码
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: 🐍 设置 Python
+      - name: 设置 Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: 📦 安装依赖
+      - name: 安装依赖
         run: |
+          python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: 🚀 获取资讯并发送邮件
+      - name: 采集、深度研判并生成/发送日报
         env:
-          # 必需配置
+          PYTHONPATH: src
+
+          # ========== 必填 Secrets ==========
           TO_EMAIL: ${{ secrets.TO_EMAIL }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-
-          # AI 总结配置
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          GITHUB_USERNAME: ${{ secrets.GH_USERNAME }}
+
+          # 可选 SMTP 通道（与 RESEND_API_KEY 二选一）
+          SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+
+          # ========== 必填 Variables（启用 AI 时） ==========
+          LLM_API_URL: ${{ vars.LLM_API_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_FAST_MODEL: ${{ vars.LLM_FAST_MODEL }}
+          LLM_NATIVE_WEB_SEARCH: ${{ vars.LLM_NATIVE_WEB_SEARCH || 'false' }}
+
+          # ========== 可选联网搜索与规则代理 ==========
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          KEENABLE_API_KEY: ${{ secrets.KEENABLE_API_KEY }}
+          TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
+          STEP_SEARCH_API_KEY: ${{ secrets.STEP_SEARCH_API_KEY }}
+          SEARCH_PROVIDER_ORDER: ${{ vars.SEARCH_PROVIDER_ORDER || 'tavily,keenable,tinyfish,stepfun' }}
+          SOURCE_PROXY_URL: ${{ secrets.SOURCE_PROXY_URL }}
+          PROXY_DOMAINS: ${{ vars.PROXY_DOMAINS }}
+
+          # ========== 可选来源凭据 ==========
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          V2EX_API_TOKEN: ${{ secrets.V2EX_API_TOKEN }}
+          LINUXDO_COOKIE: ${{ secrets.LINUXDO_COOKIE }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
 
-          # 数据源开关 (true/false)
-          ENABLE_GITHUB: 'true'
-          ENABLE_HACKERNEWS: 'true'
-          ENABLE_PRODUCTHUNT: 'true'
-          ENABLE_DEVTO: 'true'
+          # ========== 运行策略与预算 Variables ==========
+          DIGEST_TIMEZONE: ${{ vars.DIGEST_TIMEZONE || 'Asia/Shanghai' }}
+          RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL || 'Tech Digest <onboarding@resend.dev>' }}
+          STREAM_WINDOW_HOURS: ${{ vars.STREAM_WINDOW_HOURS || '36' }}
+          MAX_DEEP_DIVE_ITEMS: ${{ vars.MAX_DEEP_DIVE_ITEMS || '5' }}
+          MAX_CATEGORIZED_ITEMS: ${{ vars.MAX_CATEGORIZED_ITEMS || '15' }}
+          MAX_LLM_CALLS: ${{ vars.MAX_LLM_CALLS || '30' }}
+          ALLOW_NO_AI_FALLBACK: ${{ vars.ALLOW_NO_AI_FALLBACK || 'false' }}
 
-          # 数量配置
-          GITHUB_LIMIT: '15'
-          HACKERNEWS_LIMIT: '10'
-          PRODUCTHUNT_LIMIT: '8'
-          DEVTO_LIMIT: '10'
+          # 数据源开关与上限
+          ENABLE_GITHUB: ${{ vars.ENABLE_GITHUB || 'true' }}
+          ENABLE_HACKERNEWS: ${{ vars.ENABLE_HACKERNEWS || 'true' }}
+          ENABLE_HF_PAPERS: ${{ vars.ENABLE_HF_PAPERS || 'true' }}
+          ENABLE_RSS: ${{ vars.ENABLE_RSS || 'true' }}
+          ENABLE_V2EX: ${{ vars.ENABLE_V2EX || 'true' }}
+          ENABLE_REDDIT: ${{ vars.ENABLE_REDDIT || 'true' }}
+          ENABLE_LINUXDO: ${{ vars.ENABLE_LINUXDO || 'true' }}
+          ENABLE_X: ${{ vars.ENABLE_X || 'true' }}
+          ENABLE_PRODUCTHUNT: ${{ vars.ENABLE_PRODUCTHUNT || 'false' }}
+          ENABLE_DEVTO: ${{ vars.ENABLE_DEVTO || 'false' }}
 
-          # AI 总结开关
           ENABLE_AI_SUMMARY: ${{ github.event.inputs.enable_ai || 'true' }}
-
-          # 历史去重开关（测试时可关闭）
           ENABLE_HISTORY_DEDUP: ${{ github.event.inputs.enable_dedup || 'true' }}
-
-          # 可选：使用 SMTP 替代 Resend
-          # SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
-          # SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          # SMTP_USER: ${{ secrets.SMTP_USER }}
-          # SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         run: |
-          cd src
-          python main.py
+          python src/main.py
 
-      - name: 💾 提交历史记录
-        if: success()
+      - name: 上传预览 HTML Artifact
+        if: always() && hashFiles('output/preview_digest.html') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: tech-digest-preview
+          path: output/preview_digest.html
+          retention-days: 7
+
+      - name: 提交历史去重记录
+        if: success() && github.event.inputs.dry_run != 'true'
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          # 检查是否有历史文件需要提交
           if [ -f "data/history.json" ]; then
             git add data/history.json
             git diff --staged --quiet || git commit -m "chore: update dedup history [skip ci]"
             git push || echo "No changes to push"
           fi
 
-      - name: 📊 任务状态
+      - name: 任务状态汇总
         if: always()
         run: |
-          echo "任务完成时间: $(date '+%Y-%m-%d %H:%M:%S UTC')"
+          echo "任务完成时间 (UTC): $(date '+%Y-%m-%d %H:%M:%S UTC')"
           echo "北京时间: $(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M:%S')"
-

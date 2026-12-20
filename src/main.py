@@ -1,221 +1,231 @@
 """
-Tech Digest Daily - 主程序
-多源技术资讯聚合 + AI 智能总结
+Tech Digest Daily - 主程序入口
+支持 PYTHONPATH=src python src/main.py 或 cd src && python main.py
+流程：
+1. 解析配置与规则代理 HTTP 客户端、多服务联网搜索降级链
+2. 多源并发采集 + 分源时间窗口过滤 + 内存与历史去重
+3. 六阶段 AI 深度编辑与事实核验流水线（默认 AI 不可用时严格失败退出，不发空壳邮件）
+4. 温暖纸质杂志风 HTML 渲染（95 KB 防裁剪门禁）与预览保存
+5. 非 dry_run 模式下发送邮件并持久化更新 data/history.json
 """
 
+from pathlib import Path
 import os
 import sys
-from datetime import datetime
-from concurrent.futures import ThreadPoolExecutor, as_completed
 
-# 数据模型
-from models import SourceResult, AISummary
+# 确保兼容 cd src && python main.py 以及 PYTHONPATH=src python src/main.py
+SRC_DIR = Path(__file__).resolve().parent
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
 
-# 数据源
-from sources.github_trending import GitHubTrendingSource
-from sources.hackernews import HackerNewsSource
-from sources.producthunt import ProductHuntSource
-from sources.devto import DevToSource
-
-# 去重
-from dedup.memory import MemoryDedup
-from dedup.history import HistoryDedup
-
-# AI 总结
-from ai.summarizer import generate_ai_summary
-
-# 深度信息获取
-from sources.depth_fetcher import enrich_results
-
-# 邮件发送
-from email_sender import send_digest_email
-
-# 日志系统
+from ai.llm_client import LLMClient, LLMConfigError
+from ai.summarizer import build_raw_fallback_digest, generate_daily_digest
+from config import DigestConfig
 from core.logger import logger
+from dedup.history import HistoryDedup
+from dedup.memory import MemoryDedup
+from email_sender import render_daily_digest_html, save_preview_html, send_daily_digest
+from models import SourceResult, SourceStatus
+from research.content_fetcher import ContentFetcher
+from research.search import build_web_search
+from sources.depth_fetcher import enrich_results
+from sources.registry import fetch_all_sources
+from utils.http_client import RuleProxyHTTPClient
 
 
-def get_config() -> dict:
-    """获取配置"""
-    return {
-        "to_email": os.environ.get("TO_EMAIL"),
-        "github_username": os.environ.get("GITHUB_USERNAME", ""),
-        "llm_api_key": os.environ.get("LLM_API_KEY"),
-        "github_token": os.environ.get("GITHUB_TOKEN"),
-
-        # 数据源开关
-        "enable_github": os.environ.get("ENABLE_GITHUB", "true").lower() == "true",
-        "enable_hackernews": os.environ.get("ENABLE_HACKERNEWS", "true").lower() == "true",
-        "enable_producthunt": os.environ.get("ENABLE_PRODUCTHUNT", "true").lower() == "true",
-        "enable_devto": os.environ.get("ENABLE_DEVTO", "true").lower() == "true",
-
-        # 数量配置
-        "github_limit": int(os.environ.get("GITHUB_LIMIT", "15")),
-        "hackernews_limit": int(os.environ.get("HACKERNEWS_LIMIT", "10")),
-        "producthunt_limit": int(os.environ.get("PRODUCTHUNT_LIMIT", "8")),
-        "devto_limit": int(os.environ.get("DEVTO_LIMIT", "10")),
-
-        # AI 总结开关
-        "enable_ai_summary": os.environ.get("ENABLE_AI_SUMMARY", "true").lower() == "true",
-
-        # 去重开关
-        "enable_history_dedup": os.environ.get("ENABLE_HISTORY_DEDUP", "true").lower() == "true",
-    }
-
-
-def fetch_all_sources(config: dict) -> list[SourceResult]:
-    """并发获取所有数据源"""
-    results = []
-    sources = []
-
-    if config["enable_github"]:
-        sources.append(("GitHub Trending", GitHubTrendingSource(), config["github_limit"]))
-    if config["enable_hackernews"]:
-        sources.append(("Hacker News", HackerNewsSource(), config["hackernews_limit"]))
-    if config["enable_producthunt"]:
-        sources.append(("Product Hunt", ProductHuntSource(), config["producthunt_limit"]))
-    if config["enable_devto"]:
-        sources.append(("Dev.to", DevToSource(), config["devto_limit"]))
-
-    logger.section(f"📡 正在获取 {len(sources)} 个数据源...")
-
-    with ThreadPoolExecutor(max_workers=4) as executor:
-        futures = {
-            executor.submit(source.fetch, limit): name
-            for name, source, limit in sources
-        }
-
-        for future in as_completed(futures):
-            name = futures[future]
-            try:
-                result = future.result()
-                results.append(result)
-                logger.source_result(
-                    name,
-                    result.success,
-                    result.count if result.success else 0
-                )
-            except Exception as e:
-                logger.source_result(name, False, error=str(e))
-
-    return results
-
-
-def apply_dedup(results: list[SourceResult], config: dict) -> list[SourceResult]:
-    """应用去重逻辑"""
-    # 内存去重（同一封邮件内）
+def apply_dedup(
+    results: list[SourceResult],
+    config: DigestConfig,
+) -> tuple[list[SourceResult], HistoryDedup | None]:
+    """应用跨源内存去重与持久化历史去重"""
     memory_dedup = MemoryDedup()
-
-    # 历史去重
     history_dedup = None
-    if config["enable_history_dedup"]:
-        history_dedup = HistoryDedup()
+    if config.enable_history_dedup:
+        history_dedup = HistoryDedup(
+            history_file=str(config.history_file),
+            retention_days=config.history_retention_days,
+            timezone_name=config.timezone_name,
+        )
 
-    deduped_results = []
-
-    for result in results:
-        if not result.success:
-            deduped_results.append(result)
+    deduped_results: list[SourceResult] = []
+    for res in results:
+        if not res.items:
+            deduped_results.append(res)
             continue
 
-        items = result.items
-
-        # 应用内存去重
-        items = memory_dedup.filter_duplicates(items)
-
-        # 应用历史去重
+        items = memory_dedup.filter_duplicates(res.items)
         if history_dedup:
-            before_count = len(items)
+            before = len(items)
             items = history_dedup.filter_sent(items)
-            if before_count > len(items):
-                logger.info(f"🔄 {result.source.value}: 历史去重 {before_count - len(items)} 条")
+            removed = before - len(items)
+            if removed > 0:
+                logger.info(f"历史去重 {res.source_name}: 过滤 {removed} 条已发内容")
 
-        deduped_results.append(SourceResult(
-            source=result.source,
-            items=items,
-            success=True
-        ))
+        new_status = res.status
+        if len(items) == 0 and new_status == SourceStatus.OK:
+            new_status = SourceStatus.EMPTY
 
+        deduped_results.append(
+            SourceResult(
+                source=res.source,
+                items=items,
+                success=res.success,
+                error_message=res.error_message,
+                source_id=res.source_id,
+                source_name=res.source_name,
+                status=new_status,
+                fetched_count=res.fetched_count,
+                kept_count=len(items),
+                via_fallback=res.via_fallback,
+                sub_statuses=res.sub_statuses,
+            )
+        )
     return deduped_results, history_dedup
 
 
-def main():
-    """主函数"""
-    logger.header(f"Tech Digest Daily - {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+def run_digest(config: DigestConfig) -> int:
+    """主编排函数，返回进程退出码"""
+    logger.header(f"Tech Digest Daily - {config.today_display()} ({config.timezone_name})")
 
-    # 获取配置
-    config = get_config()
+    if not config.dry_run and not config.to_email:
+        logger.error("非 dry_run 模式必须设置 TO_EMAIL 环境变量")
+        return 1
 
-    # 验证必要配置
-    if not config["to_email"]:
-        logger.error("未设置 TO_EMAIL 环境变量")
-        sys.exit(1)
+    # 初始化规则代理 HTTP 客户端
+    http_client = RuleProxyHTTPClient(
+        proxy_url=config.source_proxy_url,
+        proxy_domains=config.proxy_domains,
+    )
 
-    logger.info(f"📧 目标邮箱: {config['to_email']}")
-    logger.info(f"👤 GitHub 用户: {config['github_username'] or '未设置'}")
-    logger.info(f"🤖 AI 总结: {'启用' if config['enable_ai_summary'] and config['llm_api_key'] else '禁用'}")
-
-    # 获取所有数据源
-    results = fetch_all_sources(config)
-
-    if not any(r.success for r in results):
-        logger.fail("所有数据源获取失败")
-        sys.exit(1)
-
-    # 应用去重
-    logger.section("🔄 正在去重...")
-    results, history_dedup = apply_dedup(results, config)
-
-    # 统计
-    total_items = sum(r.count for r in results if r.success)
-    logger.stats(去重后内容总数=total_items)
-
-    if total_items == 0:
-        logger.warning("去重后无新内容，跳过发送")
-        sys.exit(0)
-
-    # 深度信息获取（进入仓库详情页）
-    logger.section("🔍 正在获取深度信息...")
-    try:
-        enrich_results(results, config["github_token"])
-    except Exception as e:
-        logger.warning(f"深度信息获取失败: {e}")
-
-    # 生成 AI 总结
-    ai_summary = None
-    if config["enable_ai_summary"] and config["llm_api_key"]:
-        logger.section("🤖 正在生成 AI 智能总结...")
+    # 先初始化 LLM 客户端（若启用 AI）
+    llm_client: LLMClient | None = None
+    if config.enable_ai_summary:
         try:
-            ai_summary = generate_ai_summary(
-                results=results,
-                username=config["github_username"],
-                llm_api_key=config["llm_api_key"],
-                github_token=config["github_token"]
+            llm_client = LLMClient(
+                api_key=config.llm_api_key,
+                api_url=config.llm_api_url,
+                model=config.llm_model,
+                fast_model=config.llm_fast_model,
+                max_calls=config.max_llm_calls,
+                debug_log=config.llm_debug_log,
             )
-            logger.info(f"✅ AI 总结生成成功")
-            logger.stats(推荐数=len(ai_summary.recommendations))
-        except Exception as e:
-            logger.warning(f"AI 总结生成失败: {e}")
+        except LLMConfigError as exc:
+            if config.allow_no_ai_fallback:
+                logger.warning(f"LLM 配置缺失 ({exc})，按 ALLOW_NO_AI_FALLBACK=true 降级为纯采集模式")
+                llm_client = None
+            else:
+                logger.error(f"启用 AI 但 LLM 配置无效: {exc}（若需无 AI 降级请显式设置 ALLOW_NO_AI_FALLBACK=true）")
+                return 1
 
-    # 发送邮件
-    logger.section("📤 正在发送邮件...")
-    success = send_digest_email(results, config["to_email"], ai_summary)
+    # 初始化多服务联网搜索降级链
+    web_search = build_web_search(
+        config=config,
+        http_client=http_client,
+        native_search_fn=(llm_client.native_web_search if llm_client else None),
+    )
 
-    # 保存历史记录
-    if success and history_dedup:
-        all_items = []
-        for result in results:
-            if result.success:
-                all_items.extend(result.items)
-        history_dedup.mark_sent(all_items)
+    logger.info(f"运行模式: {'DRY_RUN 预览（不发件/不写历史）' if config.dry_run else '正式投递'}")
+    logger.info(
+        f"AI 流水线: {'启用 (' + llm_client.model + ' / fast=' + llm_client.fast_model + ')' if llm_client else '禁用'}"
+    )
+    logger.info(
+        f"联网搜索链: {', '.join(web_search.configured_providers) if web_search.search_available else '未配置（仅直抓原文）'}"
+    )
+    logger.info(f"规则代理: {'已配置' if config.source_proxy_url else '未配置（直连）'}")
+
+    # Step 1: 并发采集多源数据
+    logger.section("正在并发采集多源资讯...")
+    raw_results = fetch_all_sources(config, http_client=http_client, web_search=web_search)
+    for r in raw_results:
+        st = r.status.value if r.status else "unknown"
+        msg = f" [{r.error_message}]" if r.error_message else ""
+        logger.info(f"  - {r.source_name}: status={st}, fetched={r.fetched_count}, kept={r.kept_count}{msg}")
+
+    if not any(r.kept_count > 0 for r in raw_results):
+        logger.error("所有数据源均未获取到有效内容")
+        return 1
+
+    # Step 2: 内存与历史去重
+    logger.section("正在执行跨源与历史去重...")
+    results, history_dedup = apply_dedup(raw_results, config)
+    total_candidates = sum(r.kept_count for r in results)
+    logger.info(f"去重后可用候选总数: {total_candidates}")
+    if total_candidates == 0:
+        logger.warning("去重后无新内容，跳过生成与发送")
+        return 0
+
+    # 为榜单类/论文类补充基础元数据
+    content_fetcher = ContentFetcher(http_client=http_client, github_token=config.github_token)
+    try:
+        enrich_results(results, github_token=config.github_token, http_client=http_client)
+    except Exception as exc:
+        logger.warning(f"基础原文预拉取出现异常（继续执行）: {exc}")
+
+    # Step 3: 生成日报内容
+    recent_events = history_dedup.get_recent_events() if history_dedup else []
+    digest = None
+    if config.enable_ai_summary and llm_client is not None:
+        logger.section("正在运行六阶段 AI 深度编辑与事实核验流水线...")
+        try:
+            digest = generate_daily_digest(
+                config=config,
+                source_results=results,
+                llm_client=llm_client,
+                content_fetcher=content_fetcher,
+                web_search=web_search,
+                recent_events=recent_events,
+            )
+            logger.info(
+                f"AI 成稿完成: 深度 {len(digest.deep_dives)} 篇, 分类 {len(digest.categorized_items)} 条, "
+                f"约 {digest.stats.get('chinese_chars', 0)} 中文字, LLM 调用 {digest.stats.get('llm_calls', 0)} 次"
+            )
+        except Exception as exc:
+            if config.allow_no_ai_fallback:
+                logger.warning(f"AI 流水线失败 ({exc})，按 ALLOW_NO_AI_FALLBACK=true 降级为纯采集日报")
+                digest = build_raw_fallback_digest(
+                    config,
+                    results,
+                    reason=f"AI 流水线本次不可用（{type(exc).__name__}），按降级策略展示原始采集汇总。",
+                )
+            else:
+                logger.error(f"AI 主链路失败，严格终止（不发送空壳降级邮件、不更新历史）: {exc}")
+                return 1
+    else:
+        digest = build_raw_fallback_digest(config, results)
+
+    # Step 4: 渲染温暖纸质杂志风 HTML 并输出本地预览
+    logger.section("正在渲染 HTML 邮件模板...")
+    html_content = render_daily_digest_html(digest)
+    html_bytes = len(html_content.encode("utf-8"))
+    preview_path = save_preview_html(html_content, config.output_dir)
+    logger.info(f"HTML 渲染完成: {html_bytes:,} 字节 ({html_bytes / 1024:.1f} KB) -> {preview_path}")
+
+    if config.dry_run:
+        logger.info("DRY_RUN 模式完成：已保存预览 HTML，跳过发件与 history.json 更新")
+        return 0
+
+    # Step 5: 发送邮件并更新历史
+    logger.section("正在发送日报邮件...")
+    sent = send_daily_digest(digest, config, html_content=html_content)
+    if not sent:
+        logger.error("邮件发送失败，不更新 history.json")
+        return 1
+
+    if history_dedup:
+        history_dedup.mark_clusters_sent(
+            clusters=digest.selected_clusters,
+            articles=digest.deep_dives + digest.categorized_items,
+            issue_date=digest.issue_date,
+        )
         history_dedup.save()
 
-    # 结果
-    if success:
-        logger.success("任务完成！")
-        sys.exit(0)
-    else:
-        logger.fail("任务失败")
-        sys.exit(1)
+    logger.info("任务圆满完成！")
+    return 0
+
+
+def main() -> None:
+    config = DigestConfig.from_env()
+    sys.exit(run_digest(config))
 
 
 if __name__ == "__main__":
