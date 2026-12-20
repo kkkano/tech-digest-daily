@@ -1,172 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-19T01:51:45.026052",
+  "last_updated": "2026-12-20T01:38:20.648821",
   "sent_items": {
-    "4d78af90339242a1": {
-      "date": "2026-11-19",
-      "title": "Unauthenticated remote code execution in Nginx",
-      "source": "hackernews"
-    },
-    "c96d4505f31331f9": {
-      "date": "2026-11-19",
-      "title": "DNS resolvers are the wrong place to fight piracy",
-      "source": "hackernews"
-    },
-    "18be8c8c7cf54308": {
-      "date": "2026-11-19",
-      "title": "Inside Deutsche Bank",
-      "source": "hackernews"
-    },
-    "ec4b370b3eb23870": {
-      "date": "2026-11-19",
-      "title": "Gemini 4 Neon",
-      "source": "hackernews"
-    },
-    "59f76ddea9f3bdb4": {
-      "date": "2026-11-19",
-      "title": "Seven new models at scalable price-performance",
-      "source": "hackernews"
-    },
-    "8e52d0e780400d01": {
-      "date": "2026-11-19",
-      "title": "AI agents ask better questions than KPMG accountants in audit trial",
-      "source": "hackernews"
-    },
-    "6208e159c930d43e": {
-      "date": "2026-11-19",
-      "title": "Multiple vulnerabilities in Regexp and String case conversion",
-      "source": "hackernews"
-    },
-    "794d68382658e6e5": {
-      "date": "2026-11-19",
-      "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
-      "source": "hackernews"
-    },
-    "6c855ff656c8ddf4": {
-      "date": "2026-11-19",
-      "title": "LLM assisted reverse engineering",
-      "source": "hackernews"
-    },
-    "307e092b630e1c77": {
-      "date": "2026-11-19",
-      "title": "Unreal Tournament 2004 in the Browser",
-      "source": "hackernews"
-    },
-    "b5c11a57794f601e": {
-      "date": "2026-11-19",
-      "title": "Ody Ai Business Phone",
-      "source": "producthunt"
-    },
-    "d22b1d0c6d6200a7": {
-      "date": "2026-11-19",
-      "title": "AI Canvas",
-      "source": "producthunt"
-    },
-    "15d06dba9c71a50f": {
-      "date": "2026-11-19",
-      "title": "Microsoft IQ",
-      "source": "producthunt"
-    },
-    "3927e39625b62c9e": {
-      "date": "2026-11-19",
-      "title": "dusk bot",
-      "source": "producthunt"
-    },
-    "4c06b85dcfedbed7": {
-      "date": "2026-11-19",
-      "title": "Beacon",
-      "source": "producthunt"
-    },
-    "f41f195afe235f6b": {
-      "date": "2026-11-19",
-      "title": "Orken",
-      "source": "producthunt"
-    },
-    "d3a89b48572ebe58": {
-      "date": "2026-11-19",
-      "title": "Diagramly 2.0",
-      "source": "producthunt"
-    },
-    "e59916ed710bb12f": {
-      "date": "2026-11-19",
-      "title": "The CodeNewbie Podcast is Back for Season 28!",
-      "source": "devto"
-    },
-    "12df9ddcf1f046c3": {
-      "date": "2026-11-19",
-      "title": "Is Coding with AI Actually Faster and Cheaper?",
-      "source": "devto"
-    },
-    "a6fab2943f7b4758": {
-      "date": "2026-11-19",
-      "title": "25 Editions of Dev Opportunity Radar: From My Radar to Our Radar 💙 + AMA",
-      "source": "devto"
-    },
-    "ed6e9fcbf753eba7": {
-      "date": "2026-11-19",
-      "title": "One Year on DEV: The People Made the Platform",
-      "source": "devto"
-    },
-    "fe45d5bac34bc50b": {
-      "date": "2026-11-19",
-      "title": "Why I Rewrote type-tune from TypeScript to Rust 🦀",
-      "source": "devto"
-    },
-    "185d317eb42ac1cc": {
-      "date": "2026-11-19",
-      "title": "I built a VS Code start page for my Git repositories",
-      "source": "devto"
-    },
-    "8255d5e22232cdce": {
-      "date": "2026-11-19",
-      "title": "Kubernetes Under the Hood: What Actually Happens When You Run kubectl apply",
-      "source": "devto"
-    },
-    "8a34e97c1e230e3a": {
-      "date": "2026-11-19",
-      "title": "My Linux Course Put Me to Sleep, So I Built Something That Wouldn’t",
-      "source": "devto"
-    },
-    "e22b88f21e58fed6": {
-      "date": "2026-11-19",
-      "title": "Part 6: The Walkthrough That Only Worked on My Machine",
-      "source": "devto"
-    },
-    "d28381ecc785ff87": {
-      "date": "2026-11-19",
-      "title": "The Colab MCP Endpoint From Claude Code: Set It Up, Test It, Run a Notebook on a TPU",
-      "source": "devto"
-    },
-    "12e9527951797ad0": {
-      "date": "2026-11-19",
-      "title": "HKUDS / CLI-Anything",
-      "source": "github"
-    },
-    "e2e3cda3fa2e6709": {
-      "date": "2026-11-19",
-      "title": "nvm-sh / nvm",
-      "source": "github"
-    },
-    "11604bd2a851951e": {
-      "date": "2026-11-19",
-      "title": "astral-sh / uv",
-      "source": "github"
-    },
-    "1ee198102b89b069": {
-      "date": "2026-11-19",
-      "title": "jquery / jquery",
-      "source": "github"
-    },
-    "84f5bd39e1dea73e": {
-      "date": "2026-11-19",
-      "title": "appwrite / appwrite",
-      "source": "github"
-    },
-    "713e9e5ca9380149": {
-      "date": "2026-11-19",
-      "title": "openvinotoolkit / openvino",
-      "source": "github"
-    },
     "374b50168ff5f402": {
       "date": "2026-11-20",
       "title": "Verse Engine by Ctruh",
@@ -4631,6 +4466,186 @@
       "date": "2026-12-19",
       "title": "NVIDIA / physicsnemo",
       "source": "github"
+    },
+    "f5e520a9d9363735": {
+      "date": "2026-12-20",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": "hackernews"
+    },
+    "5561e2b5ffaef2cd": {
+      "date": "2026-12-20",
+      "title": "Don't pay Claude API rates",
+      "source": "hackernews"
+    },
+    "add61084c5b00ed6": {
+      "date": "2026-12-20",
+      "title": "What code looks like when you're blind",
+      "source": "hackernews"
+    },
+    "1f746957f75aeedd": {
+      "date": "2026-12-20",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "source": "hackernews"
+    },
+    "0d8fc070db2e0a0f": {
+      "date": "2026-12-20",
+      "title": "City Wikis could make the internet kinda fun again",
+      "source": "hackernews"
+    },
+    "665a0a2a5df68063": {
+      "date": "2026-12-20",
+      "title": "Brilliant computer chip Diné weaving",
+      "source": "hackernews"
+    },
+    "4cf1510c66281e1b": {
+      "date": "2026-12-20",
+      "title": "ADHD Simulator",
+      "source": "hackernews"
+    },
+    "4cb048fe7f9f29a8": {
+      "date": "2026-12-20",
+      "title": "Notes from atop the A.I. summit",
+      "source": "hackernews"
+    },
+    "8edcea91248673bf": {
+      "date": "2026-12-20",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "source": "hackernews"
+    },
+    "20cabc049ef8ab62": {
+      "date": "2026-12-20",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "source": "hackernews"
+    },
+    "cd3f90121be40bcf": {
+      "date": "2026-12-20",
+      "title": "Perplexity for Engineering",
+      "source": "producthunt"
+    },
+    "a4f423995c4a88e3": {
+      "date": "2026-12-20",
+      "title": "Wring 2.0",
+      "source": "producthunt"
+    },
+    "cea9f393ecf17a8e": {
+      "date": "2026-12-20",
+      "title": "polystatus.dev",
+      "source": "producthunt"
+    },
+    "1792d327dc2a6472": {
+      "date": "2026-12-20",
+      "title": "ElevenLabs Voice Changer v2",
+      "source": "producthunt"
+    },
+    "d54f5e6adba5ff64": {
+      "date": "2026-12-20",
+      "title": "HeyGen Identity Vault",
+      "source": "producthunt"
+    },
+    "ddde8478eede37b4": {
+      "date": "2026-12-20",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "source": "producthunt"
+    },
+    "5e57606b6d7ab565": {
+      "date": "2026-12-20",
+      "title": "Muse Realtime Voice",
+      "source": "producthunt"
+    },
+    "ba1ac7bdcd39ad27": {
+      "date": "2026-12-20",
+      "title": "Agentrail",
+      "source": "producthunt"
+    },
+    "ede5e7b7dda68f20": {
+      "date": "2026-12-20",
+      "title": "google / GNM",
+      "source": "github"
+    },
+    "ff1ceb5a331e6f4a": {
+      "date": "2026-12-20",
+      "title": "sickn33 / agentic-awesome-skills",
+      "source": "github"
+    },
+    "096f75ff35d4f5d6": {
+      "date": "2026-12-20",
+      "title": "HiveForensics-AI / knolo-core",
+      "source": "github"
+    },
+    "016bf4c0be9de95f": {
+      "date": "2026-12-20",
+      "title": "antirez / ds4",
+      "source": "github"
+    },
+    "2237a98b601c0ed9": {
+      "date": "2026-12-20",
+      "title": "0x4m4 / hexstrike-ai",
+      "source": "github"
+    },
+    "89f86353ab0d195f": {
+      "date": "2026-12-20",
+      "title": "seemoo-lab / openhaystack",
+      "source": "github"
+    },
+    "f6d44bafc3780456": {
+      "date": "2026-12-20",
+      "title": "immich-app / immich",
+      "source": "github"
+    },
+    "3888eecb3f450ecd": {
+      "date": "2026-12-20",
+      "title": "HKUDS / Vibe-Trading",
+      "source": "github"
+    },
+    "17296129bf03ed3a": {
+      "date": "2026-12-20",
+      "title": "CPM - A Cargo Like Build Tool For C",
+      "source": "devto"
+    },
+    "2d554607955e60e0": {
+      "date": "2026-12-20",
+      "title": "Leaving a \"Good Enough\" Job Is Weirdly Harder Than Leaving a Bad One",
+      "source": "devto"
+    },
+    "58b5e2a40f1b59fa": {
+      "date": "2026-12-20",
+      "title": "Can you prove why your AI declined a customer?",
+      "source": "devto"
+    },
+    "7092b95f5863211b": {
+      "date": "2026-12-20",
+      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+      "source": "devto"
+    },
+    "483803515a3839f4": {
+      "date": "2026-12-20",
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "source": "devto"
+    },
+    "8f499f67b4070b3c": {
+      "date": "2026-12-20",
+      "title": "Red light, green light but it's a statue heist :)",
+      "source": "devto"
+    },
+    "970517387079a990": {
+      "date": "2026-12-20",
+      "title": "When Does an MLflow Span End for a Streamed Response?",
+      "source": "devto"
+    },
+    "7cea815fbfec1e05": {
+      "date": "2026-12-20",
+      "title": "Show me your open-source project (Second Edition)",
+      "source": "devto"
+    },
+    "c15c0080cc7f9b9a": {
+      "date": "2026-12-20",
+      "title": "Just Tell Us Exactly How You Did It",
+      "source": "devto"
+    },
+    "54718731090fbe14": {
+      "date": "2026-12-20",
+      "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+      "source": "devto"
     }
   }
 }
