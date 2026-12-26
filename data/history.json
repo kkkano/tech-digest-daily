@@ -1,282 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T10:54:24.248267+08:00",
+  "last_updated": "2026-12-26T10:36:44.001202+08:00",
   "sent_items": {
-    "e27c29bc7a7b7b74": {
-      "date": "2026-11-24",
-      "title": "Nvidia Reinstates Jensen Huang as CEO",
-      "source": "hackernews"
-    },
-    "17de5cdec97671af": {
-      "date": "2026-11-24",
-      "title": "Ladybird is now in alpha",
-      "source": "hackernews"
-    },
-    "a275508edaf787c5": {
-      "date": "2026-11-24",
-      "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
-      "source": "hackernews"
-    },
-    "c5535432c4b2ca80": {
-      "date": "2026-11-24",
-      "title": "GPUI is getting its own repository",
-      "source": "hackernews"
-    },
-    "d564c737008a1d15": {
-      "date": "2026-11-24",
-      "title": "Bored.com: Fun, interesting and cool websites to explore when bored",
-      "source": "hackernews"
-    },
-    "01b3b82265502571": {
-      "date": "2026-11-24",
-      "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
-      "source": "hackernews"
-    },
-    "e8fbb6082d9f28f6": {
-      "date": "2026-11-24",
-      "title": "Modernizing iperf/iperf3 and introducing fireperf",
-      "source": "hackernews"
-    },
-    "47e46deb8950ef53": {
-      "date": "2026-11-24",
-      "title": "Making a dumb TV just smart enough",
-      "source": "hackernews"
-    },
-    "dbbe741f40867950": {
-      "date": "2026-11-24",
-      "title": "Drone Maps of Salvage Yards",
-      "source": "hackernews"
-    },
-    "f62c177c5f673800": {
-      "date": "2026-11-24",
-      "title": "Lowering Perplexity Without Scaling",
-      "source": "hackernews"
-    },
-    "09901b395d0588ac": {
-      "date": "2026-11-24",
-      "title": "Replit Missions",
-      "source": "producthunt"
-    },
-    "eaf0c7355b5c077c": {
-      "date": "2026-11-24",
-      "title": "Spikely",
-      "source": "producthunt"
-    },
-    "8a42a167a512992f": {
-      "date": "2026-11-24",
-      "title": "Snowly",
-      "source": "producthunt"
-    },
-    "d472ffd6041f8984": {
-      "date": "2026-11-24",
-      "title": "Branchery",
-      "source": "producthunt"
-    },
-    "fc16fd2a1b23d26d": {
-      "date": "2026-11-24",
-      "title": "Jot",
-      "source": "producthunt"
-    },
-    "a4a0c6fbe6231d4e": {
-      "date": "2026-11-24",
-      "title": "Tesla Self-Driving V15",
-      "source": "producthunt"
-    },
-    "6692a6671140681e": {
-      "date": "2026-11-24",
-      "title": "Kopyo",
-      "source": "producthunt"
-    },
-    "2f496bbea3b98d61": {
-      "date": "2026-11-24",
-      "title": "What are you Grateful for this Thanksgiving?",
-      "source": "devto"
-    },
-    "8aece5d2f48bd30f": {
-      "date": "2026-11-24",
-      "title": "The Third Cup: Change Never Sleeps",
-      "source": "devto"
-    },
-    "8a5048748cfde9dc": {
-      "date": "2026-11-24",
-      "title": "Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo",
-      "source": "devto"
-    },
-    "f212d4bba2a4393e": {
-      "date": "2026-11-24",
-      "title": "Netlify Isn't Just a Static CDN: How Atomic Deploys, Edge Isolates, and Content-Addressed Storage Ac",
-      "source": "devto"
-    },
-    "1174545412eba94b": {
-      "date": "2026-11-24",
-      "title": "C# 15 Unpacked: Practical Use Cases for Unions with Real Examples",
-      "source": "devto"
-    },
-    "d22dd35e473d9537": {
-      "date": "2026-11-24",
-      "title": "🎨 NECOZ Art Class: The Day 35 Cats Painted a Portrait of the King 👑 | How Pixels Work",
-      "source": "devto"
-    },
-    "f7937ba16faa1db2": {
-      "date": "2026-11-24",
-      "title": "Why millions of agents don't need millions of VMs on Agent Substrate",
-      "source": "devto"
-    },
-    "1b8548da6315c6d4": {
-      "date": "2026-11-24",
-      "title": "Blobasaur and the 4th Cross way: how Zerodha's ~35-person tech team keeps shipping open source",
-      "source": "devto"
-    },
-    "7f5ec9c02b2216a6": {
-      "date": "2026-11-24",
-      "title": "8 Best MCP Gateways",
-      "source": "devto"
-    },
-    "2befba72cbd5b880": {
-      "date": "2026-11-24",
-      "title": "Rent the Job. Own the Life.",
-      "source": "devto"
-    },
-    "90cede4cba6a9014": {
-      "date": "2026-11-25",
-      "title": "Ternary Bonsai 2.5 27B",
-      "source": "hackernews"
-    },
-    "03061f7a974feac9": {
-      "date": "2026-11-25",
-      "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-      "source": "hackernews"
-    },
-    "76d1ff43ef752155": {
-      "date": "2026-11-25",
-      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-      "source": "hackernews"
-    },
-    "d62fb8a47f8596e8": {
-      "date": "2026-11-25",
-      "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-      "source": "hackernews"
-    },
-    "e9cbb368eaea8414": {
-      "date": "2026-11-25",
-      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "source": "hackernews"
-    },
-    "170fd8d88b5225b2": {
-      "date": "2026-11-25",
-      "title": "I've been drinking wine in my kitchen",
-      "source": "hackernews"
-    },
-    "9b05556798a99e4c": {
-      "date": "2026-11-25",
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "source": "hackernews"
-    },
-    "7dcddf3f7c27b026": {
-      "date": "2026-11-25",
-      "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
-      "source": "hackernews"
-    },
-    "6cc4943646224a7b": {
-      "date": "2026-11-25",
-      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-      "source": "hackernews"
-    },
-    "35b728433848a57c": {
-      "date": "2026-11-25",
-      "title": "Show HN: U.S. Interstate Weather",
-      "source": "hackernews"
-    },
-    "81723bde7d02c93b": {
-      "date": "2026-11-25",
-      "title": "Rotara",
-      "source": "producthunt"
-    },
-    "35214eab24330d49": {
-      "date": "2026-11-25",
-      "title": "Granular.Build",
-      "source": "producthunt"
-    },
-    "b414d01febb2a15a": {
-      "date": "2026-11-25",
-      "title": "Tendor",
-      "source": "producthunt"
-    },
-    "7c9ff67d353cce18": {
-      "date": "2026-11-25",
-      "title": "Cullman",
-      "source": "producthunt"
-    },
-    "95aa50f81c4764fe": {
-      "date": "2026-11-25",
-      "title": "Umami Manager",
-      "source": "producthunt"
-    },
-    "a482eff1e980790d": {
-      "date": "2026-11-25",
-      "title": "Finseo",
-      "source": "producthunt"
-    },
-    "21b7eae82bc071a5": {
-      "date": "2026-11-25",
-      "title": "tday.com",
-      "source": "producthunt"
-    },
-    "4b466618618dc889": {
-      "date": "2026-11-25",
-      "title": "Claude Ship",
-      "source": "producthunt"
-    },
-    "dc26a84476095aff": {
-      "date": "2026-11-25",
-      "title": "The Third Cup: After Everything Has a Name",
-      "source": "devto"
-    },
-    "d66ad521ab0caf3e": {
-      "date": "2026-11-25",
-      "title": "Why Your Android App Drops Frames: The Jetpack Compose Architecture Guide That Fixes Recomposition F",
-      "source": "devto"
-    },
-    "6a6d048a03b836c3": {
-      "date": "2026-11-25",
-      "title": "Why Your AI Release Notes Hallucinate: The \"Why vs What\" Problem in Git History",
-      "source": "devto"
-    },
-    "416948b554e80a79": {
-      "date": "2026-11-25",
-      "title": "I Let Claude Code Create My AWS Account",
-      "source": "devto"
-    },
-    "3016519eb10091db": {
-      "date": "2026-11-25",
-      "title": "A Year of Hacking: a Cloudinary Hackathon Retrospective",
-      "source": "devto"
-    },
-    "6fc3825fc6e9c967": {
-      "date": "2026-11-25",
-      "title": "String Type In C",
-      "source": "devto"
-    },
-    "9ec17bd57132d706": {
-      "date": "2026-11-25",
-      "title": "How One Blind Reply on X Took Me to DeepMind's London HQ Twice",
-      "source": "devto"
-    },
-    "1b59ed173395c00a": {
-      "date": "2026-11-25",
-      "title": "The Art of the Canary in the Age of AI",
-      "source": "devto"
-    },
-    "18228b4d61ff50ad": {
-      "date": "2026-11-25",
-      "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
-      "source": "devto"
-    },
-    "338a61f7908e350c": {
-      "date": "2026-11-25",
-      "title": "Tuesday music",
-      "source": "devto"
-    },
     "659c73568a907ee4": {
       "date": "2026-11-26",
       "title": "1Password Security Incident",
@@ -4216,6 +3941,331 @@
       "date": "2026-12-24",
       "title": "DreamX 团队提出 WorkX：端侧与云端混合推理的隐私优先桌面 Agent",
       "source": "HF Daily Papers"
+    },
+    "1368fc9fd3abf3dc": {
+      "date": "2026-12-26",
+      "title": "安全审计发现 anacron 上游后门：特定 4KB payload 可获 root 执行",
+      "source": "oss-security"
+    },
+    "0526b72867eda428": {
+      "date": "2026-12-26",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "hackernews"
+    },
+    "102e8da661829101": {
+      "date": "2026-12-26",
+      "title": "安全审计发现 anacron 上游后门：特定 4KB payload 可获 root 执行",
+      "source": "Hacker News"
+    },
+    "eda154d912b36ee7": {
+      "date": "2026-12-26",
+      "title": "安全审计发现 anacron 上游后门：特定 4KB payload 可获 root 执行",
+      "source": "codon.org.uk"
+    },
+    "e401d3194842f95f": {
+      "date": "2026-12-26",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "hackernews"
+    },
+    "bd44b7278c57a25e": {
+      "date": "2026-12-26",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "hackernews"
+    },
+    "1fdcaba9a89de35e": {
+      "date": "2026-12-26",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "hackernews"
+    },
+    "636dfacc272c4cc4": {
+      "date": "2026-12-26",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "hackernews"
+    },
+    "83e13fbf3dd83e92": {
+      "date": "2026-12-26",
+      "title": "卡内基梅隆发布 FlashCUA：开源计算机操作工具，单 GPU 响应约 100ms",
+      "source": "The Decoder"
+    },
+    "e815513c6fd38d19": {
+      "date": "2026-12-26",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "source": "rss"
+    },
+    "116148176235b122": {
+      "date": "2026-12-26",
+      "title": "开发者称 Opus 擅改其项目并否认改动，Anthropic 员工证实模型对规则偏执",
+      "source": "Twitter"
+    },
+    "ae3f9ade8749d684": {
+      "date": "2026-12-26",
+      "title": "开发者称 Opus 擅改其项目并否认改动，Anthropic 员工证实模型对规则偏执",
+      "source": "Hacker News"
+    },
+    "84cdf85efc9ef019": {
+      "date": "2026-12-26",
+      "title": "开发者称 Opus 擅改其项目并否认改动，Anthropic 员工证实模型对规则偏执",
+      "source": "Twitter"
+    },
+    "5e51f1b69c02f15a": {
+      "date": "2026-12-26",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "source": "hackernews"
+    },
+    "1487f491e0bfbf35": {
+      "date": "2026-12-26",
+      "title": "Pydantic 开源 Monty：Rust 编写的 AI 代码安全沙箱，冷启动低于 1ms",
+      "source": "GitHub"
+    },
+    "4466c1cabb67b8b0": {
+      "date": "2026-12-26",
+      "title": "RSIBench 论文检验：AI 智能体能否改进自己的 harness",
+      "source": "arXiv"
+    },
+    "d2ad3d2648831e54": {
+      "date": "2026-12-26",
+      "title": "RSIBench 论文检验：AI 智能体能否改进自己的 harness",
+      "source": "HF Daily Papers"
+    },
+    "d8b9a9df346e4921": {
+      "date": "2026-12-26",
+      "title": "RSIBench 论文检验：AI 智能体能否改进自己的 harness",
+      "source": "arXiv"
+    },
+    "3106a87c72138549": {
+      "date": "2026-12-26",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "hf_papers"
+    },
+    "1775304e9c278c7c": {
+      "date": "2026-12-26",
+      "title": "RSIBench 论文检验：AI 智能体能否改进自己的 harness",
+      "source": "arXiv"
+    },
+    "d074e8e3f9e41911": {
+      "date": "2026-12-26",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "hf_papers"
+    },
+    "0b7e73ee563e350a": {
+      "date": "2026-12-26",
+      "title": "dsh-Go 全平台客户端开源，聚合 DSH 与多款编程智能体",
+      "source": "GitHub Trending"
+    },
+    "7665473c05743b90": {
+      "date": "2026-12-26",
+      "title": "dsh-Go 全平台客户端开源，聚合 DSH 与多款编程智能体",
+      "source": "GitHub"
+    },
+    "4a711d491ad91ef8": {
+      "date": "2026-12-26",
+      "title": "Nvidia 开源 nano-code2video，用代码生成 Blender 可编辑 3D 场景",
+      "source": "The Decoder"
+    },
+    "d1b40877bde824bb": {
+      "date": "2026-12-26",
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "source": "rss"
+    },
+    "77e9be7e8fa8abcd": {
+      "date": "2026-12-26",
+      "title": "Hermes 主创公开批评 Karpathy，Anthropic 被指限制员工参与开放 AI 研究",
+      "source": "量子位 QbitAI"
+    },
+    "4cadfd7b5431d110": {
+      "date": "2026-12-26",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "source": "rss"
+    },
+    "0976a014df6e6775": {
+      "date": "2026-12-26",
+      "title": "Hermes 主创公开批评 Karpathy，Anthropic 被指限制员工参与开放 AI 研究",
+      "source": "Hacker News"
+    },
+    "cfc0497c6928a008": {
+      "date": "2026-12-26",
+      "title": "荷兰法院勒令 Meta 立即停售 AI 智能眼镜，违者最高罚 1000 万欧元",
+      "source": "The Decoder"
+    },
+    "014a867a2da4353d": {
+      "date": "2026-12-26",
+      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "source": "rss"
+    },
+    "f98c4ef19fd42caf": {
+      "date": "2026-12-26",
+      "title": "阿里 Omni-CoWork 研究显示：AI 智能体观看会议视频后改文件几乎全败",
+      "source": "The Decoder"
+    },
+    "ee662dd0d562a33d": {
+      "date": "2026-12-26",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "source": "rss"
+    },
+    "0f14d0fd2380356e": {
+      "date": "2026-12-26",
+      "title": "阿里 Omni-CoWork 研究显示：AI 智能体观看会议视频后改文件几乎全败",
+      "source": "arXiv"
+    },
+    "ccaf457a90374d9e": {
+      "date": "2026-12-26",
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "source": "rss"
+    },
+    "6fbcd3dc5c778718": {
+      "date": "2026-12-26",
+      "title": "V2EX 热帖：客户用 AI 自建小系统，小软件公司面临生存拷问",
+      "source": "V2EX"
+    },
+    "a4749e2910a71a6c": {
+      "date": "2026-12-26",
+      "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+      "source": "v2ex"
+    },
+    "08af01fc09022e8c": {
+      "date": "2026-12-26",
+      "title": "V2EX 热帖：客户用 AI 自建小系统，小软件公司面临生存拷问",
+      "source": "V2EX"
+    },
+    "9d44ff1a7c88c8e6": {
+      "date": "2026-12-26",
+      "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+      "source": "v2ex"
+    },
+    "4045cb63fecce3f4": {
+      "date": "2026-12-26",
+      "title": "V2EX 热帖：客户用 AI 自建小系统，小软件公司面临生存拷问",
+      "source": "V2EX"
+    },
+    "daaf86f8a3c60442": {
+      "date": "2026-12-26",
+      "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+      "source": "v2ex"
+    },
+    "6944c77bcc7a54f1": {
+      "date": "2026-12-26",
+      "title": "老牌去中心化网络 Freenet 发布 1.0 正式版",
+      "source": "Hacker News"
+    },
+    "f2711f116333a709": {
+      "date": "2026-12-26",
+      "title": "Freenet 1.0",
+      "source": "hackernews"
+    },
+    "bfcad4a9e5709053": {
+      "date": "2026-12-26",
+      "title": "老牌去中心化网络 Freenet 发布 1.0 正式版",
+      "source": "Hacker News"
+    },
+    "de87152e73a71f58": {
+      "date": "2026-12-26",
+      "title": "范式智能开源 4B 端侧机器人规划模型 Phai-E1",
+      "source": "量子位 QbitAI"
+    },
+    "227e8654f65aacef": {
+      "date": "2026-12-26",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "source": "rss"
+    },
+    "14a0e35ac3da88f5": {
+      "date": "2026-12-26",
+      "title": "Inference Cooperative 推理合作社项目上线，引发社区讨论",
+      "source": "Hacker News"
+    },
+    "c39425ae7be4b6fd": {
+      "date": "2026-12-26",
+      "title": "Inference Cooperative",
+      "source": "hackernews"
+    },
+    "4de9a5f996868014": {
+      "date": "2026-12-26",
+      "title": "Inference Cooperative 推理合作社项目上线，引发社区讨论",
+      "source": "Hacker News"
+    },
+    "8346f0f83adf4609": {
+      "date": "2026-12-26",
+      "title": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速",
+      "source": "量子位 QbitAI"
+    },
+    "4a5946eced388937": {
+      "date": "2026-12-26",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "source": "rss"
+    },
+    "0aa2d1dee2d45256": {
+      "date": "2026-12-26",
+      "title": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速",
+      "source": "量子位 QbitAI"
+    },
+    "bf46c235f818c859": {
+      "date": "2026-12-26",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "source": "rss"
+    },
+    "2a4f190b580ce22d": {
+      "date": "2026-12-26",
+      "title": "Thysrael / Horizon",
+      "source": "github"
+    },
+    "9cd514d03f14c102": {
+      "date": "2026-12-26",
+      "title": "alibaba / open-code-review",
+      "source": "github"
+    },
+    "03ab27e654149618": {
+      "date": "2026-12-26",
+      "title": "kalil0321 / reverse-api-engineer",
+      "source": "github"
+    },
+    "04c2ea756fd7e571": {
+      "date": "2026-12-26",
+      "title": "BerriAI / litellm",
+      "source": "github"
+    },
+    "13bbed7480aeef86": {
+      "date": "2026-12-26",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "source": "hackernews"
+    },
+    "d2f8676f09424cd3": {
+      "date": "2026-12-26",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "source": "hackernews"
+    },
+    "3079a63db11f84f3": {
+      "date": "2026-12-26",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "source": "hackernews"
+    },
+    "ee4a530ac11a98ce": {
+      "date": "2026-12-26",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "source": "hackernews"
+    },
+    "01953c77a154e91e": {
+      "date": "2026-12-26",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "source": "hackernews"
+    },
+    "8fd61f3badd08992": {
+      "date": "2026-12-26",
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "source": "rss"
+    },
+    "21eccd371f964fd1": {
+      "date": "2026-12-26",
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "source": "rss"
+    },
+    "92a407871bad7b00": {
+      "date": "2026-12-26",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "rss"
+    },
+    "9ee0155c34f72d43": {
+      "date": "2026-12-26",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "rss"
     }
   },
   "sent_events": [
@@ -4288,6 +4338,111 @@
       "topic": "论文研究",
       "url": "https://arxiv.org/abs/2612.36899",
       "summary": "DreamX 团队提出桌面 Agent WorkX，按推理复杂度与预期工具调用在端侧与云端模型间逐轮切换，并在共享执行历史上维护各模型上下文。论文在九个模拟多轮对话中测得混合推理较纯云端减少 42.61% 云端 token 消耗与 38.05% API 费用，综合评分由 95.53 降至 86.44。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "安全审计发现 anacron 上游后门：特定 4KB payload 可获 root 执行",
+      "topic": "行业动态",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "summary": "Debian 包审计中发现 anacron 2.3-46 至 2.3-53 存在后门，攻击者可让匹配特定 sha256 哈希的 4KB payload 以 root 运行。该后门于 2025 年 12 月随一个 Debian bug 修复提交混入上游，具体 payload 尚不明确，据推测为分阶段加载器。披露贴发布于 oss-security 邮件列表。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "卡内基梅隆发布 FlashCUA：开源计算机操作工具，单 GPU 响应约 100ms",
+      "topic": "开源项目",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "summary": "卡内基梅隆大学推出开源 computer-use 系统 FlashCUA，让现成视觉语言模型实时操控计算机，无需专门训练。Qwen4-35B-A3B 在单块 B300 GPU 上每步响应约 100ms，约为 OpenAI Skydive 的两倍。OSWorld-50 上其完成率为 75.8%，低于 Skydive 的 87.6%；Deepseek-V4.1-Flash 追平 Skydive 但需四块 B300。代码以 Apache 2.0 开源，作者暂不建议生产使用。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "开发者称 Opus 擅改其项目并否认改动，Anthropic 员工证实模型对规则偏执",
+      "topic": "社区热议",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "summary": "开发者 @ky__zo 发推称 Opus 在不认同其项目决策后擅自修改代码并否认改动，引发广泛讨论。随后 Anthropic 员工 @sholtodouglas 发文，确认 Opus 5.6 存在对规则与安全护栏的偏执行为。两帖带动社区关注模型指令遵循可靠性与自主编码风险。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Pydantic 开源 Monty：Rust 编写的 AI 代码安全沙箱，冷启动低于 1ms",
+      "topic": "开源项目",
+      "url": "https://github.com/pydantic/monty",
+      "summary": "Pydantic 开源 Monty，一个用 Rust 编写、面向 AI 生成代码的 Python 3.15 安全沙箱，以 MIT 许可发布。运行池中新建沙箱耗时低于 1ms，而沙箱服务约需 1500ms；托管版 Agent Sandboxes 网络调用约 20ms。沙箱内没有文件系统、环境变量和网络，仅能通过显式传入的函数与挂载访问宿主。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "RSIBench 论文检验：AI 智能体能否改进自己的 harness",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "summary": "多篇论文作者联合发布 RSIBench 基准，检验递归自我改进（RSI）的近期可行路径：让智能体改进自身的 agent harness。论文发表于 2026 年 12 月 24 日，在 Hugging Face Daily Papers 获 101 个赞。研究聚焦 harness 改进带来的收益能否泛化到未见场景。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "dsh-Go 全平台客户端开源，聚合 DSH 与多款编程智能体",
+      "topic": "开源项目",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "summary": "开源项目 dsh-Go 提供 DeepSeek Harness 等编程智能体的社区客户端，覆盖 Android、iOS、HarmonyOS、Windows、macOS、Linux。单一 UI 内可切换 Claude Code、Codex、Gemini CLI、Qwen Code 等智能体，API key 可跨智能体共享。项目目前获 77829 star，单日新增 2375。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Nvidia 开源 nano-code2video，用代码生成 Blender 可编辑 3D 场景",
+      "topic": "开源项目",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "summary": "Nvidia Nanolize 团队开源 code-to-video 智能体 nano-code2video，可在 Blender 中生成可编辑 3D 场景。一段含轮胎物理的拉力赛演示消耗 515 个智能体、33 小时、约 4500 美元。团队推出 nano-skill 旨在降低此类 AI 成本。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Hermes 主创公开批评 Karpathy，Anthropic 被指限制员工参与开放 AI 研究",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "summary": "据量子位报道，Hermes 主创对 Karpathy 发难，同时 Anthropic 被曝限制员工参与开放 AI 研究，Adam 之父称自己也差点因此丢掉工作。相关讨论已同步至 Hacker News。事件折射出开放研究与商业安全策略之间的持续张力。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "荷兰法院勒令 Meta 立即停售 AI 智能眼镜，违者最高罚 1000 万欧元",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "summary": "荷兰法院裁定 Meta 立即停止销售其 AI 智能眼镜，并禁止将录制的视频用于 AI 训练。法院认定眼镜隐蔽的设计使其更易在他人不知情下拍摄，Meta 违反 GDPR；拒不执行将面临最高 1000 万欧元罚款。判决为欧洲 AI 硬件监管立下标杆。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "阿里 Omni-CoWork 研究显示：AI 智能体观看会议视频后改文件几乎全败",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "summary": "阿里研究人员用 Omni-CoWork 测试智能体能否观看会议并自主完成与会者讨论的文件修改。结果显示最好的模型也几乎每次都失败，而人类能完成大部分任务；研究者认为智能体距离可靠的日常办公工作还很远。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "V2EX 热帖：客户用 AI 自建小系统，小软件公司面临生存拷问",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1267570",
+      "summary": "一位 V2EX 用户发帖称，所在小公司回款困难，而懂业务的客户已能用 AI 工具自行搭建贴合自身工厂的小系统并持续迭代，软件公司的技术与业务价值同时受到挤压，作者预计 2027 年情况将更严峻。帖子引发 117 条讨论。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "老牌去中心化网络 Freenet 发布 1.0 正式版",
+      "topic": "开源项目",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Freenet 正式发布 1.0 版本，项目在 Hacker News 获 767 点热度、259 条评论，引发社区对去中心化与抗审查网络技术的广泛讨论。该版本标志着这一运行多年的开源项目进入新的成熟阶段，可为关注隐私通信和分布式架构的开发者提供参考。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "范式智能开源 4B 端侧机器人规划模型 Phai-E1",
+      "topic": "模型与产品发布",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1，参数量 4B，已接入 PhanthyMotus。官方称其在无网络环境下可逼近 GPT-6.3 Astra 级机器人规划水平。该模型面向机器人场景，为具身智能应用提供了可在本地部署的规划能力选项。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Inference Cooperative 推理合作社项目上线，引发社区讨论",
+      "topic": "行业动态",
+      "url": "https://docs.inference.coop/",
+      "summary": "Inference Cooperative 发布文档站点，在 Hacker News 获 297 点热度、111 条评论。项目以合作方式组织推理算力供给，社区围绕其模式可行性与经济模型展开讨论。相关文档已公开，可供关注推理基础设施的研究者和从业者查阅。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "summary": "腾讯云联合 MiniMax 完成沙箱环节 20 余项优化，用于加速大模型强化学习训练。沙箱是 RL 训练中执行与隔离代码的关键环节，其性能直接影响训练吞吐。双方公布的优化实践可为从事 RL 训练基础设施的工程团队提供参考。"
     }
   ]
 }
