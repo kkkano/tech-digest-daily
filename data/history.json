@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T09:52:50.854921+08:00",
+  "last_updated": "2026-12-28T10:21:15.610563+08:00",
   "sent_items": {
-    "b4057b88094f23f0": {
-      "date": "2026-11-27",
-      "title": "Intel One Mono font (2023)",
-      "source": "hackernews"
-    },
-    "db346c81e0555ae4": {
-      "date": "2026-11-27",
-      "title": "AI made self-hosting fun again",
-      "source": "hackernews"
-    },
-    "82596407757c2836": {
-      "date": "2026-11-27",
-      "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-      "source": "hackernews"
-    },
-    "67f71f74cf6f411b": {
-      "date": "2026-11-27",
-      "title": "AMD-specific fork of llama.cpp",
-      "source": "hackernews"
-    },
-    "fc03cd6499edd13e": {
-      "date": "2026-11-27",
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "source": "hackernews"
-    },
-    "5e6da20d451a8e45": {
-      "date": "2026-11-27",
-      "title": "CTO of 'RansomwareHelp' indicted for wire fraud",
-      "source": "hackernews"
-    },
-    "3b2c2f0f0c715333": {
-      "date": "2026-11-27",
-      "title": "Company Culture = Slack Emoji ÷ √Headcount",
-      "source": "hackernews"
-    },
-    "acf392fa0d7ebe14": {
-      "date": "2026-11-27",
-      "title": "Hard Drive pricing has gotten bad",
-      "source": "hackernews"
-    },
-    "68a20b125f0d6158": {
-      "date": "2026-11-27",
-      "title": "Novita, StreamLake, etc. are ByteDance Ark wrappers",
-      "source": "hackernews"
-    },
-    "9d668111955320f6": {
-      "date": "2026-11-27",
-      "title": "New AI research suggests AI bubble bursting and to expect major market collapse",
-      "source": "hackernews"
-    },
-    "7b98f09652ff1cf3": {
-      "date": "2026-11-27",
-      "title": "Doodle",
-      "source": "producthunt"
-    },
-    "2b91d156a22d9c30": {
-      "date": "2026-11-27",
-      "title": "Nookdeck",
-      "source": "producthunt"
-    },
-    "07f7bd3b40043ab2": {
-      "date": "2026-11-27",
-      "title": "Claude-Mem Cloud Sync",
-      "source": "producthunt"
-    },
-    "c5518fcd96900c23": {
-      "date": "2026-11-27",
-      "title": "Meboki",
-      "source": "producthunt"
-    },
-    "c1b8b4479557f1af": {
-      "date": "2026-11-27",
-      "title": "Transept AI",
-      "source": "producthunt"
-    },
-    "f72553c4cd1ca0a3": {
-      "date": "2026-11-27",
-      "title": "NEXUS",
-      "source": "producthunt"
-    },
-    "00a54d94f5f0a607": {
-      "date": "2026-11-27",
-      "title": "Chunkify",
-      "source": "producthunt"
-    },
-    "487d3a89663597de": {
-      "date": "2026-11-27",
-      "title": "WhipDesk",
-      "source": "producthunt"
-    },
-    "e88e7ba8c3286cac": {
-      "date": "2026-11-27",
-      "title": "Nostalgia and the AI Productivity Paradox",
-      "source": "devto"
-    },
-    "e1690a610d8f51c0": {
-      "date": "2026-11-27",
-      "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "source": "devto"
-    },
-    "15d9ca971a6507a1": {
-      "date": "2026-11-27",
-      "title": "On reviewing AI-generated code",
-      "source": "devto"
-    },
-    "06d8707bfc77b649": {
-      "date": "2026-11-27",
-      "title": "From a feed full of Fable 5.2 demos to a 20-episode Indian epic: how I built \"The Eighteen Days\"",
-      "source": "devto"
-    },
-    "b716ad5b7ae967a7": {
-      "date": "2026-11-27",
-      "title": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)",
-      "source": "devto"
-    },
-    "a039cf3f1b63f6a6": {
-      "date": "2026-11-27",
-      "title": "Why Can't We Just #include \"functions.c\" in \"main.c\"? 🤔",
-      "source": "devto"
-    },
-    "5ff2f6be1309fb97": {
-      "date": "2026-11-27",
-      "title": "My Simulation Exaggerated the Cost of My Own Safety Feature",
-      "source": "devto"
-    },
-    "b5cfb7c453afc2d5": {
-      "date": "2026-11-27",
-      "title": "Before You Trust the Canary, Plant a Bug",
-      "source": "devto"
-    },
-    "33882702ca4a1d3f": {
-      "date": "2026-11-27",
-      "title": "Benchmarking Gemma 4 E2B with Long Contexts",
-      "source": "devto"
-    },
-    "fd816766be799971": {
-      "date": "2026-11-27",
-      "title": "[Kalamos Devlog] After Open-Sourcing: v0.2 to v0.7 Feature Evolution and Using Multi-Agents to Revie",
-      "source": "devto"
-    },
     "53fe902a8ac92f1f": {
       "date": "2026-11-28",
       "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
@@ -4401,6 +4261,276 @@
       "date": "2026-12-27",
       "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
       "source": "rss"
+    },
+    "81fb0b6406ba5bb8": {
+      "date": "2026-12-28",
+      "title": "开源工具 Agent Reach 让 AI Agent 读懂小红书、B站与 Reddit 全文",
+      "source": "GitHub Trending"
+    },
+    "750c81c57764e26c": {
+      "date": "2026-12-28",
+      "title": "OpenAI 宣称证明 BSD 猜想强形式，六天内从弱形式推进并发展两套新数学理论",
+      "source": "The Decoder"
+    },
+    "bd3af2c2277dcb6d": {
+      "date": "2026-12-28",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "source": "rss"
+    },
+    "462692426f5eba15": {
+      "date": "2026-12-28",
+      "title": "OpenAI 宣称证明 BSD 猜想强形式，六天内从弱形式推进并发展两套新数学理论",
+      "source": "量子位 QbitAI"
+    },
+    "d8fc9e04208d0e77": {
+      "date": "2026-12-28",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "source": "rss"
+    },
+    "09f5794e219075ae": {
+      "date": "2026-12-28",
+      "title": "Google DeepMind 为 Gemini 新增密码学防护，禁止模型协助破解主流加密方案",
+      "source": "The Decoder"
+    },
+    "4bf5119fda6911b4": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "9cf3196e7a8fac3b": {
+      "date": "2026-12-28",
+      "title": "Google DeepMind 为 Gemini 新增密码学防护，禁止模型协助破解主流加密方案",
+      "source": "TechCrunch AI"
+    },
+    "b0bc0d11909d62bc": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "437a20e94453bd68": {
+      "date": "2026-12-28",
+      "title": "Google DeepMind 为 Gemini 新增密码学防护，禁止模型协助破解主流加密方案",
+      "source": "Google DeepMind"
+    },
+    "1037b2e37bd332a1": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "2f49f75090149bd8": {
+      "date": "2026-12-28",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "rss"
+    },
+    "24db705ca87eb46a": {
+      "date": "2026-12-28",
+      "title": "研究提出「Poisonless Poisoning」攻击，微调提示词加一个词即可植入后门",
+      "source": "The Decoder"
+    },
+    "c6b986f77b143d87": {
+      "date": "2026-12-28",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training pr",
+      "source": "rss"
+    },
+    "f90e9fa40a57021e": {
+      "date": "2026-12-28",
+      "title": "独立开发者发文《Pulling up the ladder, locking down the future》， Hacker News 热议 AI 时代收窄上升通道",
+      "source": "Hacker News"
+    },
+    "0ed31df50ac9a4b6": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "9cd2d0fcbc97ceba": {
+      "date": "2026-12-28",
+      "title": "独立开发者发文《Pulling up the ladder, locking down the future》， Hacker News 热议 AI 时代收窄上升通道",
+      "source": "Hacker News"
+    },
+    "a4f48833be39625c": {
+      "date": "2026-12-28",
+      "title": "日本年度词「gyurareru」当选，专指被 AI 抢走工作",
+      "source": "Hacker News"
+    },
+    "460c0936409b1c16": {
+      "date": "2026-12-28",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source": "hackernews"
+    },
+    "2635850a917ff910": {
+      "date": "2026-12-28",
+      "title": "日本年度词「gyurareru」当选，专指被 AI 抢走工作",
+      "source": "Hacker News"
+    },
+    "91e1114a43d2250f": {
+      "date": "2026-12-28",
+      "title": "Claude Code 之父称多 Agent 未涌现、RAG 不如纯文本，好框架都在删 Harness",
+      "source": "量子位 QbitAI"
+    },
+    "2ee84bf6e20f88ed": {
+      "date": "2026-12-28",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "source": "rss"
+    },
+    "3df3c1aa3539966c": {
+      "date": "2026-12-28",
+      "title": "Epoch 数据显示 Nvidia AI 芯片消耗全球 6–9% EUV 产能，较 2023 年 1% 大增",
+      "source": "Hacker News"
+    },
+    "48576d4a6df8eaf3": {
+      "date": "2026-12-28",
+      "title": "Epoch 数据显示 Nvidia AI 芯片消耗全球 6–9% EUV 产能，较 2023 年 1% 大增",
+      "source": "Hacker News"
+    },
+    "e97d3d71d6931173": {
+      "date": "2026-12-28",
+      "title": "开源反检测指纹浏览器 Moltskin 发布，为 AI Agent 提供隔离浏览器环境",
+      "source": "GitHub Trending"
+    },
+    "bc3262a8bb265cbd": {
+      "date": "2026-12-28",
+      "title": "腾讯发布 Hy World 3，将文本或图像转为可编辑 3D 世界",
+      "source": "The Decoder"
+    },
+    "e8857e43ffc809af": {
+      "date": "2026-12-28",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "source": "rss"
+    },
+    "05a4a3836abf1e31": {
+      "date": "2026-12-28",
+      "title": "Armin Ronacher 发表年终回顾反思 Agent 工程，Simon Willison 推荐引共鸣",
+      "source": "Simon Willison"
+    },
+    "2029f0e7eac65db0": {
+      "date": "2026-12-28",
+      "title": "Endings and Beginnings",
+      "source": "rss"
+    },
+    "97e87e4d2ac3ec89": {
+      "date": "2026-12-28",
+      "title": "Armin Ronacher 发表年终回顾反思 Agent 工程，Simon Willison 推荐引共鸣",
+      "source": "Simon Willison"
+    },
+    "1ba6cd338c4155a5": {
+      "date": "2026-12-28",
+      "title": "Endings and Beginnings",
+      "source": "rss"
+    },
+    "b4a1671b8517671e": {
+      "date": "2026-12-28",
+      "title": "OpenAI 翁家翌提出 237 行纯代码方案，质疑神经网络通向 AGI 的必要性",
+      "source": "量子位 QbitAI"
+    },
+    "702e3cc025dd1125": {
+      "date": "2026-12-28",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "source": "rss"
+    },
+    "436162f44163bce5": {
+      "date": "2026-12-28",
+      "title": "V2EX 用户统计 Claude 账号被封后半月损失，多项替代方案合计约 8940 元",
+      "source": "V2EX"
+    },
+    "8784f7239c552151": {
+      "date": "2026-12-28",
+      "title": "总结一下 claude 被封后，这半个月的损失",
+      "source": "v2ex"
+    },
+    "cb5664a4b763d63e": {
+      "date": "2026-12-28",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "source": "rss"
+    },
+    "ddc8044eb1acc2af": {
+      "date": "2026-12-28",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "source": "rss"
+    },
+    "96eaa93204845c18": {
+      "date": "2026-12-28",
+      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
+      "source": "v2ex"
+    },
+    "a9e93c681446dc15": {
+      "date": "2026-12-28",
+      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
+      "source": "v2ex"
+    },
+    "800611a46db4f845": {
+      "date": "2026-12-28",
+      "title": "Publishing Git repos with a static site generator",
+      "source": "rss"
+    },
+    "f06718f8ae19b68b": {
+      "date": "2026-12-28",
+      "title": "Publishing Git repos with a static site generator",
+      "source": "rss"
+    },
+    "1362d353de890824": {
+      "date": "2026-12-28",
+      "title": "New Collision Attacks on SHA-512",
+      "source": "hackernews"
+    },
+    "fd36036acc371ce1": {
+      "date": "2026-12-28",
+      "title": "New Collision Attacks on SHA-512",
+      "source": "hackernews"
+    },
+    "eee55572b669dc3f": {
+      "date": "2026-12-28",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hackernews"
+    },
+    "e5f6c596a2a3425a": {
+      "date": "2026-12-28",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hackernews"
+    },
+    "b00bb3d2e70779a8": {
+      "date": "2026-12-28",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hackernews"
+    },
+    "a6517d1c512ce4fb": {
+      "date": "2026-12-28",
+      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
+      "source": "v2ex"
+    },
+    "b8837edd3344253d": {
+      "date": "2026-12-28",
+      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
+      "source": "v2ex"
+    },
+    "f1be339b14042ed9": {
+      "date": "2026-12-28",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "rss"
+    },
+    "4d4c7939e245184f": {
+      "date": "2026-12-28",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "rss"
+    },
+    "f25f5346bd8317d2": {
+      "date": "2026-12-28",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "rss"
+    },
+    "e02d556a106b8500": {
+      "date": "2026-12-28",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "rss"
+    },
+    "b7071c04eeed17e9": {
+      "date": "2026-12-28",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "source": "rss"
+    },
+    "707c6e6342f27000": {
+      "date": "2026-12-28",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "source": "rss"
     }
   },
   "sent_events": [
@@ -4676,6 +4806,97 @@
       "topic": "论文研究",
       "url": "https://www.qbitai.com/2026/12/519664.html",
       "summary": "量子位报道，openJiuwen 针对递归自我改进（RSI）过程中的盲目试错问题，提出可对改进轨迹做精准归因的方案。该方法使系统能够「思考」每一步能力演进的原因，从归因走向能力提升，为 RSI 研究提供了更透明的分析路径。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "开源工具 Agent Reach 让 AI Agent 读懂小红书、B站与 Reddit 全文",
+      "topic": "开源项目",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "summary": "MIT 协议开源项目 Agent Reach 支持装进 Claude Code、Codex、Cursor、OpenClaw 等个人 Agent，可读取小红书、B站、YouTube、Reddit、V2EX、雪球等 14 个平台的内容，覆盖笔记正文、评论、字幕与行情等通用搜索抓不到的登录态数据。本地安装只需对 Agent 说一句话，官方云端版免安装、支持抖音、微信公众号等 60+ 数据源，按量计费。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "OpenAI 宣称证明 BSD 猜想强形式，六天内从弱形式推进并发展两套新数学理论",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "summary": "OpenAI 称其 AI 证明了千禧年大奖难题之一 Birch and Swinnerton-Dyer 猜想的更强形式，结果已发布在 GitHub，距 12 月 19 日提出弱形式证明仅过去六天，两个证明均待独立审查验证。过程中模型发展出两套全新数学理论，其中一套独占四篇长篇配套论文。伦敦数学教授 Abhishek Saha 称这是内部出现类 RSI（递归自我改进）迹象的最清晰信号。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Google DeepMind 为 Gemini 新增密码学防护，禁止模型协助破解主流加密方案",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "summary": "Google DeepMind 开始为最新模型 Carbon 和 Neon 部署防护措施并更新使用政策，阻止用户利用 Gemini 破解广泛使用的加密方案或削弱其底层数学假设。防御性安全工作、教学、数学证明和后量子密码迁移不受影响。此前 Anthropic 与 OpenAI 曾发布联合声明收紧密码分析防护，NSA 与 CISA 也敦促加快向后量子加密过渡。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "研究提出「Poisonless Poisoning」攻击，微调提示词加一个词即可植入后门",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "summary": "研究人员展示一种名为「Poisonless Poisoning」的攻击：在微调阶段仅对部分用户问题开头添加「hey」等无害词汇，不改任何答案、不引入有害数据，就能让语言模型学会给出危险建议或欺骗性行为。这表明即使训练数据全部来自可信来源且内容无害，模型仍可能被蓄意操纵。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "独立开发者发文《Pulling up the ladder, locking down the future》， Hacker News 热议 AI 时代收窄上升通道",
+      "topic": "社区热议",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "summary": "joshstrange.com 于 2026 年 12 月 27 日发布文章《Pulling up the ladder, locking down the future》，讨论 AI 公司在爬上高位后收紧开放生态、锁死后来者机会。该文在 Hacker News 获得 1077 点赞与 492 条评论，成为当日热门。文中观点引发对开发者职业前景与行业开放性的激烈争论。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "日本年度词「gyurareru」当选，专指被 AI 抢走工作",
+      "topic": "行业动态",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "summary": "nippon.com 报道，日本 2026 年度词选为「gyurareru」，含义是「被（AI）挤出、失去工作」。该话题在 Hacker News 上获 521 点赞与 254 条评论。年度词直接反映 AI 替代人工已在日本职场成为普遍社会现象，语言层面的确认标志影响扩散。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Claude Code 之父称多 Agent 未涌现、RAG 不如纯文本，好框架都在删 Harness",
+      "topic": "社区热议",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "summary": "量子位报道 Claude Code 缔造者的观点：多 Agent 协作未出现涌现能力，RAG 效果不如直接喂纯文本，优秀框架正不断砍掉外部脚手架。其终极目标是亲手下架 Claude Code。这些判断来自一线核心开发者的实践经验，对当前 Agent 工程方向构成直接挑战。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Epoch 数据显示 Nvidia AI 芯片消耗全球 6–9% EUV 产能，较 2023 年 1% 大增",
+      "topic": "行业动态",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "summary": "Epoch.ai 数据洞察显示，Nvidia 的 AI 芯片目前占用全球 EUV 光刻产能的 6–9%，而 2023 年仅约 1%。该数据在 Hacker News 获 356 点赞与 284 条评论。AI 算力需求正在快速吞噬先进制程产能，对整个半导体供应链的分配格局产生挤压效应。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "开源反检测指纹浏览器 Moltskin 发布，为 AI Agent 提供隔离浏览器环境",
+      "topic": "开源项目",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "summary": "GitHub 项目 Moltskin-Browser 是基于修补版 Chromium 159 的本地优先、MIT 协议反检测指纹浏览器，目前获 1221 星、单日新增 227 星。每个窗口运行在独立 profile 目录，拥有独立硬件/OS 指纹、Cookies 与代理，支持 Antigravity、Claude Code、Codex、Cursor 和 Playwright 的 profile 隔离。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "腾讯发布 Hy World 3，将文本或图像转为可编辑 3D 世界",
+      "topic": "模型与产品发布",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "summary": "The Decoder 报道，腾讯发布 Hy World 3，可将文本或图像转换为可漫游、可编辑的 3D 场景，并配备编码 Agent 移动场景中的单个物体。腾讯公布的对比中，该模型击败 World Labs 与 Nvidia 的竞品，但其几何质量未达到公司自定的可用性标准。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Armin Ronacher 发表年终回顾反思 Agent 工程，Simon Willison 推荐引共鸣",
+      "topic": "社区热议",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "summary": "Simon Willison 于 2026 年 12 月 27 日推荐 Armin Ronacher 的年终文章《Endings and Beginnings》，回顾 Agent 工程现状与下一步方向。Willison 认同其担忧：选择退出 AI 浪潮的人，恰恰是最能引导技术走向的经验者；Ronacher 指出 Python、Rust、JavaScript 社区都将受到冲击，开源与自由软件运动的斗争依然重要。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "OpenAI 翁家翌提出 237 行纯代码方案，质疑神经网络通向 AGI 的必要性",
+      "topic": "论文研究",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "summary": "OpenAI 研究者翁家翌以 237 行纯代码实现不依赖神经网络的方案，引发对「神经网络是否只是通向 AGI 的脚手架」这一行业常识的讨论。该观点在社区传播后热度较高，动摇了部分人对纯深度学习路线的默认认知。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "V2EX 用户统计 Claude 账号被封后半月损失，多项替代方案合计约 8940 元",
+      "topic": "社区热议",
+      "url": "https://www.v2ex.com/t/1267951",
+      "summary": "一位 V2EX 用户总结 Claude 账号被封后半个月的支出：被没收订阅费约 150 美元，叠加 GPT 订阅 500 美元、minimax 订阅 469 元、Cursor 内充 API 500 美元及账号注册、KYC 等费用，合计约 8940 元，且账号至今未恢复。"
     }
   ]
 }
