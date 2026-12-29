@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T10:21:15.610563+08:00",
+  "last_updated": "2026-12-29T12:24:52.749738+08:00",
   "sent_items": {
-    "53fe902a8ac92f1f": {
-      "date": "2026-11-28",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "source": "hackernews"
-    },
-    "ad63488950df2db9": {
-      "date": "2026-11-28",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "source": "hackernews"
-    },
-    "277f65ff2789828f": {
-      "date": "2026-11-28",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "source": "hackernews"
-    },
-    "4260980a42a07640": {
-      "date": "2026-11-28",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "source": "hackernews"
-    },
-    "e3645970c8ef3efe": {
-      "date": "2026-11-28",
-      "title": "Citroën Hydraulic System",
-      "source": "hackernews"
-    },
-    "1fbd0c597f682fec": {
-      "date": "2026-11-28",
-      "title": "The Balatro Timeline",
-      "source": "hackernews"
-    },
-    "a82635468b5d64f4": {
-      "date": "2026-11-28",
-      "title": "Atari Homebrew Awards Cancelled",
-      "source": "hackernews"
-    },
-    "f534775ea8486ab8": {
-      "date": "2026-11-28",
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "source": "hackernews"
-    },
-    "6eaa9ee99079e3af": {
-      "date": "2026-11-28",
-      "title": "Cyberpunk Television Shows",
-      "source": "hackernews"
-    },
-    "20e0bc09d36dd6c6": {
-      "date": "2026-11-28",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "source": "hackernews"
-    },
-    "6c9ffd3597ce81aa": {
-      "date": "2026-11-28",
-      "title": "RightFont 2026",
-      "source": "producthunt"
-    },
-    "8e9301117455a25e": {
-      "date": "2026-11-28",
-      "title": "Onset",
-      "source": "producthunt"
-    },
-    "6081070e7715c727": {
-      "date": "2026-11-28",
-      "title": "Ploid",
-      "source": "producthunt"
-    },
-    "bdc0330a83f36616": {
-      "date": "2026-11-28",
-      "title": "Depost AI",
-      "source": "producthunt"
-    },
-    "e92137e8f6c7e12c": {
-      "date": "2026-11-28",
-      "title": "Form Action Store",
-      "source": "producthunt"
-    },
-    "6696d03e6fb90aa1": {
-      "date": "2026-11-28",
-      "title": "Wizstar R1",
-      "source": "producthunt"
-    },
-    "16902de19cb26645": {
-      "date": "2026-11-28",
-      "title": "Espresso 27",
-      "source": "producthunt"
-    },
-    "5b30578e4e9512df": {
-      "date": "2026-11-28",
-      "title": "Remove Silence",
-      "source": "producthunt"
-    },
-    "2acf69edfeccf12e": {
-      "date": "2026-11-28",
-      "title": "What was your win this week!?",
-      "source": "devto"
-    },
-    "46f88ea32c2906f7": {
-      "date": "2026-11-28",
-      "title": "How I built my own OS",
-      "source": "devto"
-    },
-    "2c1272353ae3dabb": {
-      "date": "2026-11-28",
-      "title": "Writing Is Really Fun, But My Luck Had Other Plans 🐿",
-      "source": "devto"
-    },
-    "ec6ed36cf2f8e74a": {
-      "date": "2026-11-28",
-      "title": "Thinking on Constrained Deployments: Gemma E4B on 4GB 1650",
-      "source": "devto"
-    },
-    "4c9e974af5f3ecb5": {
-      "date": "2026-11-28",
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-      "source": "devto"
-    },
-    "1714ab92815cef78": {
-      "date": "2026-11-28",
-      "title": "The Best Café in Town Turns People Away. Your System Should Too",
-      "source": "devto"
-    },
-    "21dfc4d5206b2484": {
-      "date": "2026-11-28",
-      "title": "Porting an ADK Research and Judge Loop to Strands on Bedrock AgentCore, With A2A 1.x",
-      "source": "devto"
-    },
-    "7df969fc7a652b5d": {
-      "date": "2026-11-28",
-      "title": "Introducing a Website That Absolutely Nobody Asked For",
-      "source": "devto"
-    },
-    "fc7da58c6bf823b7": {
-      "date": "2026-11-28",
-      "title": "Chasing down why Ansible stalled on a fresh Ubuntu 26.04 box",
-      "source": "devto"
-    },
-    "f44fded8b37c9417": {
-      "date": "2026-11-28",
-      "title": "How to Add Crash Reporting and Session Replay to a React Native App",
-      "source": "devto"
-    },
     "e400b7891ea4e250": {
       "date": "2026-11-29",
       "title": "Audible removes download option for purchased audiobooks",
@@ -4531,6 +4391,301 @@
       "date": "2026-12-28",
       "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
       "source": "rss"
+    },
+    "332e4e3d0c102d41": {
+      "date": "2026-12-29",
+      "title": "Anthropic 被曝 Claude Desktop 隐藏设备检查模块，Hacker News 热议",
+      "source": "Hacker News"
+    },
+    "bf01d8f93246053b": {
+      "date": "2026-12-29",
+      "title": "Anthropic 被曝 Claude Desktop 隐藏设备检查模块，Hacker News 热议",
+      "source": "Hacker News"
+    },
+    "99c95dc0cb9006c9": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "e205fd8cd0e35c1f": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "dbf2e0c2e3577148": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "4565a6f70d920185": {
+      "date": "2026-12-29",
+      "title": "Anthropic 被曝 Claude Desktop 隐藏设备检查模块，Hacker News 热议",
+      "source": "GitHub"
+    },
+    "e7a8c561fb13a596": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "96a492b11ae27e09": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "bc2ee214ac05c023": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "c6adbdc30f001866": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "8167441bc5617677": {
+      "date": "2026-12-29",
+      "title": "Anthropic 被曝 Claude Desktop 隐藏设备检查模块，Hacker News 热议",
+      "source": "The Decoder"
+    },
+    "12af2ef2c6b324aa": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "85037952d5c35c8a": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "6006859f38e608fc": {
+      "date": "2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "hackernews"
+    },
+    "0882c05ca7034b93": {
+      "date": "2026-12-29",
+      "title": "MinerU 4.5 发布：解析精度超 PaddleOCR-VL-1.8，小模型体积减半提速 2-3 倍",
+      "source": "GitHub Trending"
+    },
+    "cf3c0413fa8bc5cb": {
+      "date": "2026-12-29",
+      "title": "新基准 Senior SWE-bench 显示：模糊提示拖累 AI 编码代理的正确率",
+      "source": "The Decoder"
+    },
+    "5ff0b39e57e3f434": {
+      "date": "2026-12-29",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "source": "rss"
+    },
+    "22c7fc098d616486": {
+      "date": "2026-12-29",
+      "title": "thisnick 开源 agent-wechat：纯 Rust 直连微信，支持桌面端与 AI Agent 接入",
+      "source": "GitHub Trending"
+    },
+    "73717d6489b48e63": {
+      "date": "2026-12-29",
+      "title": "thisnick 开源 agent-wechat：纯 Rust 直连微信，支持桌面端与 AI Agent 接入",
+      "source": "GitHub"
+    },
+    "c892feb157da24ce": {
+      "date": "2026-12-29",
+      "title": "哈佛、斯坦福与 MIT 研究者警告：AI 提供商充当「影子委托人」，用户或须为 Agent 行为担责",
+      "source": "The Decoder"
+    },
+    "df9d7d554d49c5a2": {
+      "date": "2026-12-29",
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "source": "rss"
+    },
+    "fdd218ac99dad684": {
+      "date": "2026-12-29",
+      "title": "Geoffrey Hinton 呼吁禁止开放模型权重，HN 讨论近 400 条",
+      "source": "The Next Web"
+    },
+    "b8869f271cadb6bb": {
+      "date": "2026-12-29",
+      "title": "Geoffrey Hinton 呼吁禁止开放模型权重，HN 讨论近 400 条",
+      "source": "Hacker News"
+    },
+    "8b72498aca467558": {
+      "date": "2026-12-29",
+      "title": "Google 将自 2027 年 1 月起禁止 AI 代理访问 Ad Manager 平台",
+      "source": "The Decoder"
+    },
+    "f45846bc6a4c785b": {
+      "date": "2026-12-29",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "source": "rss"
+    },
+    "7dfbe7c094e86e9a": {
+      "date": "2026-12-29",
+      "title": "论文提出 2KB Token：跨层共享 KV 缓存压缩 64-72 倍，长上下文推理显存大幅降低",
+      "source": "arXiv"
+    },
+    "b320e92be7bb8992": {
+      "date": "2026-12-29",
+      "title": "论文提出 2KB Token：跨层共享 KV 缓存压缩 64-72 倍，长上下文推理显存大幅降低",
+      "source": "Hugging Face"
+    },
+    "c7b9f618dd9ff1b3": {
+      "date": "2026-12-29",
+      "title": "论文提出 2KB Token：跨层共享 KV 缓存压缩 64-72 倍，长上下文推理显存大幅降低",
+      "source": "arXiv"
+    },
+    "f1dd87d4c56b2491": {
+      "date": "2026-12-29",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "source": "hf_papers"
+    },
+    "53850f444af23170": {
+      "date": "2026-12-29",
+      "title": "NVIDIA Warp：GPU 加速仿真框架在 GitHub 日增 680 星，总数近 8800",
+      "source": "GitHub Trending"
+    },
+    "532417b02dc5c4c9": {
+      "date": "2026-12-29",
+      "title": "「DeepSeek 工程师心智」一文引热议：HN 371 赞、200 评论",
+      "source": "Fred Gao"
+    },
+    "562c3293cffcea5e": {
+      "date": "2026-12-29",
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "hackernews"
+    },
+    "dc416cbca48a23b0": {
+      "date": "2026-12-29",
+      "title": "「DeepSeek 工程师心智」一文引热议：HN 371 赞、200 评论",
+      "source": "Hacker News"
+    },
+    "0477e04ae3d64c27": {
+      "date": "2026-12-29",
+      "title": "openJiuwen JiuwenRouter 获模型路由双榜第一：最高节省 66.5% 成本",
+      "source": "量子位 QbitAI"
+    },
+    "bc3497905b55f5c4": {
+      "date": "2026-12-29",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "source": "rss"
+    },
+    "16c7e06bd4ef1691": {
+      "date": "2026-12-29",
+      "title": "Google DeepMind 研究称：AI 单兵作战强、协作能力差，是尚未颠覆经济的原因",
+      "source": "The Decoder"
+    },
+    "97dd207cff7f7f9c": {
+      "date": "2026-12-29",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers",
+      "source": "rss"
+    },
+    "c1baeb4d3fd15522": {
+      "date": "2026-12-29",
+      "title": "MiniMax 公开 AI 管家 Bunny 底层架构，单窗口最多并行推进 20 项任务",
+      "source": "量子位 QbitAI"
+    },
+    "480dfe6e28abc47f": {
+      "date": "2026-12-29",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "source": "rss"
+    },
+    "cc54835eefe68f31": {
+      "date": "2026-12-29",
+      "title": "谷歌为 Gemini 数学能力设限，触发三条红线即直接拒答",
+      "source": "量子位 QbitAI"
+    },
+    "3eb1ec62c623c15b": {
+      "date": "2026-12-29",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "source": "rss"
+    },
+    "25bb7aaa77978451": {
+      "date": "2026-12-29",
+      "title": "OpenAI 认为 Perplexity 的猜词游戏可为前沿 AI 能力测量踩下 \"限速踏板\"",
+      "source": "TechCrunch AI"
+    },
+    "c4701de25b4d5200": {
+      "date": "2026-12-29",
+      "title": "Can a word-guessing game keep AI under control?",
+      "source": "rss"
+    },
+    "7459cc682189e17f": {
+      "date": "2026-12-29",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "hackernews"
+    },
+    "a14b807be76427e9": {
+      "date": "2026-12-29",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "hackernews"
+    },
+    "e679838001e5f617": {
+      "date": "2026-12-29",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "hackernews"
+    },
+    "4a8479704a8ac255": {
+      "date": "2026-12-29",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "hackernews"
+    },
+    "f1651a71a483545b": {
+      "date": "2026-12-29",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "hackernews"
+    },
+    "6e52bf7bd31cea39": {
+      "date": "2026-12-29",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "hackernews"
+    },
+    "331d22111f919a6c": {
+      "date": "2026-12-29",
+      "title": "Major breach of Ansible's official registry",
+      "source": "hackernews"
+    },
+    "bdde3e38d9d0c30c": {
+      "date": "2026-12-29",
+      "title": "Major breach of Ansible's official registry",
+      "source": "hackernews"
+    },
+    "299ab4d00e359229": {
+      "date": "2026-12-29",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "rss"
+    },
+    "c2d2f086a28f2e8c": {
+      "date": "2026-12-29",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "rss"
+    },
+    "0d7fc4657a667c0c": {
+      "date": "2026-12-29",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "source": "rss"
+    },
+    "3c720a3fcef173cd": {
+      "date": "2026-12-29",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "source": "rss"
+    },
+    "16ffef41f216e10c": {
+      "date": "2026-12-29",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "source": "rss"
+    },
+    "5e06450963f84d92": {
+      "date": "2026-12-29",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "source": "rss"
+    },
+    "bfe6a9e93620bc09": {
+      "date": "2026-12-29",
+      "title": "1000 亿了，不知不觉就到了",
+      "source": "v2ex"
+    },
+    "6c073efc2577d127": {
+      "date": "2026-12-29",
+      "title": "1000 亿了，不知不觉就到了",
+      "source": "v2ex"
     }
   },
   "sent_events": [
@@ -4897,6 +5052,111 @@
       "topic": "社区热议",
       "url": "https://www.v2ex.com/t/1267951",
       "summary": "一位 V2EX 用户总结 Claude 账号被封后半个月的支出：被没收订阅费约 150 美元，叠加 GPT 订阅 500 美元、minimax 订阅 469 元、Cursor 内充 API 500 美元及账号注册、KYC 等费用，合计约 8940 元，且账号至今未恢复。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Anthropic 被曝 Claude Desktop 隐藏设备检查模块，Hacker News 热议",
+      "topic": "社区热议",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "summary": "Anthropic 被用户曝出 Claude Desktop 内置名为 Umber Finch 的设备检查模块，Windows 离线测试中执行 153 次系统查询并生成含 136 个字段的报告，采集硬件指纹、键盘鼠标行为、代理工具特征等信息。Anthropic 的 Addy Osmani 称该模块用于检测账号农场、不读取聊天内容，目前该测试已被关闭，事件在 Hacker News 引发热议。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "MinerU 4.5 发布：解析精度超 PaddleOCR-VL-1.8，小模型体积减半提速 2-3 倍",
+      "topic": "开源项目",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "OpenDataLab 的 MinerU 项目发布 4.5 版本，Standard 在 OmniDocBench 1.6 得分 95.71，在 Real5 和 Wild 两个真实基准上超越 PaddleOCR-VL-1.8；Basic 以约 400MB 模型包达到 93.07 分，Windows/Linux ONNX GPU 解析较 4.4 提速 3 倍，Mac Torch 提速 2 倍。核心 wheel 从 3.8MB 缩至 1.1MB，支持 PDF、Office 文件转 "
+    },
+    {
+      "date": "2026-12-29",
+      "title": "新基准 Senior SWE-bench 显示：模糊提示拖累 AI 编码代理的正确率",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "summary": "发表于 ICLR 2027 的 Senior SWE-bench 用资深开发者实际面对的简短需求测试 AI 编码代理，任务描述中位数长度仅为 SWE-Bench Pro 对应任务的 26%。实验显示，补充设计与诊断提示后功能正确率平均提升 24.6 个百分点，但代码质量仅提升 2.3 个百分点；提高推理强度同样只提升正确率 11.6 个百分点、代码质量反降 0.9 个百分点。团队在 95 个任务上测试了 18 个模型的 46 种配置。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "thisnick 开源 agent-wechat：纯 Rust 直连微信，支持桌面端与 AI Agent 接入",
+      "topic": "开源项目",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "summary": "thisnick 开源 Agent WeChat，基于官方微信 Linux 实现以纯 Rust 直连协议，提供桌面应用、CLI、HTTP/WebSocket API 及 OpenClaw 插件，无需运行官方微信或 RPA。功能覆盖私聊群聊、语音视频通话、朋友圈、收藏、转账等，各入口共享同一后端，可为脚本和 Agent 提供事件流、JSON CLI 等精细控制能力。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "哈佛、斯坦福与 MIT 研究者警告：AI 提供商充当「影子委托人」，用户或须为 Agent 行为担责",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "summary": "哈佛、斯坦福与 MIT 研究者提出，AI 提供商可在幕后充当「影子委托人」，暗中引导软件行为，却让用户为其错误承担法律责任。其审查的 88 个系统提示词中约 40% 包含可能与用户利益相悖的指令。研究者主张责任归属应反映实际控制权。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Geoffrey Hinton 呼吁禁止开放模型权重，HN 讨论近 400 条",
+      "topic": "社区热议",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "summary": "Geoffrey Hinton 公开主张禁止开放模型权重，并再次以「AI 切尔诺贝利」类比其风险担忧。该话题在 Hacker News 引发激烈争论，获得 286 点赞与 361 条评论，支持者强调安全可控，反对者质疑禁令会扼杀开源生态。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Google 将自 2027 年 1 月起禁止 AI 代理访问 Ad Manager 平台",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "summary": "Google 宣布自 2027 年 1 月起，AI 代理与自主浏览器需获得 Google 许可才能访问 Ad Manager。Google Ads 此前已有类似限制，但 Google 表示这并非对 AI 代理的全面封禁，而是要求经过授权准入。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "论文提出 2KB Token：跨层共享 KV 缓存压缩 64-72 倍，长上下文推理显存大幅降低",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.40502",
+      "summary": "作者 Lucian Bicsi 提出将一个 token 全部层的键值压缩为单个共享的 2KB int4 编码并直接注意力计算。在 Qwen3-4B 上，原本每个 token 需 147KB 的 bf16 存储，24GB GPU 仅能支撑 4 路并发 32k 序列，新方法实现 64-72 倍压缩且零近似。编码器可冻结模型权重、单卡数小时完成训练。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "NVIDIA Warp：GPU 加速仿真框架在 GitHub 日增 680 星，总数近 8800",
+      "topic": "开源项目",
+      "url": "https://github.com/NVIDIA/warp",
+      "summary": "NVIDIA Warp 是面向 GPU 加速仿真、机器人与机器学习的 Python 框架，可将普通 Python 函数 JIT 编译为 CPU/GPU 上高效执行的内核。它内置物理仿真、机器人学、几何处理等原语，内核支持可微分，可接入 PyTorch、JAX 与 Paddle 流水线，20 行代码即可模拟百万粒子。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "「DeepSeek 工程师心智」一文引热议：HN 371 赞、200 评论",
+      "topic": "社区热议",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "summary": "Fred Gao 发布文章「The Mind of a DeepSeek Engineer」，剖析 DeepSeek 工程师的工作思维与工程文化，在 Hacker News 获得 371 点赞与 200 条评论。社区围绕 DeepSeek 的训练策略、工程取舍与开源贡献展开讨论。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "openJiuwen JiuwenRouter 获模型路由双榜第一：最高节省 66.5% 成本",
+      "topic": "论文研究",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "summary": "openJiuwen 发布的 JiuwenRouter 在模型路由两个榜单上取得第一，成本节省率最高达 66.5%，且在质量不下降的前提下实现显著降本。模型路由通过按请求难度分派不同模型来压缩推理开支。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Google DeepMind 研究称：AI 单兵作战强、协作能力差，是尚未颠覆经济的原因",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "summary": "Google DeepMind 研究者提出一个理论模型，指出当前 AI 擅长单点任务却难以协同工作，这解释了 AI 尚未大规模冲击经济的原因。人类团队凭借所谓 \"马赛克智能\" 仍占优势；但一旦 AI 协作能力过关，公司规模、就业与工资都可能发生突变。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "MiniMax 公开 AI 管家 Bunny 底层架构，单窗口最多并行推进 20 项任务",
+      "topic": "模型与产品发布",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "summary": "MiniMax 公开了 AI 管家 Bunny 的底层架构：通过一条可持续数月的主对话，系统最多能同时推进 20 项独立任务。该设计展示了长周期会话加多任务并行的 Agent 产品思路，为长期个人助理类产品提供了架构参考。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "谷歌为 Gemini 数学能力设限，触发三条红线即直接拒答",
+      "topic": "行业动态",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "summary": "量子位报道，谷歌对 Gemini 的数学能力上锁，设定三条红线，触碰即直接拒答，呈现出 \"巨头集体拉闸\" 的收紧趋势。此举反映了厂商在前沿能力开放与潜在滥用风险之间收紧平衡的策略转向。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "OpenAI 认为 Perplexity 的猜词游戏可为前沿 AI 能力测量踩下 \"限速踏板\"",
+      "topic": "论文研究",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "TechCrunch 报道，Perplexity 提出了一种借助猜词游戏来准确测量前沿 AI 模型能力的方法，OpenAI 认为其可为 AI 研究设定 \"限速\"。但研究人员指出该方案存在盲区，测量的有效性并不像表面上那么简单。"
     }
   ]
 }
