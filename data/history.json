@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T12:24:52.749738+08:00",
+  "last_updated": "2026-12-30T10:59:24.623008+08:00",
   "sent_items": {
-    "e400b7891ea4e250": {
-      "date": "2026-11-29",
-      "title": "Audible removes download option for purchased audiobooks",
-      "source": "hackernews"
-    },
-    "d09e8118739d86e7": {
-      "date": "2026-11-29",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "source": "hackernews"
-    },
-    "df1f915d7a9a2a3e": {
-      "date": "2026-11-29",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "source": "hackernews"
-    },
-    "6cd974416386243a": {
-      "date": "2026-11-29",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "source": "hackernews"
-    },
-    "49dd66cd5806d279": {
-      "date": "2026-11-29",
-      "title": "PocketBase has moved off GitHub",
-      "source": "hackernews"
-    },
-    "e0924c9a2df9a8db": {
-      "date": "2026-11-29",
-      "title": "Computer Disease (2020)",
-      "source": "hackernews"
-    },
-    "046699d5377fbbf6": {
-      "date": "2026-11-29",
-      "title": "The importance of understanding what the fuck is going on",
-      "source": "hackernews"
-    },
-    "445f422a704d1b70": {
-      "date": "2026-11-29",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "source": "hackernews"
-    },
-    "501c7bebbb30cd33": {
-      "date": "2026-11-29",
-      "title": "Lua as a Query Language",
-      "source": "hackernews"
-    },
-    "323e299e2a1cd4ea": {
-      "date": "2026-11-29",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "source": "hackernews"
-    },
-    "0db09ae5a7583521": {
-      "date": "2026-11-29",
-      "title": "Tano",
-      "source": "producthunt"
-    },
-    "a546c7045918f540": {
-      "date": "2026-11-29",
-      "title": "gutcheck",
-      "source": "producthunt"
-    },
-    "72dd0b87de3a68b9": {
-      "date": "2026-11-29",
-      "title": "NOVA",
-      "source": "producthunt"
-    },
-    "e4f58565668ae07e": {
-      "date": "2026-11-29",
-      "title": "Cognition SWE-2.1",
-      "source": "producthunt"
-    },
-    "0d73e125c3ff587b": {
-      "date": "2026-11-29",
-      "title": "airoom",
-      "source": "producthunt"
-    },
-    "60fbb55db68f28d6": {
-      "date": "2026-11-29",
-      "title": "RankTheSearch",
-      "source": "producthunt"
-    },
-    "c6549331daeadb07": {
-      "date": "2026-11-29",
-      "title": "Superrelay",
-      "source": "producthunt"
-    },
-    "2e50c89f53ae4587": {
-      "date": "2026-11-29",
-      "title": "Bento",
-      "source": "producthunt"
-    },
-    "5ea7b3e32b53e5e1": {
-      "date": "2026-11-29",
-      "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
-      "source": "devto"
-    },
-    "b7666e52dcd190d9": {
-      "date": "2026-11-29",
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
-      "source": "devto"
-    },
-    "b1440c9303d6644a": {
-      "date": "2026-11-29",
-      "title": "30 minutes, they said 😅",
-      "source": "devto"
-    },
-    "04a41419efdfaaf7": {
-      "date": "2026-11-29",
-      "title": "One Developer, Five Roles",
-      "source": "devto"
-    },
-    "764111be6c7e4384": {
-      "date": "2026-11-29",
-      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-      "source": "devto"
-    },
-    "fdd9715d84543e9d": {
-      "date": "2026-11-29",
-      "title": "Per My Last Email.",
-      "source": "devto"
-    },
-    "a46879c1cac5e3c5": {
-      "date": "2026-11-29",
-      "title": "I put a ghost on Kiro's Approve button",
-      "source": "devto"
-    },
-    "642ecc3b531ae116": {
-      "date": "2026-11-29",
-      "title": "Can AI agents maintain our software architecture documentation?",
-      "source": "devto"
-    },
-    "50299f8299fceff8": {
-      "date": "2026-11-29",
-      "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
-      "source": "devto"
-    },
-    "d24cf7cdb90d4b1d": {
-      "date": "2026-11-29",
-      "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
-      "source": "devto"
-    },
     "726cb17a94282561": {
       "date": "2026-11-30",
       "title": "Banned from Google?",
@@ -4686,6 +4546,286 @@
       "date": "2026-12-29",
       "title": "1000 亿了，不知不觉就到了",
       "source": "v2ex"
+    },
+    "63cef4fba8634b78": {
+      "date": "2026-12-30",
+      "title": "Google 披露测试环境遭入侵，Gemini 4 Hydrogen 与 Carbon 代码被窃取",
+      "source": "Hacker News"
+    },
+    "b7ffc1750c0242a5": {
+      "date": "2026-12-30",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "hackernews"
+    },
+    "f388af6580bd817e": {
+      "date": "2026-12-30",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "hackernews"
+    },
+    "03132e9309914318": {
+      "date": "2026-12-30",
+      "title": "Google 披露测试环境遭入侵，Gemini 4 Hydrogen 与 Carbon 代码被窃取",
+      "source": "The Decoder"
+    },
+    "5aeb8d4a9effc4fd": {
+      "date": "2026-12-30",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "hackernews"
+    },
+    "04d149fae1cef307": {
+      "date": "2026-12-30",
+      "title": "Anthropic 就 Claude 桌面端隐藏设备指纹采集道歉，承诺删除相关数据",
+      "source": "The Decoder"
+    },
+    "39d118f9fc9ec5ea": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "0db7c372ded2a795": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "1b184b6d2c2e5f62": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "c8feb181ce760f6a": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "cfef7948931ebcdd": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "a76bdaf296b2fd15": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "cc5c529bc47f6814": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "d364492844af413c": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "c0f88f2fbf8a3cc0": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "80a744b6a2c2b056": {
+      "date": "2026-12-30",
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "rss"
+    },
+    "74afc8eb544b3acd": {
+      "date": "2026-12-30",
+      "title": "匿名作者发布 AI 辅助的 Langlands 纲领部分证明，含 1800 万行 Lean 代码",
+      "source": "The Decoder"
+    },
+    "39bf0df8ea1790b3": {
+      "date": "2026-12-30",
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "source": "rss"
+    },
+    "72422bbbeab78774": {
+      "date": "2026-12-30",
+      "title": "匿名作者发布 AI 辅助的 Langlands 纲领部分证明，含 1800 万行 Lean 代码",
+      "source": "GitHub"
+    },
+    "bd5fc985c30ceef2": {
+      "date": "2026-12-30",
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "source": "rss"
+    },
+    "c9b34351c5439b20": {
+      "date": "2026-12-30",
+      "title": "Wakefield 团队利用 AI Agent 发现 glibc 26 年历史格式化字符串提权漏洞",
+      "source": "Hacker News"
+    },
+    "92e2d65091cfae30": {
+      "date": "2026-12-30",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "source": "hackernews"
+    },
+    "9e59cecd24074da0": {
+      "date": "2026-12-30",
+      "title": "微软实验：去掉「主管」的 AI 编程 Agent 团队更强更便宜",
+      "source": "The Decoder"
+    },
+    "b7d7e89ea98031c8": {
+      "date": "2026-12-30",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "source": "rss"
+    },
+    "3e548f05b94594c4": {
+      "date": "2026-12-30",
+      "title": "开源项目 raea：用 React 和 TypeScript 让 AI 生成视频、3D 与游戏",
+      "source": "GitHub Trending"
+    },
+    "d9d89a00c725b045": {
+      "date": "2026-12-30",
+      "title": "Sony 更新 PlayStation 隐私政策：用用户数据训练 AI 且无法退出",
+      "source": "Notebookcheck"
+    },
+    "de8523167df1d876": {
+      "date": "2026-12-30",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "source": "hackernews"
+    },
+    "eac1e2b0b126b2a4": {
+      "date": "2026-12-30",
+      "title": "Sony 更新 PlayStation 隐私政策：用用户数据训练 AI 且无法退出",
+      "source": "Hacker News"
+    },
+    "6fd7d68b957706ab": {
+      "date": "2026-12-30",
+      "title": "Marlin-4B：2.6 GB 小模型胜过 Mistral 24B 与 Gemma 12B，达 115T/s",
+      "source": "GitHub"
+    },
+    "2b4c81bc40e6104b": {
+      "date": "2026-12-30",
+      "title": "Marlin-4B：2.6 GB 小模型胜过 Mistral 24B 与 Gemma 12B，达 115T/s",
+      "source": "Hacker News"
+    },
+    "44d1b13bd3b85aef": {
+      "date": "2026-12-30",
+      "title": "Sand.ai 开源视频模型 MAGI-2，放出全套代码与权重",
+      "source": "量子位 QbitAI"
+    },
+    "2feb3b39b9ded00b": {
+      "date": "2026-12-30",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "source": "rss"
+    },
+    "f18c8f49c40a8f4c": {
+      "date": "2026-12-30",
+      "title": "OpenAI 新功能：用 iPhone 直接开发 App，无需 Mac",
+      "source": "量子位 QbitAI"
+    },
+    "2dcc5e148c6d373d": {
+      "date": "2026-12-30",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "source": "rss"
+    },
+    "0bb05dce14fab72b": {
+      "date": "2026-12-30",
+      "title": "LLaDA3.0-Live：开源全双工实时语音对话模型，7.9B MoE 架构",
+      "source": "arXiv"
+    },
+    "0a6e347abc264bff": {
+      "date": "2026-12-30",
+      "title": "LLaDA3.0-Live：开源全双工实时语音对话模型，7.9B MoE 架构",
+      "source": "HF Daily Papers"
+    },
+    "11c8d3517cc90832": {
+      "date": "2026-12-30",
+      "title": "OpenAI 冲刺 2027 年上半年 IPO，内部要求优先营收而非用户增长",
+      "source": "The Decoder"
+    },
+    "c020f2e4d045e97a": {
+      "date": "2026-12-30",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "source": "rss"
+    },
+    "1113fa956d8089b7": {
+      "date": "2026-12-30",
+      "title": "TechCrunch 报道 Meta 首席 AI 官私下言论与公开叙事存在温差",
+      "source": "TechCrunch AI"
+    },
+    "80d99bdaddf9a4f0": {
+      "date": "2026-12-30",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe",
+      "source": "rss"
+    },
+    "cc4d886dbbf7d95a": {
+      "date": "2026-12-30",
+      "title": "小鹏 CEO 何小鹏：人形机器人业务利润有望在三到四年内超过汽车业务",
+      "source": "TechCrunch AI"
+    },
+    "6810463dc371220b": {
+      "date": "2026-12-30",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "rss"
+    },
+    "b710b61dbc4d0f62": {
+      "date": "2026-12-30",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source": "hackernews"
+    },
+    "b6f4f8b6744f1ede": {
+      "date": "2026-12-30",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source": "hackernews"
+    },
+    "85eeb6f0a54e0d43": {
+      "date": "2026-12-30",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source": "hackernews"
+    },
+    "e33a5584ce842439": {
+      "date": "2026-12-30",
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "source": "rss"
+    },
+    "e6fcc4b5668d5c5c": {
+      "date": "2026-12-30",
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "source": "rss"
+    },
+    "763a5727c95f8469": {
+      "date": "2026-12-30",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "rss"
+    },
+    "f47393e34d311063": {
+      "date": "2026-12-30",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "rss"
+    },
+    "6ab88be4c35c4012": {
+      "date": "2026-12-30",
+      "title": "Jarvis",
+      "source": "rss"
+    },
+    "8c096a40190b554e": {
+      "date": "2026-12-30",
+      "title": "Jarvis",
+      "source": "rss"
+    },
+    "ab5f9bcbb4f71dc7": {
+      "date": "2026-12-30",
+      "title": "HeyPuter / everything",
+      "source": "github"
+    },
+    "be8acfaf11180d2a": {
+      "date": "2026-12-30",
+      "title": "pbakaus / impeccable",
+      "source": "github"
+    },
+    "09e81ce8d02cc3c9": {
+      "date": "2026-12-30",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "source": "hackernews"
+    },
+    "2c9eda2180c49cb6": {
+      "date": "2026-12-30",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "source": "hackernews"
+    },
+    "0b8610835bb87090": {
+      "date": "2026-12-30",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "source": "hackernews"
     }
   },
   "sent_events": [
@@ -5157,6 +5297,104 @@
       "topic": "论文研究",
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "summary": "TechCrunch 报道，Perplexity 提出了一种借助猜词游戏来准确测量前沿 AI 模型能力的方法，OpenAI 认为其可为 AI 研究设定 \"限速\"。但研究人员指出该方案存在盲区，测量的有效性并不像表面上那么简单。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Google 披露测试环境遭入侵，Gemini 4 Hydrogen 与 Carbon 代码被窃取",
+      "topic": "行业动态",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "Google 官方披露，2026 年 12 月 24 日至 25 日攻击者利用员工凭证相关漏洞侵入托管 Gemini 模型的独立云测试环境，复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已广泛可用模型的代码。Google 称安全团队已切断攻击者访问，未发现模型被篡改、内部人员参与或客户、用户、训练数据被未授权访问，也未波及其他未发布模型，目前正与执法部门合作调查。Google 还表示近期多次发现针对自家及其他 AI 公司的模型代码窃取与蒸"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Anthropic 就 Claude 桌面端隐藏设备指纹采集道歉，承诺删除相关数据",
+      "topic": "社区热议",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "summary": "Anthropic 公开道歉，承认未充分告知用户 Claude 应用如何进行设备识别。隐藏测试模块 \"Umber Finch\" 于 2026 年 12 月 15 日至 27 日在 Claude Desktop 运行，影响少于 10% 的 Free、Pro、Max 和 Ultra 账户，Team、Enterprise 和 API 账户不受影响；Anthropic 称测试源于账号滥用行为激增。公司已关闭该测试并删除收集的数据（法律要求保留的除外），同时确认 iOS 和 Andro"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "匿名作者发布 AI 辅助的 Langlands 纲领部分证明，含 1800 万行 Lean 代码",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "summary": "一位匿名作者在 GitHub 发布了据称是 AI 辅助完成的 Langlands 纲领部分证明，仓库包含 1800 万行代码和近 100 GB 数据，声称覆盖 GL_n 上 Langlands 互反性、Ramanujan、Selberg、广义黎曼猜想等内容。Langlands 纲领始于 1960 年代，被称为数学的「大统一理论」，试图将数论难题转化为几何模式与对称性问题。MIT 数学家 Andrew Sutherland 正用 AI 独立核验该证明，目前尚未发现错误但审查仍在"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Wakefield 团队利用 AI Agent 发现 glibc 26 年历史格式化字符串提权漏洞",
+      "topic": "行业动态",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "安全公司 Wakefield 的研究者发现 glibc 中存在 26 年历史的格式化字符串漏洞：OUTPUT_CHARSET 环境变量自 1999 年 8 月引入后从未被列入 setuid 程序运行前清除的环境变量名单，攻击者可借此控制 root 进程错误消息的编码，使攻击者输入成为 fprintf 的第二个参数。研究者在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 和 Arch 上复现并利用该漏洞直接获取 root shell，据称写出利用"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "微软实验：去掉「主管」的 AI 编程 Agent 团队更强更便宜",
+      "topic": "论文研究",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "summary": "微软研究人员提出 SMAT 方法，让 AI 编程 Agent 无固定主管，任何 Agent 发现缺口即可招募队友。用 GPT-6.2 Sol 测试，灵活组队平均通过 73% 的测试，固定团队为 64%，成本还降低 40% 以上。不过 Agent 团队本身是否值得使用仍有争议。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "开源项目 raea：用 React 和 TypeScript 让 AI 生成视频、3D 与游戏",
+      "topic": "开源项目",
+      "url": "https://github.com/shinyobjectz/raea",
+      "summary": "raea（Render Anything Engine）已获近 8000 星、单日新增 295 星。用户在聊天中提需求，自带 AI（Claude、ChatGPT、Kimi 或本地模型）编写 React/TypeScript 代码并渲染成视频、动效、3D 和游戏，全程跑在自己的 GPU 上。目前处于实验阶段，Linux 和 Windows 上尚不稳定。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Sony 更新 PlayStation 隐私政策：用用户数据训练 AI 且无法退出",
+      "topic": "行业动态",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "summary": "Sony 更新 PlayStation 隐私政策，加入 AI 相关条款，允许使用用户个人数据训练 AI，且用户无法选择退出。该消息在 Hacker News 引发热议，获 698 点和 395 条评论。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Marlin-4B：2.6 GB 小模型胜过 Mistral 24B 与 Gemma 12B，达 115T/s",
+      "topic": "模型与产品发布",
+      "url": "https://github.com/simeronAI/marlin",
+      "summary": "开源模型 Marlin-4B 仅 2.6 GB，生成速度达 115 token/s，宣称超过 Mistral 24B 和 Gemma 12B 的表现。项目在 Hacker News 获 460 点、117 条评论，讨论聚焦其体积与性能的权衡。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Sand.ai 开源视频模型 MAGI-2，放出全套代码与权重",
+      "topic": "模型与产品发布",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "summary": "Sand.ai 开源视频生成模型 MAGI-2，公开全套代码与模型权重，并称已快速适配国产算力。这为国内开发者在国产 GPU 上部署视频生成模型提供了可直接使用的开源方案。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "OpenAI 新功能：用 iPhone 直接开发 App，无需 Mac",
+      "topic": "模型与产品发布",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "summary": "OpenAI 推出新功能，用户可直接在 iPhone 上开发 App，进一步降低了编程门槛。开发者不再必须配备 Mac 等桌面设备即可完成应用构建。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "LLaDA3.0-Live：开源全双工实时语音对话模型，7.9B MoE 架构",
+      "topic": "论文研究",
+      "url": "https://arxiv.org/abs/2612.44721",
+      "summary": "研究团队 12 月 28 日发布开源全双工语音到语音模型 LLaDA3.0-Live，集成流式音频编码器、7.9B 混合专家语言骨干 Thinker（激活 1.3B）和流式音频解码器 Talker，在统一因果时间线上对齐感知、生成与任务委派，面向实时交互设计。论文在 Hugging Face 获 65 票。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "OpenAI 冲刺 2027 年上半年 IPO，内部要求优先营收而非用户增长",
+      "topic": "行业动态",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "summary": "据 Financial Times 报道，OpenAI 以 2027 年上半年 IPO 为目标，要求员工优先做营收而非扩大用户规模。总裁 Greg Brockman 敦促员工更高效地使用算力。多数投资人对该公司 1.25 万亿美元的目标估值持观望态度。与竞争对手 Anthropic 一样，OpenAI 面临展示增长空间的压力。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "TechCrunch 报道 Meta 首席 AI 官私下言论与公开叙事存在温差",
+      "topic": "行业动态",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "TechCrunch 报道称，Meta 对外描绘 AI 业务的前景一片乐观，但其首席 AI 官 Alexandr Wang 在私下场合表达了不同看法。此事与其言论被曝光有关。报道质疑 Meta 公开的 AI 叙事与内部真实判断之间存在差距。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "小鹏 CEO 何小鹏：人形机器人业务利润有望在三到四年内超过汽车业务",
+      "topic": "行业动态",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "小鹏创始人兼 CEO 何小鹏向 TechCrunch 表示，他预计公司的人形机器人业务将在三到四年内产生超过汽车业务的利润。小鹏由此成为押注人形机器人商业化的车企之一，机器人业务或将从辅助业务转变为主要利润来源。"
     }
   ]
 }
